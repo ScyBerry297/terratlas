@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "LI",
+  "name": "Liechtenstein",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "Tiny Alpine valley between Switzerland and Austria",
+    "German text, Swiss-style signs, Swiss francs",
+    "Plates: **black** with white letters and **FL**",
+    "Rounded bollards: white stripe front, two dots back"
+  ],
+  "language": {
+    "summary": "German (Alemannic dialect).",
+    "sample": "Vaduz · Landstrasse · Gemeinde",
+    "notes": [
+      "No ß, like Switzerland"
+    ]
+  },
+  "people": [
+    "Castle above Vaduz, vineyards"
+  ],
+  "environment": [
+    "Rhine valley floor and steep Alpine slopes"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "cap",
+        "body": "w",
+        "accent": "k",
+        "reflector": "w",
+        "reflectorShape": "strip",
+        "rounded": true,
+        "back": {
+          "style": "band",
+          "reflectorShape": "dots"
+        },
+        "label": "White stripe front, two dots back"
+      }
+    ],
+    "plate": {
+      "front": "k",
+      "textColor": "w",
+      "text": "FL 12345"
+    }
+  },
+  "coverageNotes": [
+    "New on Street View in 2025"
+  ],
+  "confusedWith": [
+    {
+      "code": "CH",
+      "how": "Swiss plates are white with a canton code"
+    },
+    {
+      "code": "AT",
+      "how": "Austrian plates have red bars and an EU strip"
+    }
+  ],
+  "history": [
+    {
+      "year": 1719,
+      "event": "Principality created"
+    },
+    {
+      "year": 1866,
+      "event": "Leaves the German Confederation"
+    },
+    {
+      "year": 1923,
+      "event": "Customs union with Switzerland"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Vaduz",
+      "center": [
+        47.14,
+        9.52
+      ],
+      "span": 0.12,
+      "clues": [
+        "Capital below the castle"
+      ]
+    },
+    {
+      "name": "Schaan",
+      "center": [
+        47.165,
+        9.51
+      ],
+      "span": 0.12,
+      "clues": [
+        "Largest town"
+      ]
+    },
+    {
+      "name": "Malbun",
+      "center": [
+        47.1,
+        9.61
+      ],
+      "span": 0.12,
+      "clues": [
+        "Mountain ski resort"
+      ]
+    }
+  ]
+}

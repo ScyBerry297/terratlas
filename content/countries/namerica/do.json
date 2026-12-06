@@ -1,0 +1,125 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "DO",
+  "name": "Dominican Republic",
+  "streetView": "official",
+  "tells": [
+    "Spanish; **PARE** stop signs",
+    "Yellow centre lines, white edges",
+    "Square concrete poles: yellow bases in Santo Domingo, grey in Santiago",
+    "Motoconchos, colourful houses, palms"
+  ],
+  "language": {
+    "summary": "Spanish.",
+    "sample": "Calle Duarte · Colmado · Banca · PARE",
+    "notes": [
+      "“Colmado” (corner shop) and “Banca” (lottery) signs"
+    ]
+  },
+  "people": [
+    "Baseball fields, merengue, colmados"
+  ],
+  "environment": [
+    "Tropical; mountains in the centre; dry south-west"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "shape": "square",
+        "base": "y",
+        "label": "Yellow base (Santo Domingo)"
+      }
+    ],
+    "stopSign": "PARE"
+  },
+  "coverageNotes": [
+    "Gen 3; white front with black rubber-inlay bars"
+  ],
+  "confusedWith": [
+    {
+      "code": "PR",
+      "how": "Puerto Rico: US plates, mph"
+    },
+    {
+      "code": "CU",
+      "how": "Cuba: no coverage"
+    }
+  ],
+  "history": [
+    {
+      "year": 1492,
+      "event": "Columbus arrives"
+    },
+    {
+      "year": 1844,
+      "event": "Independence from Haiti"
+    },
+    {
+      "year": 1930,
+      "event": "Trujillo dictatorship (to 1961)"
+    },
+    {
+      "year": 1965,
+      "event": "US intervention"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Santo Domingo",
+      "center": [
+        18.47,
+        -69.9
+      ],
+      "clues": [
+        "Colonial zone, busy capital"
+      ]
+    },
+    {
+      "name": "Santiago",
+      "center": [
+        19.45,
+        -70.7
+      ],
+      "clues": [
+        "Cibao valley"
+      ]
+    },
+    {
+      "name": "Punta Cana",
+      "center": [
+        18.58,
+        -68.4
+      ],
+      "clues": [
+        "Resorts"
+      ]
+    },
+    {
+      "name": "Puerto Plata",
+      "center": [
+        19.8,
+        -70.69
+      ],
+      "clues": [
+        "North coast"
+      ]
+    },
+    {
+      "name": "Barahona",
+      "center": [
+        18.2,
+        -71.1
+      ],
+      "clues": [
+        "Dry south-west"
+      ]
+    }
+  ]
+}

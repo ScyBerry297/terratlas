@@ -1,0 +1,117 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "NA",
+  "name": "Namibia",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; yellow edge lines",
+    "Desert and dry savanna; very empty gravel roads",
+    "English, Afrikaans and German names (Swakopmund, Lüderitz)",
+    "Wide sky, red dunes in the south-west"
+  ],
+  "language": {
+    "summary": "English; Afrikaans, Oshiwambo, German and others widely spoken.",
+    "sample": "Swakopmund · Strasse · Windhoek"
+  },
+  "people": [
+    "German colonial buildings, Himba and Herero dress",
+    "Bakkies (pickups) everywhere"
+  ],
+  "environment": [
+    "Namib desert, dry central plateau, greener far north"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "notes": [
+      "Gravel C- and D- roads"
+    ]
+  },
+  "coverageNotes": [
+    "New on Street View in 2025"
+  ],
+  "confusedWith": [
+    {
+      "code": "BW",
+      "how": "Botswana: Setswana names"
+    },
+    {
+      "code": "ZA",
+      "how": "South Africa: busier and greener"
+    }
+  ],
+  "history": [
+    {
+      "year": 1884,
+      "event": "German South West Africa"
+    },
+    {
+      "year": 1904,
+      "event": "Herero and Nama genocide"
+    },
+    {
+      "year": 1915,
+      "event": "South African rule"
+    },
+    {
+      "year": 1990,
+      "event": "Independence"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Windhoek",
+      "center": [
+        -22.56,
+        17.08
+      ],
+      "clues": [
+        "Capital on the plateau"
+      ]
+    },
+    {
+      "name": "Swakopmund",
+      "center": [
+        -22.68,
+        14.53
+      ],
+      "clues": [
+        "German buildings by the desert coast"
+      ]
+    },
+    {
+      "name": "Etosha & north",
+      "center": [
+        -18.9,
+        16
+      ],
+      "clues": [
+        "Salt pan, wildlife"
+      ]
+    },
+    {
+      "name": "Sossusvlei",
+      "center": [
+        -24.73,
+        15.3
+      ],
+      "clues": [
+        "Red dunes"
+      ]
+    },
+    {
+      "name": "Owambo north",
+      "center": [
+        -17.8,
+        15.7
+      ],
+      "clues": [
+        "Flat, more people, palm trees"
+      ]
+    }
+  ]
+}

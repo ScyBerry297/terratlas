@@ -1,0 +1,120 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "BO",
+  "name": "Bolivia",
+  "streetView": "official",
+  "tells": [
+    "Spanish; Andean altiplano and adobe villages",
+    "Yellow centre lines when paved; many roads unmarked",
+    "Women in bowler hats and layered skirts",
+    "Old minibuses and VW Beetles"
+  ],
+  "language": {
+    "summary": "Spanish, Quechua, Aymara and 30+ other official languages.",
+    "sample": "La Paz · Tienda · Avenida"
+  },
+  "people": [
+    "Indigenous markets, cholitas, Catholic festivals"
+  ],
+  "environment": [
+    "High altiplano, Andes, Amazon lowlands (Santa Cruz)"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ],
+    "stopSign": "PARE"
+  },
+  "coverageNotes": [
+    "Gen 3; white-backed car without antenna"
+  ],
+  "confusedWith": [
+    {
+      "code": "PE",
+      "how": "Peru: coastal desert"
+    },
+    {
+      "code": "AR",
+      "how": "Argentina: A-frame poles"
+    }
+  ],
+  "history": [
+    {
+      "year": 1825,
+      "event": "Independence"
+    },
+    {
+      "year": 1879,
+      "event": "Loses its coast in the War of the Pacific",
+      "tag": "War"
+    },
+    {
+      "year": 1932,
+      "event": "Chaco War (to 1935)",
+      "tag": "War"
+    },
+    {
+      "year": 1952,
+      "event": "National Revolution"
+    },
+    {
+      "year": 2006,
+      "event": "Evo Morales takes office"
+    }
+  ],
+  "regions": [
+    {
+      "name": "La Paz & El Alto",
+      "center": [
+        -16.5,
+        -68.15
+      ],
+      "clues": [
+        "Canyon city, cable cars"
+      ]
+    },
+    {
+      "name": "Altiplano",
+      "center": [
+        -18,
+        -67.5
+      ],
+      "clues": [
+        "Bare high plain, llamas"
+      ]
+    },
+    {
+      "name": "Santa Cruz",
+      "center": [
+        -17.78,
+        -63.18
+      ],
+      "clues": [
+        "Tropical lowlands"
+      ]
+    },
+    {
+      "name": "Cochabamba",
+      "center": [
+        -17.39,
+        -66.16
+      ],
+      "clues": [
+        "Valley city"
+      ]
+    },
+    {
+      "name": "Sucre & Potosí",
+      "center": [
+        -19.5,
+        -65.5
+      ],
+      "clues": [
+        "Colonial mining towns"
+      ]
+    }
+  ]
+}

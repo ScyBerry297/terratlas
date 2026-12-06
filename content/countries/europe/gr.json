@@ -1,0 +1,205 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "GR",
+  "name": "Greece",
+  "streetView": "official",
+  "tells": [
+    "Greek alphabet, usually with Latin transliteration on road signs",
+    "Bollards: black and white with a **red** reflector front, white back",
+    "Roadside shrines (**kandylakia**): small church models on posts",
+    "Whitewashed island houses; flat concrete roofs with rebar on the mainland",
+    "Plates: white, EU strip **GR**, ABC-1234"
+  ],
+  "language": {
+    "summary": "Greek.",
+    "sample": "Οδός Αθηνών · Αθήνα · Φαρμακείο · ΣΤΑΣΗ",
+    "letters": [
+      "Ω",
+      "Σ",
+      "Δ",
+      "Λ",
+      "Φ",
+      "Ψ"
+    ],
+    "notes": [
+      "Φαρμακείο (pharmacy) with a green cross",
+      "Road signs repeat names in Latin letters (Thessaloniki, Ioannina)"
+    ]
+  },
+  "people": [
+    "Domed Orthodox churches and kandylakia shrines",
+    "Kafeneia and tavernas; solar water heaters on roofs",
+    "Goats and olive groves"
+  ],
+  "environment": [
+    "Mountainous mainland, dry rocky hills, olives and cypress",
+    "Aegean islands are dry and white; Ionian islands are greener",
+    "Snow in the northern mountains"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "ww",
+        "edge": "w"
+      },
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "r",
+        "reflectorShape": "sq",
+        "back": {
+          "style": "band",
+          "reflector": "w"
+        },
+        "label": "Red square front, white back"
+      }
+    ],
+    "directionSigns": [
+      {
+        "background": "g",
+        "foreground": "w",
+        "text": "Αθήνα|Athina",
+        "label": "Motorways: green, bilingual"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "GR",
+      "text": "ABC-1234"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4; most islands covered"
+  ],
+  "confusedWith": [
+    {
+      "code": "CY",
+      "how": "Cyprus drives on the left with yellow rear plates"
+    },
+    {
+      "code": "AL",
+      "how": "Albanian text has ë; bunkers"
+    },
+    {
+      "code": "BG",
+      "how": "Bulgarian Cyrillic: look for ъ, щ, и"
+    }
+  ],
+  "history": [
+    {
+      "year": 1821,
+      "event": "War of Independence from the Ottomans"
+    },
+    {
+      "year": 1923,
+      "event": "Population exchange with Turkey"
+    },
+    {
+      "year": 1941,
+      "event": "Axis occupation",
+      "tag": "War"
+    },
+    {
+      "year": 1946,
+      "event": "Civil War (to 1949)",
+      "tag": "War"
+    },
+    {
+      "year": 1967,
+      "event": "Military junta (to 1974)"
+    },
+    {
+      "year": 2010,
+      "event": "Debt crisis"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Athens & Attica",
+      "center": [
+        37.98,
+        23.73
+      ],
+      "clues": [
+        "White concrete apartment blocks, the Acropolis"
+      ]
+    },
+    {
+      "name": "Thessaloniki & Macedonia",
+      "center": [
+        40.64,
+        22.94
+      ],
+      "clues": [
+        "Northern plains and mountains"
+      ]
+    },
+    {
+      "name": "Peloponnese",
+      "center": [
+        37.5,
+        22.4
+      ],
+      "clues": [
+        "Olive groves, stone villages"
+      ]
+    },
+    {
+      "name": "Crete",
+      "center": [
+        35.24,
+        24.9
+      ],
+      "clues": [
+        "Large mountainous island"
+      ]
+    },
+    {
+      "name": "Cyclades",
+      "center": [
+        37,
+        25.2
+      ],
+      "clues": [
+        "Whitewashed cubes, blue doors, bare hills"
+      ]
+    },
+    {
+      "name": "Epirus",
+      "center": [
+        39.66,
+        20.85
+      ],
+      "clues": [
+        "Stone villages and high mountains"
+      ]
+    },
+    {
+      "name": "Thessaly",
+      "center": [
+        39.6,
+        22.4
+      ],
+      "clues": [
+        "Flat plain and the Meteora rocks"
+      ]
+    },
+    {
+      "name": "Ionian islands",
+      "center": [
+        39.62,
+        19.92
+      ],
+      "clues": [
+        "Green Corfu, Venetian towns"
+      ]
+    }
+  ]
+}

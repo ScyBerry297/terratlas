@@ -1,0 +1,227 @@
+{
+  "$schema": "../../schemas/continent.schema.json",
+  "id": "samerica",
+  "intro": "A Spanish/Portuguese continent with yellow centre lines (except Chile), Mercosur plates and huge landscapes from Amazon to Andes to Patagonia.",
+  "tabs": {
+    "overview": [
+      {
+        "type": "callout",
+        "title": "South America in five seconds",
+        "items": [
+          "Everyone drives on the **right** (Guyana and Suriname, not covered, drive on the left).",
+          "**Portuguese → Brazil.** Spanish everywhere else.",
+          "**Yellow centre lines** everywhere except **Chile** (white).",
+          "Stop signs say **PARE**."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How the continent divides"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Brazil**: Portuguese, red soil, yellow centre lines, Mercosur plates, slim concrete poles.",
+          "**Southern Cone**: Argentina, Uruguay, Chile, Paraguay — European-looking towns, pampas, Patagonia, Andes.",
+          "**Andes**: Peru, Bolivia, Ecuador, Colombia — mountains, adobe, painted political slogans on walls, Indigenous dress."
+        ]
+      }
+    ],
+    "language": [
+      {
+        "type": "list",
+        "items": [
+          "**Brazilian Portuguese**: ã, õ, ç, “rua”, “avenida”, “loja”, “farmácia”; nh and lh.",
+          "**Spanish** with local flavour: “avenida”, “calle”, “jirón” (Peru), “ruta” (Argentina, Uruguay), “carrera/calle” grid numbering (Colombia).",
+          "**Guarani** in Paraguay (ỹ, apostrophes); **Quechua and Aymara** in Peru, Bolivia, Ecuador (k, q, w, apostrophes)."
+        ]
+      },
+      {
+        "type": "scriptSample",
+        "text": "Rua · Calle · Jirón · Ruta · Carrera",
+        "caption": "“Street” words that point to Brazil, Spanish-speaking countries, Peru, the Southern Cone and Colombia"
+      }
+    ],
+    "people": [
+      {
+        "type": "list",
+        "items": [
+          "Andean women in bowler hats and layered skirts (Bolivia, Peru); gauchos and asado (Argentina, Uruguay); favelas and Brazilian murals; colourful colonial towns (Colombia).",
+          "Political names painted on walls and rocks (Peru, Bolivia, Ecuador).",
+          "Buses, mototaxis (Peru), old VW Beetles (Brazil, Bolivia), Fiat and Peugeot (Argentina)."
+        ]
+      }
+    ],
+    "climate": [
+      {
+        "type": "list",
+        "items": [
+          "Amazon rainforest (Brazil, Peru, Ecuador, Colombia, Bolivia), cerrado savanna (Brazil), pampas grassland (Argentina, Uruguay), Atacama desert (Chile), Patagonia steppe (Argentina, Chile), high Andes altiplano (Bolivia, Peru).",
+          "Southern hemisphere: the sun is in the north for everything south of the equator — all of the continent except northern Colombia, Venezuela and the Guianas."
+        ]
+      },
+      {
+        "type": "figures",
+        "wide": true,
+        "items": [
+          {
+            "kind": "sky",
+            "spec": -35,
+            "title": "Argentina / Chile",
+            "caption": "Sun in the north"
+          },
+          {
+            "kind": "sky",
+            "spec": -2,
+            "title": "Ecuador",
+            "caption": "Equatorial: overhead"
+          }
+        ]
+      }
+    ],
+    "roads": [
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yy",
+              "edge": "w"
+            },
+            "title": "BR"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yyd",
+              "edge": "w"
+            },
+            "title": "AR",
+            "caption": "Yellow for no passing"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "w"
+            },
+            "title": "CL"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wy",
+              "edge": "w"
+            },
+            "title": "UY",
+            "caption": "White dashes framed in yellow"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "Mercosur plates: Brazil (2018–), Argentina (2016–), Uruguay (2015–), Paraguay (2019–).",
+          "Argentina: A-frame concrete poles. Uruguay: painted white wooden poles and concrete. Chile: tapering poles; Spanish-style bollards."
+        ]
+      }
+    ],
+    "history": [
+      {
+        "type": "timeline",
+        "items": [
+          {
+            "year": 1494,
+            "event": "Treaty of Tordesillas splits the continent between Spain and Portugal"
+          },
+          {
+            "year": 1532,
+            "event": "Spanish conquest of the Inca"
+          },
+          {
+            "year": 1810,
+            "event": "Independence wars begin (to 1825)"
+          },
+          {
+            "year": 1822,
+            "event": "Brazil independent from Portugal"
+          },
+          {
+            "year": 1825,
+            "event": "Bolivia founded"
+          },
+          {
+            "year": 1828,
+            "event": "Uruguay independent"
+          },
+          {
+            "year": 1864,
+            "event": "Paraguayan War (to 1870)",
+            "tag": "War"
+          },
+          {
+            "year": 1879,
+            "event": "War of the Pacific: Bolivia loses its coast",
+            "tag": "War"
+          },
+          {
+            "year": 1932,
+            "event": "Chaco War (to 1935)",
+            "tag": "War"
+          },
+          {
+            "year": 1960,
+            "event": "Brasília becomes Brazil’s capital"
+          },
+          {
+            "year": 1973,
+            "event": "Pinochet coup in Chile"
+          },
+          {
+            "year": 1982,
+            "event": "Falklands War",
+            "tag": "War"
+          },
+          {
+            "year": 2014,
+            "event": "Brazil hosts the World Cup"
+          },
+          {
+            "year": 2016,
+            "event": "Rio de Janeiro Olympics"
+          }
+        ]
+      }
+    ]
+  },
+  "groups": [
+    {
+      "name": "Brazil",
+      "description": "Portuguese, red soil, slim poles.",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "name": "Southern Cone",
+      "description": "European-style towns, pampas, Patagonia.",
+      "countries": [
+        "AR",
+        "UY",
+        "CL",
+        "PY"
+      ]
+    },
+    {
+      "name": "Andes",
+      "description": "Mountains, adobe, painted walls.",
+      "countries": [
+        "PE",
+        "BO",
+        "EC",
+        "CO"
+      ]
+    }
+  ]
+}

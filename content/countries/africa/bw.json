@@ -1,0 +1,121 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "BW",
+  "name": "Botswana",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; **yellow edge lines**, white centre",
+    "Flat Kalahari bush: thorny acacia, pale sand, cattle and donkeys on the road",
+    "English and Setswana: “Ga” and “Mo” place names, “tsh”",
+    "Very straight empty roads; triangular bollards near towns",
+    "Triple white dividing lines appear sometimes"
+  ],
+  "language": {
+    "summary": "English and Setswana.",
+    "sample": "Gaborone · Mogoditshane · Kgosi",
+    "notes": [
+      "Setswana “Ga-” (place of) and “Mo-” prefixes",
+      "Afrikaans is rare compared with South Africa"
+    ]
+  },
+  "people": [
+    "Cattle culture; Choppies and Sefalana supermarkets",
+    "Low houses with tin roofs, kgotla meeting places"
+  ],
+  "environment": [
+    "Kalahari: flat, dry, thorny bush",
+    "Okavango Delta and Chobe in the north",
+    "Southern hemisphere: sun in the north"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "notes": [
+      "Reflectors by drainage culverts",
+      "Donkeys and cows on the road"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3; the back of the car is sometimes visible"
+  ],
+  "confusedWith": [
+    {
+      "code": "ZA",
+      "how": "South Africa is greener and busier, with Afrikaans"
+    },
+    {
+      "code": "NA",
+      "how": "Namibia is even emptier, with German names"
+    }
+  ],
+  "history": [
+    {
+      "year": 1885,
+      "event": "British Bechuanaland Protectorate"
+    },
+    {
+      "year": 1966,
+      "event": "Independence"
+    },
+    {
+      "year": 1967,
+      "event": "Diamonds found at Orapa"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Gaborone",
+      "center": [
+        -24.65,
+        25.91
+      ],
+      "clues": [
+        "Capital near South Africa"
+      ]
+    },
+    {
+      "name": "Francistown",
+      "center": [
+        -21.17,
+        27.51
+      ],
+      "clues": [
+        "Second city in the north-east"
+      ]
+    },
+    {
+      "name": "Maun & Okavango",
+      "center": [
+        -19.98,
+        23.42
+      ],
+      "clues": [
+        "Delta gateway, wetland"
+      ]
+    },
+    {
+      "name": "Kalahari (Ghanzi)",
+      "center": [
+        -21.7,
+        21.65
+      ],
+      "clues": [
+        "Very dry west, ranches"
+      ]
+    },
+    {
+      "name": "Kasane & Chobe",
+      "center": [
+        -17.8,
+        25.15
+      ],
+      "clues": [
+        "Elephants, river border"
+      ]
+    }
+  ]
+}

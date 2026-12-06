@@ -1,0 +1,138 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "JO",
+  "name": "Jordan",
+  "streetView": "official",
+  "tells": [
+    "Arabic with English on road signs",
+    "Yellow edge lines, white centre",
+    "Sand-coloured stone-block houses stacked on hills",
+    "Desert with occasional olive groves",
+    "Flat roofs with water tanks"
+  ],
+  "language": {
+    "summary": "Arabic; English widely used.",
+    "sample": "عمان · شارع · Amman",
+    "letters": [
+      "ع",
+      "ش",
+      "ا",
+      "ن"
+    ]
+  },
+  "people": [
+    "Mosques, Bedouin tents, Toyota pickups",
+    "Keffiyehs, coffee stalls"
+  ],
+  "environment": [
+    "Desert plateau, Jordan Valley below sea level",
+    "Green north with olives"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "notes": [
+      "Speed bumps and checkpoints"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3; the car has a black rear"
+  ],
+  "confusedWith": [
+    {
+      "code": "IL",
+      "how": "Israel has yellow plates and Hebrew"
+    },
+    {
+      "code": "PS",
+      "how": "Palestine: green-on-white plates"
+    },
+    {
+      "code": "AE",
+      "how": "UAE: much richer, skyscrapers"
+    }
+  ],
+  "history": [
+    {
+      "year": 1921,
+      "event": "Emirate of Transjordan under British mandate"
+    },
+    {
+      "year": 1946,
+      "event": "Independence"
+    },
+    {
+      "year": 1948,
+      "event": "War; the West Bank comes under Jordan (to 1967)",
+      "tag": "War"
+    },
+    {
+      "year": 1970,
+      "event": "Black September"
+    },
+    {
+      "year": 1994,
+      "event": "Peace treaty with Israel"
+    },
+    {
+      "year": 1999,
+      "event": "King Abdullah II"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Amman",
+      "center": [
+        31.95,
+        35.93
+      ],
+      "clues": [
+        "White-stone city on hills"
+      ]
+    },
+    {
+      "name": "Petra",
+      "center": [
+        30.33,
+        35.45
+      ],
+      "clues": [
+        "Red sandstone, Wadi Musa"
+      ]
+    },
+    {
+      "name": "Aqaba",
+      "center": [
+        29.53,
+        35
+      ],
+      "clues": [
+        "Red Sea port"
+      ]
+    },
+    {
+      "name": "Jordan Valley",
+      "center": [
+        32,
+        35.6
+      ],
+      "clues": [
+        "Farms below sea level"
+      ]
+    },
+    {
+      "name": "Irbid & north",
+      "center": [
+        32.55,
+        35.85
+      ],
+      "clues": [
+        "Olive groves, greener"
+      ]
+    }
+  ]
+}

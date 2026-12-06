@@ -1,0 +1,329 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "US",
+  "name": "United States",
+  "streetView": "official",
+  "tells": [
+    "**Double yellow** centre lines, white edges",
+    "Rectangular **SPEED LIMIT** signs in **mph**",
+    "Green guide signs; red-white-blue Interstate shields",
+    "Tall wooden poles with transformer cans; mailboxes on posts",
+    "Short plates that differ by state; many states have no front plate"
+  ],
+  "language": {
+    "summary": "English; Spanish is common in the South-west, Florida and big cities.",
+    "sample": "Main St · Speed Limit · Gas · Drive-thru",
+    "notes": [
+      "Street suffixes: St, Ave, Blvd, Rd, Hwy",
+      "Spanish place names across the South-west and California"
+    ]
+  },
+  "people": [
+    "Pickup trucks, strip malls, fast food, churches",
+    "Yellow school buses, US flags on houses",
+    "Detached wooden houses with lawns"
+  ],
+  "environment": [
+    "Every climate: deserts, prairies, forests, swamps, tundra",
+    "Western mountains, eastern forests, central plains"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yy",
+        "edge": "w"
+      },
+      {
+        "centre": "yyd",
+        "edge": "w",
+        "label": "Passing one way"
+      }
+    ],
+    "poles": [
+      {
+        "material": "wood",
+        "label": "Tall wooden pole, transformer can"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "speedSign": {
+      "value": 55,
+      "style": "us"
+    },
+    "directionSigns": [
+      {
+        "background": "g",
+        "foreground": "w",
+        "text": "I-80 West|Reno 12",
+        "label": "Green guide sign"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "text": "ABC 1234",
+      "shape": "us",
+      "topText": "STATE",
+      "label": "Design varies by state"
+    },
+    "notes": [
+      "Small green mile markers",
+      "No standard bollard; guardrail reflectors instead"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 1 to Gen 4; a blue car means Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "CA",
+      "how": "Canada: km/h, MAXIMUM signs, bilingual"
+    },
+    {
+      "code": "MX",
+      "how": "Mexico: Spanish, topes, ALTO"
+    },
+    {
+      "code": "AU",
+      "how": "Australia: drives on the left, white lines"
+    }
+  ],
+  "history": [
+    {
+      "year": 1776,
+      "event": "Declaration of Independence"
+    },
+    {
+      "year": 1861,
+      "event": "Civil War (to 1865)",
+      "tag": "War"
+    },
+    {
+      "year": 1869,
+      "event": "Transcontinental railroad"
+    },
+    {
+      "year": 1929,
+      "event": "Wall Street crash"
+    },
+    {
+      "year": 1941,
+      "event": "Enters WWII",
+      "tag": "War"
+    },
+    {
+      "year": 1956,
+      "event": "Interstate Highway Act"
+    },
+    {
+      "year": 1963,
+      "event": "Kennedy assassinated"
+    },
+    {
+      "year": 1969,
+      "event": "Moon landing"
+    },
+    {
+      "year": 2001,
+      "event": "September 11 attacks"
+    },
+    {
+      "year": 2008,
+      "event": "Financial crisis"
+    }
+  ],
+  "regions": [
+    {
+      "name": "New England",
+      "center": [
+        44,
+        -71.5
+      ],
+      "span": 3,
+      "clues": [
+        "Stone walls, white churches, clapboard houses",
+        "Autumn colours",
+        "Saltbox and Cape Cod houses with grey shingles",
+        "Granite stone walls running through the woods"
+      ]
+    },
+    {
+      "name": "New York City",
+      "center": [
+        40.71,
+        -74
+      ],
+      "clues": [
+        "Yellow cabs, skyscrapers, fire escapes",
+        "Brownstones and fire escapes",
+        "Yellow cabs; dense subway entrances"
+      ]
+    },
+    {
+      "name": "Mid-Atlantic",
+      "center": [
+        40.5,
+        -77.5
+      ],
+      "span": 3,
+      "clues": [
+        "Rolling farms, Amish country, brick towns",
+        "Red-brick row houses in Philadelphia and Baltimore",
+        "Big barns, some with Pennsylvania Dutch hex signs"
+      ]
+    },
+    {
+      "name": "Appalachia",
+      "center": [
+        37.5,
+        -81
+      ],
+      "span": 3,
+      "clues": [
+        "Forested hills, coal towns",
+        "Winding roads in narrow hollows; trailers and small churches",
+        "Dense deciduous forest, foggy ridges"
+      ]
+    },
+    {
+      "name": "Deep South",
+      "center": [
+        32.8,
+        -86
+      ],
+      "span": 3,
+      "clues": [
+        "Pine forests, red clay, kudzu, churches",
+        "Longleaf pine and live oaks with Spanish moss",
+        "Red clay road cuts; brick ranch houses; Dollar General stores"
+      ]
+    },
+    {
+      "name": "Florida",
+      "center": [
+        27.8,
+        -81.7
+      ],
+      "span": 3,
+      "clues": [
+        "Flat, palms, Spanish signs, no front plates",
+        "Flat land, palms, lakes and canals",
+        "Concrete-block houses with tile roofs; Spanish signs in Miami"
+      ]
+    },
+    {
+      "name": "Texas",
+      "center": [
+        31,
+        -99
+      ],
+      "span": 4,
+      "clues": [
+        "Wide roads, ranches, farm-to-market roads",
+        "Farm-to-Market (FM) road signs",
+        "Live oaks in the east, mesquite and desert in the west"
+      ]
+    },
+    {
+      "name": "Midwest",
+      "center": [
+        41.9,
+        -93
+      ],
+      "span": 4,
+      "clues": [
+        "Flat corn and soy on a perfect road grid",
+        "A road at every mile on a perfect grid",
+        "Red barns, silos and white farmhouses"
+      ]
+    },
+    {
+      "name": "Great Plains",
+      "center": [
+        44,
+        -100
+      ],
+      "span": 4,
+      "clues": [
+        "Wheat, grain elevators, endless horizon",
+        "Grain elevators beside railways",
+        "Shelterbelts of trees around lonely farmhouses"
+      ]
+    },
+    {
+      "name": "Rocky Mountains",
+      "center": [
+        39.5,
+        -106
+      ],
+      "span": 4,
+      "clues": [
+        "Pines and peaks, ski towns",
+        "Ponderosa pine and aspen",
+        "Snow fences beside high roads"
+      ]
+    },
+    {
+      "name": "South-west",
+      "center": [
+        34,
+        -111
+      ],
+      "span": 4,
+      "clues": [
+        "Desert, saguaro cacti, adobe",
+        "Saguaro cacti grow only in the Sonoran Desert (southern Arizona)",
+        "Flat-roofed adobe and stucco houses; red-rock mesas"
+      ]
+    },
+    {
+      "name": "California",
+      "center": [
+        36.7,
+        -119.4
+      ],
+      "span": 4,
+      "clues": [
+        "Golden hills, palms, metal poles",
+        "Older roads use raised Botts’ dots instead of painted lines",
+        "Oak savanna in the Central Valley foothills"
+      ]
+    },
+    {
+      "name": "Pacific Northwest",
+      "center": [
+        47.5,
+        -122
+      ],
+      "span": 3,
+      "clues": [
+        "Douglas fir, rain, mountains",
+        "Douglas fir, moss and rain",
+        "Mountain passes with snow sheds"
+      ]
+    },
+    {
+      "name": "Alaska",
+      "center": [
+        61.2,
+        -149.9
+      ],
+      "span": 5,
+      "clues": [
+        "Spruce, mountains, few roads",
+        "Spruce taiga, gravel shoulders, frost-heaved roads"
+      ]
+    },
+    {
+      "name": "Hawaii",
+      "center": [
+        21.3,
+        -157.8
+      ],
+      "span": 2,
+      "clues": [
+        "Volcanic islands, palms",
+        "Black volcanic rock, Hawaiian names with ʻokina (ʻ)"
+      ]
+    }
+  ]
+}

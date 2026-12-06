@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "LB",
+  "name": "Lebanon",
+  "streetView": "limited",
+  "tells": [
+    "Arabic with French and English",
+    "Dense hillside towns and cedar mountains",
+    "Trekker coverage only"
+  ],
+  "language": {
+    "summary": "Arabic; French and English widely used.",
+    "sample": "بيروت · Rue · Beyrouth"
+  },
+  "people": [
+    "Churches and mosques side by side"
+  ],
+  "environment": [
+    "Mediterranean coast, Mount Lebanon, Bekaa valley"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Trekker (Gen 3) only"
+  ],
+  "history": [
+    {
+      "year": 1920,
+      "event": "French mandate"
+    },
+    {
+      "year": 1943,
+      "event": "Independence"
+    },
+    {
+      "year": 1975,
+      "event": "Civil war (to 1990)",
+      "tag": "War"
+    },
+    {
+      "year": 2020,
+      "event": "Beirut port explosion"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Beirut",
+      "center": [
+        33.89,
+        35.5
+      ],
+      "clues": [
+        "Dense city by the sea"
+      ]
+    },
+    {
+      "name": "Byblos",
+      "center": [
+        34.12,
+        35.65
+      ],
+      "clues": [
+        "Ancient port"
+      ]
+    },
+    {
+      "name": "Baalbek",
+      "center": [
+        34,
+        36.2
+      ],
+      "clues": [
+        "Roman temples in the Bekaa"
+      ]
+    }
+  ]
+}

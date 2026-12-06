@@ -1,0 +1,121 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "KG",
+  "name": "Kyrgyzstan",
+  "streetView": "official",
+  "tells": [
+    "Kyrgyz and Russian in Cyrillic: **ң ө ү**",
+    "Huge Tian Shan mountains, yurts, horses",
+    "Old Ladas, Audis and Mercedes",
+    "White-painted pole bases and tree trunks"
+  ],
+  "language": {
+    "summary": "Kyrgyz and Russian.",
+    "sample": "Бишкек · Көчөсү · Дүкөн",
+    "letters": [
+      "ң",
+      "ө",
+      "ү"
+    ]
+  },
+  "people": [
+    "Yurts and horse culture; mosques",
+    "Soviet-era towns"
+  ],
+  "environment": [
+    "Mountains cover 90% of the country; Lake Issyk-Kul",
+    "Dry valleys, poplar rows"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "base": "w",
+        "label": "White-painted base"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3"
+  ],
+  "confusedWith": [
+    {
+      "code": "KZ",
+      "how": "Kazakh adds ә ғ қ ұ і"
+    },
+    {
+      "code": "MN",
+      "how": "Mongolia: no ң"
+    }
+  ],
+  "history": [
+    {
+      "year": 1876,
+      "event": "Russian conquest"
+    },
+    {
+      "year": 1936,
+      "event": "Kirghiz SSR"
+    },
+    {
+      "year": 1991,
+      "event": "Independence"
+    },
+    {
+      "year": 2005,
+      "event": "Tulip Revolution"
+    },
+    {
+      "year": 2010,
+      "event": "Revolution and violence in Osh"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Bishkek",
+      "center": [
+        42.87,
+        74.6
+      ],
+      "clues": [
+        "Leafy capital with Soviet blocks"
+      ]
+    },
+    {
+      "name": "Issyk-Kul",
+      "center": [
+        42.45,
+        77.2
+      ],
+      "clues": [
+        "Big mountain lake, resorts"
+      ]
+    },
+    {
+      "name": "Osh & Fergana",
+      "center": [
+        40.53,
+        72.8
+      ],
+      "clues": [
+        "South, Uzbek influence, bazaars"
+      ]
+    },
+    {
+      "name": "Naryn",
+      "center": [
+        41.43,
+        75.99
+      ],
+      "clues": [
+        "High cold valleys"
+      ]
+    }
+  ]
+}

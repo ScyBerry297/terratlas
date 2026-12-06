@@ -1,0 +1,205 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "CA",
+  "name": "Canada",
+  "streetView": "official",
+  "tells": [
+    "Yellow centre lines (often a single dashed line), white edges",
+    "**km/h**; rectangular **MAXIMUM** speed signs",
+    "Bilingual English/French; Quebec is French-only (**ARRÊT**)",
+    "Spruce, lakes and rock; snow poles",
+    "Plates differ by province (Quebec: “Je me souviens”)"
+  ],
+  "language": {
+    "summary": "English and French; Indigenous languages in the north.",
+    "sample": "Rue Principale · Main Street · ARRÊT · Dépanneur",
+    "notes": [
+      "Quebec: French-only signs",
+      "New Brunswick: bilingual",
+      "Inuktitut syllabics in Nunavut"
+    ]
+  },
+  "people": [
+    "Tim Hortons, hockey rinks, pickup trucks"
+  ],
+  "environment": [
+    "Boreal forest and the Canadian Shield; prairies; Rockies; Arctic"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      },
+      {
+        "centre": "yy",
+        "edge": "w"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "stopSign": "ARRÊT",
+    "speedSign": {
+      "value": 80,
+      "style": "ca"
+    },
+    "plate": {
+      "front": "w",
+      "text": "ABCD 123",
+      "shape": "us",
+      "topText": "ONTARIO",
+      "label": "Design varies by province"
+    }
+  },
+  "coverageNotes": [
+    "Gen 2, 3 and 4; some snowmobile coverage"
+  ],
+  "confusedWith": [
+    {
+      "code": "US",
+      "how": "USA: mph, SPEED LIMIT signs"
+    },
+    {
+      "code": "NO",
+      "how": "Norway: also yellow centre lines but European signs"
+    }
+  ],
+  "history": [
+    {
+      "year": 1534,
+      "event": "Cartier claims land for France"
+    },
+    {
+      "year": 1763,
+      "event": "New France passes to Britain"
+    },
+    {
+      "year": 1867,
+      "event": "Confederation"
+    },
+    {
+      "year": 1885,
+      "event": "Transcontinental railway completed"
+    },
+    {
+      "year": 1965,
+      "event": "Maple leaf flag adopted"
+    },
+    {
+      "year": 1977,
+      "event": "Road signs switch to km/h"
+    },
+    {
+      "year": 1982,
+      "event": "Constitution patriated"
+    },
+    {
+      "year": 1999,
+      "event": "Nunavut created"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Toronto & Southern Ontario",
+      "center": [
+        43.65,
+        -79.38
+      ],
+      "clues": [
+        "Suburbs, highways, farmland",
+        "400-series highways, brick suburbs"
+      ]
+    },
+    {
+      "name": "Northern Ontario",
+      "center": [
+        48.4,
+        -81.3
+      ],
+      "span": 4,
+      "clues": [
+        "Rock, lakes, spruce"
+      ]
+    },
+    {
+      "name": "Quebec",
+      "center": [
+        46.8,
+        -71.2
+      ],
+      "span": 3,
+      "clues": [
+        "French signs, tin roofs, churches",
+        "Tin roofs, big Catholic churches, French-only signs"
+      ]
+    },
+    {
+      "name": "Maritimes",
+      "center": [
+        45.5,
+        -63.5
+      ],
+      "span": 3,
+      "clues": [
+        "Fishing villages, bilingual New Brunswick"
+      ]
+    },
+    {
+      "name": "Newfoundland",
+      "center": [
+        48.5,
+        -56
+      ],
+      "span": 3,
+      "clues": [
+        "Colourful houses on rock",
+        "Rocky coast, bright saltbox houses"
+      ]
+    },
+    {
+      "name": "Prairies",
+      "center": [
+        51,
+        -104
+      ],
+      "span": 4,
+      "clues": [
+        "Flat wheat fields, grain elevators",
+        "Grain elevators and huge flat fields"
+      ]
+    },
+    {
+      "name": "Alberta",
+      "center": [
+        52,
+        -114
+      ],
+      "span": 4,
+      "clues": [
+        "Rockies foothills, oil"
+      ]
+    },
+    {
+      "name": "British Columbia",
+      "center": [
+        49.5,
+        -121
+      ],
+      "span": 4,
+      "clues": [
+        "Mountains and coastal rainforest",
+        "Cedar and fir rainforest, mountains"
+      ]
+    },
+    {
+      "name": "Yukon & north",
+      "center": [
+        60.7,
+        -135
+      ],
+      "span": 5,
+      "clues": [
+        "Remote, gravel highways"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "CO",
+  "name": "Colombia",
+  "streetView": "official",
+  "tells": [
+    "Spanish; **yellow centre lines**, white edges",
+    "Mountains everywhere: three Andean ranges",
+    "**Yellow plates** (front and rear)",
+    "Colourful colonial towns; motorbikes everywhere"
+  ],
+  "language": {
+    "summary": "Spanish.",
+    "sample": "Carrera 7 · Calle 26 · Tienda · PARE",
+    "notes": [
+      "Grid addresses: “Carrera” and “Calle” with numbers"
+    ]
+  },
+  "people": [
+    "Coffee farms, Catholic churches, chivas (party buses)"
+  ],
+  "environment": [
+    "Andes, coffee region, Caribbean coast, Amazon, llanos"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      },
+      {
+        "centre": "yy",
+        "edge": "w"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "stopSign": "PARE",
+    "plate": {
+      "front": "y",
+      "text": "ABC 123"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 (black or white car, mostly blurred) and Gen 4 (dark grey car)"
+  ],
+  "confusedWith": [
+    {
+      "code": "EC",
+      "how": "Ecuador: white plates, double guardrails"
+    },
+    {
+      "code": "PE",
+      "how": "Peru: desert coast"
+    }
+  ],
+  "history": [
+    {
+      "year": 1819,
+      "event": "Independence (Gran Colombia)"
+    },
+    {
+      "year": 1903,
+      "event": "Panama separates"
+    },
+    {
+      "year": 1948,
+      "event": "La Violencia begins",
+      "tag": "War"
+    },
+    {
+      "year": 1964,
+      "event": "FARC formed"
+    },
+    {
+      "year": 2016,
+      "event": "Peace agreement with FARC"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Bogotá",
+      "center": [
+        4.71,
+        -74.07
+      ],
+      "clues": [
+        "High plateau capital, brick buildings"
+      ]
+    },
+    {
+      "name": "Medellín",
+      "center": [
+        6.25,
+        -75.56
+      ],
+      "clues": [
+        "Valley city, hills"
+      ]
+    },
+    {
+      "name": "Coffee region",
+      "center": [
+        4.8,
+        -75.7
+      ],
+      "clues": [
+        "Green hills, wax palms"
+      ]
+    },
+    {
+      "name": "Caribbean coast",
+      "center": [
+        10.4,
+        -75.5
+      ],
+      "clues": [
+        "Cartagena, heat"
+      ]
+    },
+    {
+      "name": "Cali",
+      "center": [
+        3.45,
+        -76.53
+      ],
+      "clues": [
+        "Sugar cane valley"
+      ]
+    },
+    {
+      "name": "Santander",
+      "center": [
+        7.12,
+        -73.12
+      ],
+      "clues": [
+        "Canyons, colonial towns"
+      ]
+    }
+  ]
+}

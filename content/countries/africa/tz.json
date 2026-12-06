@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "TZ",
+  "name": "Tanzania",
+  "streetView": "limited",
+  "tells": [
+    "Drives on the **left**; Swahili everywhere",
+    "Trekker-only coverage (plus boats in Gombe)",
+    "Zanzibar: Arab-Swahili stone town with carved doors"
+  ],
+  "language": {
+    "summary": "Swahili and English.",
+    "sample": "Karibu · Duka · Barabara"
+  },
+  "environment": [
+    "Savanna, Kilimanjaro, Indian Ocean coast"
+  ],
+  "coverageNotes": [
+    "Gen 3 trekker only, no car"
+  ],
+  "history": [
+    {
+      "year": 1885,
+      "event": "German East Africa"
+    },
+    {
+      "year": 1919,
+      "event": "British Tanganyika"
+    },
+    {
+      "year": 1961,
+      "event": "Tanganyika independent"
+    },
+    {
+      "year": 1964,
+      "event": "Union with Zanzibar forms Tanzania"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Dar es Salaam",
+      "center": [
+        -6.79,
+        39.21
+      ],
+      "clues": [
+        "Largest city"
+      ]
+    },
+    {
+      "name": "Zanzibar",
+      "center": [
+        -6.16,
+        39.19
+      ],
+      "clues": [
+        "Stone Town"
+      ]
+    },
+    {
+      "name": "Kilimanjaro",
+      "center": [
+        -3.07,
+        37.35
+      ],
+      "clues": [
+        "Highest mountain in Africa"
+      ]
+    }
+  ]
+}

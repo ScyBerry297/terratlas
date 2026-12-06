@@ -1,0 +1,172 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "EE",
+  "name": "Estonia",
+  "streetView": "official",
+  "tells": [
+    "Estonian: **õ ä ö ü** and doubled vowels (“maantee”, “küla”)",
+    "Black-and-white bollards, sometimes a **yellow** reflector at junctions",
+    "Flat pine and birch forest, wooden houses",
+    "Plates: white, EU strip **EST**",
+    "Russian-speaking north-east around Narva"
+  ],
+  "language": {
+    "summary": "Estonian; Russian in Ida-Viru and parts of Tallinn.",
+    "sample": "Tallinna maantee · Pood · Apteek",
+    "letters": [
+      "õ",
+      "ä",
+      "ö",
+      "ü"
+    ],
+    "notes": [
+      "õ is the giveaway",
+      "Lots of double vowels: maantee (highway), tänav (street), küla (village)"
+    ]
+  },
+  "people": [
+    "Wooden farmhouses, Soviet blocks in towns",
+    "Saunas, bog boardwalks",
+    "Lutheran churches with tall spires"
+  ],
+  "environment": [
+    "Very flat; forest covers half the country",
+    "Islands (Saaremaa) with junipers and windmills",
+    "Long snowy winters"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "w",
+        "label": "Generic: white reflector"
+      },
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "y",
+        "label": "At junctions: yellow reflector"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "label": "Concrete and wooden poles"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "EST",
+      "text": "123 ABC"
+    },
+    "notes": [
+      "Yellow-and-black sticks mark buried cables",
+      "Gravel roads are common in the countryside"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "LV",
+      "how": "Latvian has ā ē ī ū ķ ļ ņ"
+    },
+    {
+      "code": "FI",
+      "how": "Finnish has no õ, and Finland has yellow-backed warning signs"
+    },
+    {
+      "code": "LT",
+      "how": "Lithuanian uses ė į ų"
+    }
+  ],
+  "history": [
+    {
+      "year": 1918,
+      "event": "Independence"
+    },
+    {
+      "year": 1940,
+      "event": "Soviet occupation"
+    },
+    {
+      "year": 1941,
+      "event": "German occupation",
+      "tag": "War"
+    },
+    {
+      "year": 1944,
+      "event": "Back under Soviet rule"
+    },
+    {
+      "year": 1991,
+      "event": "Independence restored"
+    },
+    {
+      "year": 2004,
+      "event": "Joins NATO"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Tallinn",
+      "center": [
+        59.44,
+        24.75
+      ],
+      "clues": [
+        "Medieval old town, Soviet suburbs, new glass towers"
+      ]
+    },
+    {
+      "name": "Tartu & the south",
+      "center": [
+        58.38,
+        26.72
+      ],
+      "clues": [
+        "University town, rolling hills, lakes"
+      ]
+    },
+    {
+      "name": "Ida-Viru (Narva)",
+      "center": [
+        59.38,
+        28.2
+      ],
+      "clues": [
+        "Russian-speaking, oil-shale industry"
+      ]
+    },
+    {
+      "name": "Pärnu & west coast",
+      "center": [
+        58.38,
+        24.5
+      ],
+      "clues": [
+        "Beaches and bogs"
+      ]
+    },
+    {
+      "name": "Saaremaa",
+      "center": [
+        58.4,
+        22.5
+      ],
+      "clues": [
+        "Island with windmills and juniper"
+      ]
+    }
+  ]
+}

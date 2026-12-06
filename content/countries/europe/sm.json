@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "SM",
+  "name": "San Marino",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "Hilltop microstate on Mount Titano, surrounded by Italy",
+    "Bollards: white with **black caps** holding a white or red square",
+    "Italian language; stone towers"
+  ],
+  "language": {
+    "summary": "Italian.",
+    "sample": "Via del Voltone · Città di San Marino"
+  },
+  "people": [
+    "Medieval towers, duty-free shops"
+  ],
+  "environment": [
+    "Steep limestone ridge, Apennine foothills"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "cap",
+        "body": "w",
+        "accent": "k",
+        "reflector": "r",
+        "reflectorShape": "sq",
+        "label": "Black cap with a red or white square"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Fully covered"
+  ],
+  "confusedWith": [
+    {
+      "code": "IT",
+      "how": "Italy around it: Italian plates"
+    }
+  ],
+  "history": [
+    {
+      "year": 301,
+      "event": "Traditional founding date"
+    },
+    {
+      "year": 1600,
+      "event": "Constitution still in force today"
+    },
+    {
+      "year": 1862,
+      "event": "Friendship treaty with Italy"
+    }
+  ],
+  "regions": [
+    {
+      "name": "City of San Marino",
+      "center": [
+        43.936,
+        12.447
+      ],
+      "span": 0.05,
+      "clues": [
+        "Towers on the cliff"
+      ]
+    },
+    {
+      "name": "Borgo Maggiore",
+      "center": [
+        43.94,
+        12.452
+      ],
+      "span": 0.05,
+      "clues": [
+        "Town below the ridge"
+      ]
+    },
+    {
+      "name": "Serravalle",
+      "center": [
+        43.97,
+        12.48
+      ],
+      "span": 0.05,
+      "clues": [
+        "Largest town, flatter"
+      ]
+    }
+  ]
+}

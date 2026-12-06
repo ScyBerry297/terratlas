@@ -1,0 +1,180 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "UA",
+  "name": "Ukraine",
+  "streetView": "official",
+  "tells": [
+    "Ukrainian Cyrillic: **і ї є ґ** (no ы or э)",
+    "White-painted bases on poles and tree trunks",
+    "Flat black-earth fields, sunflowers, poplars",
+    "Plates: white with a blue strip and **UA**",
+    "Soviet blocks; churches with gold or green domes"
+  ],
+  "language": {
+    "summary": "Ukrainian; Russian widely understood; Hungarian and Romanian in the far west.",
+    "sample": "Вулиця Шевченка · Аптека · Магазин · Продукти",
+    "letters": [
+      "і",
+      "ї",
+      "є",
+      "ґ"
+    ],
+    "notes": [
+      "“Вулиця” (street) vs Russian “Улица”",
+      "“Продукти” (groceries) vs Russian “Продукты”"
+    ]
+  },
+  "people": [
+    "Orthodox and Greek Catholic churches",
+    "Marshrutka minibuses, Ladas and Daewoos"
+  ],
+  "environment": [
+    "Steppe and black soil; Carpathians in the west",
+    "Hot summers, snowy winters"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "base": "w",
+        "label": "Painted white base"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "UA",
+      "text": "AA 1234 BB"
+    }
+  },
+  "coverageNotes": [
+    "Mostly Gen 3 imagery from before 2022"
+  ],
+  "confusedWith": [
+    {
+      "code": "RU",
+      "how": "Russian has ы э ъ"
+    },
+    {
+      "code": "BY",
+      "how": "Belarusian has ў"
+    },
+    {
+      "code": "PL",
+      "how": "Western Ukraine looks Polish — check the script"
+    }
+  ],
+  "history": [
+    {
+      "year": 988,
+      "event": "Kyivan Rus’ adopts Christianity"
+    },
+    {
+      "year": 1922,
+      "event": "Ukrainian SSR in the USSR"
+    },
+    {
+      "year": 1932,
+      "event": "Holodomor famine"
+    },
+    {
+      "year": 1986,
+      "event": "Chernobyl disaster"
+    },
+    {
+      "year": 1991,
+      "event": "Independence"
+    },
+    {
+      "year": 2004,
+      "event": "Orange Revolution"
+    },
+    {
+      "year": 2014,
+      "event": "Euromaidan; Crimea annexed; war in Donbas",
+      "tag": "War"
+    },
+    {
+      "year": 2022,
+      "event": "Full-scale Russian invasion",
+      "tag": "War"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Kyiv",
+      "center": [
+        50.45,
+        30.52
+      ],
+      "clues": [
+        "Capital, golden domes, wide avenues"
+      ]
+    },
+    {
+      "name": "Lviv & west",
+      "center": [
+        49.84,
+        24.03
+      ],
+      "clues": [
+        "Austro-Hungarian towns, Greek Catholic churches"
+      ]
+    },
+    {
+      "name": "Carpathians",
+      "center": [
+        48.4,
+        24.5
+      ],
+      "clues": [
+        "Wooden churches, mountains"
+      ]
+    },
+    {
+      "name": "Odesa & south",
+      "center": [
+        46.48,
+        30.73
+      ],
+      "clues": [
+        "Black Sea, steppe"
+      ]
+    },
+    {
+      "name": "Kharkiv & east",
+      "center": [
+        49.99,
+        36.23
+      ],
+      "clues": [
+        "Industrial, Russian widely spoken"
+      ]
+    },
+    {
+      "name": "Central steppe",
+      "center": [
+        48.5,
+        32.3
+      ],
+      "clues": [
+        "Endless wheat and sunflowers"
+      ]
+    },
+    {
+      "name": "Zakarpattia",
+      "center": [
+        48.62,
+        22.3
+      ],
+      "clues": [
+        "Hungarian names near the border"
+      ]
+    }
+  ]
+}

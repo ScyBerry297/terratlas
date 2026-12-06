@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "MO",
+  "name": "Macau",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "**Portuguese and Chinese** on street signs (“Rua”, “Avenida” + 街)",
+    "Drives on the **left**",
+    "Plates: **black** with white text",
+    "Casinos, pastel colonial buildings, calçada pavements"
+  ],
+  "language": {
+    "summary": "Cantonese (Traditional Chinese) and Portuguese.",
+    "sample": "Rua do Campo · 新馬路 · Avenida"
+  },
+  "people": [
+    "Casinos, Catholic churches, Chinese temples"
+  ],
+  "environment": [
+    "Subtropical peninsula and islands"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "plate": {
+      "front": "k",
+      "textColor": "w",
+      "text": "MA-12-34"
+    }
+  },
+  "coverageNotes": [
+    "Gen 2"
+  ],
+  "confusedWith": [
+    {
+      "code": "HK",
+      "how": "Hong Kong: English and Chinese, UK-style plates"
+    }
+  ],
+  "history": [
+    {
+      "year": 1557,
+      "event": "Portuguese settlement"
+    },
+    {
+      "year": 1887,
+      "event": "Formal Portuguese colony"
+    },
+    {
+      "year": 1999,
+      "event": "Handover to China"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Macau Peninsula",
+      "center": [
+        22.19,
+        113.54
+      ],
+      "span": 0.06,
+      "clues": [
+        "Old town, Portuguese signs"
+      ]
+    },
+    {
+      "name": "Taipa & Cotai",
+      "center": [
+        22.15,
+        113.56
+      ],
+      "span": 0.06,
+      "clues": [
+        "Casino resorts"
+      ]
+    }
+  ]
+}

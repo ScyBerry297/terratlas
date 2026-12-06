@@ -1,0 +1,162 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "IE",
+  "name": "Ireland",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**, but warning signs are **yellow diamonds** (UK uses triangles)",
+    "**Dashed yellow edge lines** on national roads",
+    "Bilingual Irish/English signs; distances in **km**",
+    "Plates: white with EU strip **IRL**, year–county–number (e.g. 191-D-1234)",
+    "Green fields with stone walls and hedges"
+  ],
+  "language": {
+    "summary": "English and Irish (Gaeilge).",
+    "sample": "Baile Átha Cliath · An Lár · Bóthar · Gaeltacht",
+    "letters": [
+      "á",
+      "é",
+      "í",
+      "ó",
+      "ú",
+      "bh",
+      "mh"
+    ],
+    "notes": [
+      "Irish names appear in italics beside English",
+      "Gaeltacht areas on the west coast show Irish only"
+    ]
+  },
+  "people": [
+    "Painted pub fronts, Catholic churches, bungalows in the countryside",
+    "GAA pitches; Applegreen, Circle K and Maxol petrol stations"
+  ],
+  "environment": [
+    "Very green and rolling; stone walls and bogs in the west",
+    "Mild, wet, cloudy"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "yd"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "speedSign": {
+      "value": 100,
+      "style": "ring",
+      "caption": "km/h"
+    },
+    "plate": {
+      "front": "w",
+      "euStrip": "IRL",
+      "text": "191-D-1234"
+    },
+    "notes": [
+      "Speed signs print “km/h” inside the ring",
+      "Wooden poles everywhere"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "GB",
+      "how": "UK: red-bordered triangles, mph, yellow rear plates, white edge lines"
+    },
+    {
+      "code": "IM",
+      "how": "Isle of Man: UK signs, Manx plates"
+    }
+  ],
+  "history": [
+    {
+      "year": 1801,
+      "event": "Act of Union with Britain"
+    },
+    {
+      "year": 1845,
+      "event": "Great Famine (to 1852)"
+    },
+    {
+      "year": 1916,
+      "event": "Easter Rising"
+    },
+    {
+      "year": 1922,
+      "event": "Irish Free State; Northern Ireland stays in the UK"
+    },
+    {
+      "year": 1949,
+      "event": "Republic of Ireland"
+    },
+    {
+      "year": 1998,
+      "event": "Good Friday Agreement"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Dublin",
+      "center": [
+        53.35,
+        -6.26
+      ],
+      "clues": [
+        "Georgian terraces, buses, bilingual street signs"
+      ]
+    },
+    {
+      "name": "Galway & Connemara",
+      "center": [
+        53.45,
+        -9.6
+      ],
+      "clues": [
+        "Stone walls, bogs, Irish-only Gaeltacht signs"
+      ]
+    },
+    {
+      "name": "Kerry & Cork",
+      "center": [
+        51.95,
+        -9.5
+      ],
+      "clues": [
+        "Mountains and peninsulas in the south-west"
+      ]
+    },
+    {
+      "name": "Donegal",
+      "center": [
+        54.9,
+        -8.1
+      ],
+      "clues": [
+        "Rugged north-west, Irish-only signs"
+      ]
+    },
+    {
+      "name": "Midlands",
+      "center": [
+        53.4,
+        -7.6
+      ],
+      "clues": [
+        "Flat bogs and farmland"
+      ]
+    },
+    {
+      "name": "Clare & the Burren",
+      "center": [
+        52.95,
+        -9
+      ],
+      "clues": [
+        "Bare limestone and cliffs"
+      ]
+    }
+  ]
+}

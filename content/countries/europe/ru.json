@@ -1,0 +1,238 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "RU",
+  "name": "Russia",
+  "streetView": "official",
+  "tells": [
+    "Russian Cyrillic: **ы э ъ ё**",
+    "White-painted bases on poles and tree trunks",
+    "Wide roads, birch forest, Ladas, Soviet blocks",
+    "Plates: white with a **RUS** region box",
+    "Black-and-white kerbs and guardrails"
+  ],
+  "language": {
+    "summary": "Russian; plus Tatar, Bashkir, Chechen and many others.",
+    "sample": "Улица Ленина · Магазин · Аптека · Продукты",
+    "letters": [
+      "ы",
+      "э",
+      "ъ",
+      "ё",
+      "ж",
+      "щ"
+    ],
+    "notes": [
+      "“Продукты” (groceries) signs everywhere",
+      "Tatar (Kazan) adds ә ө ү җ ң һ"
+    ]
+  },
+  "people": [
+    "Onion-domed Orthodox churches; Lenin statues",
+    "Wooden izbas with carved window frames",
+    "Lada, UAZ, KAMAZ trucks"
+  ],
+  "environment": [
+    "Taiga (birch and pine), steppe in the south, tundra in the north",
+    "Very cold winters",
+    "Huge distances"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "w",
+        "diagonalBand": true,
+        "label": "Common style: slanted black band"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "base": "w",
+        "label": "White-painted base"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "text": "А123ВС 77",
+      "label": "Region code box on the right"
+    }
+  },
+  "coverageNotes": [
+    "Mostly Gen 3; the Google car is usually black with a long antenna, white in some regions"
+  ],
+  "confusedWith": [
+    {
+      "code": "UA",
+      "how": "Ukrainian: і ї є ґ, no ы"
+    },
+    {
+      "code": "BY",
+      "how": "Belarusian: ў"
+    },
+    {
+      "code": "KZ",
+      "how": "Kazakh adds ә ғ қ ң"
+    }
+  ],
+  "history": [
+    {
+      "year": 1721,
+      "event": "Russian Empire proclaimed"
+    },
+    {
+      "year": 1861,
+      "event": "Serfs emancipated"
+    },
+    {
+      "year": 1917,
+      "event": "Revolution"
+    },
+    {
+      "year": 1922,
+      "event": "USSR founded"
+    },
+    {
+      "year": 1941,
+      "event": "German invasion",
+      "tag": "War"
+    },
+    {
+      "year": 1957,
+      "event": "Sputnik"
+    },
+    {
+      "year": 1991,
+      "event": "USSR dissolves"
+    },
+    {
+      "year": 2014,
+      "event": "Annexes Crimea"
+    },
+    {
+      "year": 2022,
+      "event": "Full-scale invasion of Ukraine",
+      "tag": "War"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Moscow",
+      "center": [
+        55.75,
+        37.62
+      ],
+      "clues": [
+        "Huge avenues, Stalinist towers",
+        "Stalinist towers, wide prospekts, heavy traffic"
+      ]
+    },
+    {
+      "name": "St Petersburg",
+      "center": [
+        59.93,
+        30.33
+      ],
+      "clues": [
+        "Canals, imperial façades",
+        "Canals, neoclassical façades, flat land"
+      ]
+    },
+    {
+      "name": "Kaliningrad",
+      "center": [
+        54.71,
+        20.51
+      ],
+      "clues": [
+        "Exclave on the Baltic, German-era buildings",
+        "German red-brick buildings, Baltic coast"
+      ]
+    },
+    {
+      "name": "Volga (Kazan)",
+      "center": [
+        55.79,
+        49.12
+      ],
+      "clues": [
+        "Tatar/Russian bilingual signs, mosques",
+        "Mosques beside Orthodox churches"
+      ]
+    },
+    {
+      "name": "Sochi & Caucasus",
+      "center": [
+        43.6,
+        39.73
+      ],
+      "clues": [
+        "Subtropical coast, palms, mountains",
+        "Palms and Black Sea beaches"
+      ]
+    },
+    {
+      "name": "Urals (Yekaterinburg)",
+      "center": [
+        56.84,
+        60.6
+      ],
+      "clues": [
+        "Industrial cities, forest",
+        "Factory towns among forest"
+      ]
+    },
+    {
+      "name": "Siberia (Novosibirsk)",
+      "center": [
+        55.03,
+        82.92
+      ],
+      "clues": [
+        "Flat taiga, wooden houses",
+        "Birch and pine taiga; wooden houses with carved window frames"
+      ]
+    },
+    {
+      "name": "Lake Baikal",
+      "center": [
+        52.3,
+        104.3
+      ],
+      "clues": [
+        "Irkutsk, Buryat culture",
+        "Buryat Buddhist temples (datsans)"
+      ]
+    },
+    {
+      "name": "Far East (Vladivostok)",
+      "center": [
+        43.12,
+        131.89
+      ],
+      "clues": [
+        "Right-hand-drive Japanese cars on right-hand roads",
+        "Hilly coast; most cars are right-hand drive"
+      ]
+    },
+    {
+      "name": "Murmansk",
+      "center": [
+        68.97,
+        33.07
+      ],
+      "clues": [
+        "Arctic port, tundra",
+        "Treeless tundra, snow most of the year"
+      ]
+    }
+  ]
+}

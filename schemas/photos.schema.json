@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://terratlas.app/schemas/photos.schema.json",
+  "title": "Terratlas photo credits",
+  "description": "content/photos.json: one entry per image in assets/photos/. Every photo needs an open licence and an author.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["file", "country", "ll", "author", "caption", "license", "source"],
+    "additionalProperties": false,
+    "properties": {
+      "file": { "type": "string", "pattern": "^[a-z0-9_-]+\\.(jpg|jpeg|png|webp)$" },
+      "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
+      "ll": { "$ref": "country.schema.json#/$defs/latLon" },
+      "author": { "type": "string", "minLength": 1 },
+      "sourceId": { "type": "string", "description": "Mapillary image key (used for the 'view original' link)." },
+      "caption": { "type": "string", "minLength": 1 },
+      "license": { "type": "string", "description": "e.g. CC BY-SA 4.0, CC BY 4.0, CC0" },
+      "source": { "type": "string" },
+      "url": { "type": "string", "description": "Link to the original if it is not on Mapillary." }
+    }
+  }
+}

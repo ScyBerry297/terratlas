@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "CN",
+  "name": "China",
+  "streetView": "limited",
+  "tells": [
+    "Simplified Chinese characters",
+    "Very little official coverage (some trekker and tourist sites)",
+    "Yellow centre lines, white edges"
+  ],
+  "language": {
+    "summary": "Mandarin (Simplified Chinese).",
+    "sample": "北京市 · 中山路 · 停",
+    "letters": [
+      "们",
+      "区",
+      "东"
+    ]
+  },
+  "people": [
+    "Vast cities, electric scooters"
+  ],
+  "environment": [
+    "Everything from desert to subtropical karst"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ],
+    "warningSign": "triangle-yellow-black",
+    "stopSign": "停"
+  },
+  "coverageNotes": [
+    "Trekker only"
+  ],
+  "history": [
+    {
+      "year": 1912,
+      "event": "Republic of China"
+    },
+    {
+      "year": 1949,
+      "event": "People’s Republic founded"
+    },
+    {
+      "year": 1966,
+      "event": "Cultural Revolution"
+    },
+    {
+      "year": 1978,
+      "event": "Reform and opening up"
+    },
+    {
+      "year": 1989,
+      "event": "Tiananmen Square protests"
+    },
+    {
+      "year": 2008,
+      "event": "Beijing Olympics"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Beijing",
+      "center": [
+        39.9,
+        116.4
+      ],
+      "clues": [
+        "Capital"
+      ]
+    },
+    {
+      "name": "Shanghai",
+      "center": [
+        31.23,
+        121.47
+      ],
+      "clues": [
+        "Megacity"
+      ]
+    },
+    {
+      "name": "Guilin",
+      "center": [
+        25.27,
+        110.29
+      ],
+      "clues": [
+        "Karst"
+      ]
+    }
+  ]
+}

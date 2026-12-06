@@ -1,0 +1,176 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "CZ",
+  "name": "Czechia",
+  "streetView": "official",
+  "tells": [
+    "Bollards: white with a **black top** and **two orange** reflectors; white square on the back",
+    "Czech letters **ě ř ů**",
+    "Plates: white, EU strip **CZ**, format 1AB 2345",
+    "Motorway signs **green**",
+    "Avenues of fruit trees along country roads"
+  ],
+  "language": {
+    "summary": "Czech.",
+    "sample": "Náměstí Míru · Potraviny · Lékárna · Hospoda",
+    "letters": [
+      "ě",
+      "ř",
+      "ů",
+      "č",
+      "š",
+      "ž"
+    ],
+    "notes": [
+      "ř and ů are found only in Czech",
+      "Potraviny (groceries) and Hospoda (pub) signs"
+    ]
+  },
+  "people": [
+    "Baroque towns around big squares; castles on hills",
+    "Pubs with Pilsner and Kozel signs; Škoda cars",
+    "Weekend cottage (chata) culture"
+  ],
+  "environment": [
+    "Rolling Bohemian farmland with rapeseed and forest",
+    "Border mountains: Krkonoše, Šumava",
+    "Continental climate"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "cap",
+        "body": "w",
+        "accent": "k",
+        "reflector": "o",
+        "reflectorShape": "2rect",
+        "back": {
+          "style": "band",
+          "reflector": "w",
+          "reflectorShape": "sq"
+        },
+        "label": "Two orange rectangles front, white square back"
+      }
+    ],
+    "directionSigns": [
+      {
+        "background": "g",
+        "foreground": "w",
+        "text": "Praha 35",
+        "label": "Motorways: green"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "CZ",
+      "text": "1AB 2345"
+    }
+  },
+  "coverageNotes": [
+    "Fully covered with Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "SK",
+      "how": "Slovak bollards have one white or orange reflector; Slovak uses ľ ô ä"
+    },
+    {
+      "code": "PL",
+      "how": "Polish bollards have a red band; Polish has ł ą ę"
+    }
+  ],
+  "history": [
+    {
+      "year": 1918,
+      "event": "Czechoslovakia founded"
+    },
+    {
+      "year": 1938,
+      "event": "Munich Agreement hands the Sudetenland to Germany"
+    },
+    {
+      "year": 1948,
+      "event": "Communist coup"
+    },
+    {
+      "year": 1968,
+      "event": "Prague Spring crushed"
+    },
+    {
+      "year": 1989,
+      "event": "Velvet Revolution"
+    },
+    {
+      "year": 1993,
+      "event": "Peaceful split from Slovakia"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Prague",
+      "center": [
+        50.08,
+        14.42
+      ],
+      "clues": [
+        "Capital with trams, cobbles and red roofs"
+      ]
+    },
+    {
+      "name": "West Bohemia",
+      "center": [
+        50,
+        13
+      ],
+      "clues": [
+        "Plzeň and the spa towns (Karlovy Vary)"
+      ]
+    },
+    {
+      "name": "South Bohemia",
+      "center": [
+        49,
+        14.5
+      ],
+      "clues": [
+        "Fish ponds and Český Krumlov"
+      ]
+    },
+    {
+      "name": "Moravia (Brno)",
+      "center": [
+        49.2,
+        16.6
+      ],
+      "clues": [
+        "Flatter, vineyards in the south"
+      ]
+    },
+    {
+      "name": "Krkonoše",
+      "center": [
+        50.7,
+        15.6
+      ],
+      "clues": [
+        "Mountains and ski villages"
+      ]
+    },
+    {
+      "name": "Ostrava & Silesia",
+      "center": [
+        49.83,
+        18.29
+      ],
+      "clues": [
+        "Industrial north-east"
+      ]
+    }
+  ]
+}

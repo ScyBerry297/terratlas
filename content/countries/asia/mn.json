@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "MN",
+  "name": "Mongolia",
+  "streetView": "official",
+  "tells": [
+    "Mongolian **Cyrillic** with **ө ү**",
+    "Endless grassland steppe and white gers (yurts)",
+    "Right-hand traffic but many right-hand-drive Japanese imports (Prius!)",
+    "Few paved roads; dirt tracks across the steppe"
+  ],
+  "language": {
+    "summary": "Mongolian (Cyrillic); traditional vertical script on some signs.",
+    "sample": "Улаанбаатар · Гудамж · Дэлгүүр",
+    "letters": [
+      "ө",
+      "ү"
+    ]
+  },
+  "people": [
+    "Gers, horses, Buddhist monasteries",
+    "Wrestling and Naadam festival"
+  ],
+  "environment": [
+    "Treeless steppe, Gobi desert, forested north"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3; the car has a distinctive look"
+  ],
+  "confusedWith": [
+    {
+      "code": "KG",
+      "how": "Kyrgyz has ң"
+    },
+    {
+      "code": "RU",
+      "how": "Russian has no ө or ү"
+    }
+  ],
+  "history": [
+    {
+      "year": 1206,
+      "event": "Genghis Khan unites the Mongols"
+    },
+    {
+      "year": 1691,
+      "event": "Qing rule"
+    },
+    {
+      "year": 1911,
+      "event": "Independence from China declared"
+    },
+    {
+      "year": 1924,
+      "event": "Mongolian People’s Republic"
+    },
+    {
+      "year": 1946,
+      "event": "Switches to Cyrillic"
+    },
+    {
+      "year": 1990,
+      "event": "Democratic revolution"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Ulaanbaatar",
+      "center": [
+        47.92,
+        106.92
+      ],
+      "clues": [
+        "Capital with ger districts on hills"
+      ]
+    },
+    {
+      "name": "Gobi",
+      "center": [
+        43.5,
+        104
+      ],
+      "clues": [
+        "Desert and camels"
+      ]
+    },
+    {
+      "name": "Central steppe",
+      "center": [
+        47.2,
+        102.8
+      ],
+      "clues": [
+        "Kharkhorin, grassland"
+      ]
+    },
+    {
+      "name": "Khövsgöl",
+      "center": [
+        50.5,
+        100.2
+      ],
+      "clues": [
+        "Forested north, big lake"
+      ]
+    }
+  ]
+}

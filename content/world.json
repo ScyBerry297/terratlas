@@ -1,0 +1,1370 @@
+{
+  "$schema": "../schemas/world.schema.json",
+  "$comment": "World-level guide: tabs are arrays of content blocks. See docs/CONTENT_GUIDE.md.",
+  "title": "The world, read from the roadside",
+  "intro": "Start wide, then drill down: world patterns first, then a continent, then a country, then its regions. Click any country on the map, or switch the map **lens** to see driving side, scripts, line colours and coverage at a glance.",
+  "tabs": {
+    "start": [
+      {
+        "type": "callout",
+        "title": "The ten-question checklist for every round",
+        "items": [
+          "**Which side of the road?** Cars, road signs and lane arrows tell you. About 75 countries drive on the left — mostly ex-British territory plus Japan, Thailand and Indonesia.",
+          "**What script and language?** Script narrows you to a region instantly; letters with accents narrow it to a country.",
+          "**What colour is the centre line?** Yellow centre lines mean the Americas, parts of East Asia, Norway or Finland. White is Europe, most of Africa and most of Asia.",
+          "**Where is the sun?** At midday the sun sits south in the northern hemisphere and north in the southern hemisphere (outside the tropics).",
+          "**Bollards** — the knee-high roadside posts are almost a fingerprint in Europe.",
+          "**Utility poles** — material (wood, concrete, metal), holes, ladders, painted bases.",
+          "**Signs** — warning sign shape (triangle vs diamond), background colour, stop-sign text, speed units.",
+          "**Number plates** — colour, shape, a blue EU strip, yellow rear plates.",
+          "**Nature** — soil colour, crops, trees, mountains, how green or dry it is.",
+          "**The Google car and camera** — the last resort: car colour, roof rack, snorkel, blur and camera generation."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Big splits that cut the world in half"
+      },
+      {
+        "type": "table",
+        "stacked": true,
+        "headers": [
+          "Clue",
+          "One side",
+          "The other side"
+        ],
+        "rows": [
+          [
+            "Driving side",
+            "**Left**: UK & Ireland, southern & eastern Africa, South Asia, Japan, Thailand, Malaysia, Indonesia, Australia, NZ, much of the Caribbean",
+            "**Right**: the Americas (mainland), continental Europe, most of Asia, west & north Africa"
+          ],
+          [
+            "Centre line",
+            "**Yellow**: USA, Canada, Latin America (not Chile), Norway, Finland, South Korea, Taiwan, Thailand, Cambodia",
+            "**White**: Europe, Russia, most of Africa, South Asia, Japan (mostly), Chile, Australia"
+          ],
+          [
+            "Warning signs",
+            "**Yellow diamond**: the Americas, Australia, NZ, Ireland, Japan, Thailand, Malaysia, Indonesia",
+            "**Triangle with red border**: Europe, Africa, the Middle East, South Asia, China (yellow with black border)"
+          ],
+          [
+            "Speed units",
+            "**mph**: USA and its territories, UK, Liberia and some Caribbean islands",
+            "**km/h**: everywhere else"
+          ],
+          [
+            "Stop sign text",
+            "**STOP** in most of the world; **PARE**/**ALTO** in Latin America; **ARRÊT** in Quebec",
+            "Local scripts in Japan, Korea, China, Taiwan, Thailand, Malaysia (BERHENTI), the Arab world"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to use this atlas"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Map lenses** recolour the world: Continents, Driving side, Script, Centre lines, and Street View coverage. Combine a lens with what you see in a round to shrink the map fast.",
+          "**Continent pages** teach the shared patterns (Europe: bollards; Americas: yellow lines; Africa: driving side and soil; Asia: scripts).",
+          "**Country pages** hold the five-second tells, specimen drawings, language, culture, climate, coverage notes, history and regions.",
+          "**Region pins** appear on the map when you open a country. Each region page has a Street View link so you can practise on real imagery.",
+          "**Practice** tabs quiz you with the same drawings, flags and scripts."
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Coverage and camera notes reflect the state of Google Street View up to 2026. New countries keep arriving (recent additions include Bosnia and Herzegovina, Liechtenstein, Namibia, Nepal, Cyprus, Paraguay and Georgia), so check current maps."
+      }
+    ],
+    "scripts": [
+      {
+        "type": "paragraph",
+        "text": "Script is the fastest filter in the game. Learn the families first, then the letters that separate neighbours."
+      },
+      {
+        "type": "heading",
+        "text": "The families at a glance"
+      },
+      {
+        "type": "scriptSample",
+        "text": "Ulica Słoneczna · Straße · Rue de l’Église",
+        "caption": "**Latin** — most of Europe, the Americas, Africa, Oceania, plus Turkey, Vietnam, Malaysia, Indonesia, the Philippines. Accents decide the country (table below)."
+      },
+      {
+        "type": "scriptSample",
+        "text": "Улица Мира · Вулиця Шевченка",
+        "caption": "**Cyrillic** — Russia, Ukraine, Belarus, Bulgaria, Serbia, North Macedonia, Montenegro (with Latin), Kazakhstan, Kyrgyzstan, Mongolia."
+      },
+      {
+        "type": "scriptSample",
+        "text": "Οδός Αθηνών",
+        "caption": "**Greek** — Greece and Cyprus. Signs usually repeat the name in Latin letters underneath."
+      },
+      {
+        "type": "scriptSample",
+        "text": "شارع الملك · خیابان · سڑک",
+        "caption": "**Arabic script** — Arabic (Maghreb, Middle East, Gulf), Persian (Iran: extra letters پ چ ژ گ), Urdu (Pakistan: ٹ ڈ ڑ ے)."
+      },
+      {
+        "type": "scriptSample",
+        "text": "רחוב הרצל",
+        "caption": "**Hebrew** — Israel. Square letters, no dots joining them; signs are trilingual Hebrew/Arabic/English."
+      },
+      {
+        "type": "scriptSample",
+        "text": "თბილისი · Երևան",
+        "caption": "**Georgian** (round, no capitals) and **Armenian** (hooks and loops on a baseline)."
+      },
+      {
+        "type": "scriptSample",
+        "text": "नई दिल्ली · ঢাকা · ਅੰਮ੍ਰਿਤਸਰ · અમદાવાદ",
+        "caption": "**North Indian scripts** — Devanagari (Hindi, Marathi, Nepali) and Bengali hang from a top bar; Gurmukhi (Punjab) also has a bar; Gujarati drops the bar."
+      },
+      {
+        "type": "scriptSample",
+        "text": "சென்னை · హైదరాబాద్ · ಬೆಂಗಳೂರು · തിരുവനന്തപുരം · කොළඹ",
+        "caption": "**South Indian & Sri Lankan scripts** — Tamil (angular loops), Telugu and Kannada (round with tick-shaped tops), Malayalam (chains of loops), Sinhala (round curls, Sri Lanka)."
+      },
+      {
+        "type": "scriptSample",
+        "text": "กรุงเทพมหานคร · ວຽງຈັນ · ភ្នំពេញ · ရန်ကုန်",
+        "caption": "**Mainland Southeast Asia** — Thai (small loops at the start of letters), Lao (rounder, fewer loops), Khmer (tall, ornate, with subscript letters), Burmese (circles)."
+      },
+      {
+        "type": "scriptSample",
+        "text": "臺北市 · 北京市 · 東京 とうきょう · 서울",
+        "caption": "**East Asia** — Chinese characters (Traditional in Taiwan, Hong Kong, Macau; Simplified in mainland China); Japanese mixes characters with curly hiragana and angular katakana; Korean Hangul is built from circles, lines and boxes."
+      },
+      {
+        "type": "scriptSample",
+        "text": "አዲስ አበባ · ཐིམ་ཕུ · މާލެ",
+        "caption": "**Others you will meet** — Ethiopic (Ethiopia, Eritrea), Tibetan script for Dzongkha (Bhutan, with dots between syllables), Thaana (Maldives)."
+      },
+      {
+        "type": "heading",
+        "text": "Latin letters that give the country away"
+      },
+      {
+        "type": "table",
+        "stacked": true,
+        "headers": [
+          "Language",
+          "Look for",
+          "Where"
+        ],
+        "rows": [
+          [
+            "Polish",
+            "ą ę ł ń ś ź ż · “sz”, “cz”, “rz”",
+            "Poland"
+          ],
+          [
+            "Czech",
+            "ě ř ů č š ž",
+            "Czechia"
+          ],
+          [
+            "Slovak",
+            "ľ ĺ ŕ ô ä (no ě, ř, ů)",
+            "Slovakia"
+          ],
+          [
+            "Hungarian",
+            "ő ű · “sz”, “gy”, “utca”",
+            "Hungary"
+          ],
+          [
+            "Romanian",
+            "ș ț ă î â",
+            "Romania, Moldova"
+          ],
+          [
+            "Turkish",
+            "ı İ ğ ş ç ö ü",
+            "Turkey, Northern Cyprus"
+          ],
+          [
+            "Azerbaijani",
+            "ə plus Turkish letters",
+            "Azerbaijan"
+          ],
+          [
+            "Lithuanian",
+            "ė į ų ū č š ž",
+            "Lithuania"
+          ],
+          [
+            "Latvian",
+            "ā ē ī ū ķ ļ ņ ģ",
+            "Latvia"
+          ],
+          [
+            "Estonian",
+            "õ ä ö ü · doubled vowels",
+            "Estonia"
+          ],
+          [
+            "Finnish",
+            "ä ö · lots of double letters (kk, tt, aa)",
+            "Finland"
+          ],
+          [
+            "Swedish",
+            "å ä ö",
+            "Sweden, Finland (bilingual coast), Åland"
+          ],
+          [
+            "Norwegian / Danish",
+            "å æ ø · Danish “vej”, “gade”; Norwegian “vei”, “gate”",
+            "Norway, Denmark"
+          ],
+          [
+            "Icelandic",
+            "þ ð æ ö",
+            "Iceland"
+          ],
+          [
+            "Faroese",
+            "ð ø á í ó ú ý (no þ)",
+            "Faroe Islands"
+          ],
+          [
+            "German",
+            "ß ä ö ü · “Straße”, “-dorf”, “-burg”",
+            "Germany, Austria, Switzerland, Liechtenstein, Luxembourg"
+          ],
+          [
+            "French",
+            "ç é è ê à œ · “rue”, “route”",
+            "France, Belgium, Switzerland, Luxembourg, Monaco, francophone Africa"
+          ],
+          [
+            "Spanish",
+            "ñ á é í ó ú · “calle”, “avenida”",
+            "Spain, Latin America"
+          ],
+          [
+            "Portuguese",
+            "ã õ ç · “rua”, “avenida”",
+            "Portugal, Brazil, Angola, Mozambique"
+          ],
+          [
+            "Catalan",
+            "l·l, ç, “carrer”",
+            "Catalonia, Andorra, Valencia, Balearics"
+          ],
+          [
+            "Croatian / Bosnian / Serbian Latin",
+            "č ć đ š ž",
+            "Croatia, Bosnia, Serbia, Montenegro"
+          ],
+          [
+            "Slovene",
+            "č š ž (no ć or đ)",
+            "Slovenia"
+          ],
+          [
+            "Albanian",
+            "ë ç · “rruga”",
+            "Albania, Kosovo, North Macedonia (west)"
+          ],
+          [
+            "Maltese",
+            "ħ ġ ċ ż · “triq”",
+            "Malta"
+          ],
+          [
+            "Vietnamese",
+            "stacked marks: ư ơ đ ạ ế ộ",
+            "Vietnam"
+          ],
+          [
+            "Malay / Indonesian",
+            "no accents · “jalan”, “kampung”, “toko”",
+            "Malaysia, Indonesia, Brunei, Singapore"
+          ],
+          [
+            "Filipino (Tagalog)",
+            "“ng”, “mga”, “sa” · lots of Spanish loanwords",
+            "Philippines"
+          ],
+          [
+            "Swahili",
+            "“wa”, “ya”, “ku-”, “duka”",
+            "Kenya, Tanzania, Uganda"
+          ],
+          [
+            "Zulu / Xhosa / Swazi",
+            "“hl”, “kw”, “nk”, “-ini”",
+            "South Africa, Eswatini"
+          ],
+          [
+            "Sesotho / Setswana",
+            "“tsh”, “ng”, “le”, “ka”",
+            "Lesotho, Botswana, South Africa"
+          ],
+          [
+            "Guarani",
+            "ỹ g̃ and many “’”",
+            "Paraguay"
+          ],
+          [
+            "Welsh",
+            "w and y as vowels, “ll”, “dd”, “ffordd”",
+            "Wales"
+          ],
+          [
+            "Irish",
+            "fada (á é í ó ú) · “bh”, “mh”, “Bóthar”",
+            "Ireland (Gaeltacht especially)"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Cyrillic: tell the countries apart"
+      },
+      {
+        "type": "table",
+        "stacked": true,
+        "headers": [
+          "Language",
+          "Look for",
+          "Missing letters"
+        ],
+        "rows": [
+          [
+            "Russian",
+            "ы э ъ ё",
+            "—"
+          ],
+          [
+            "Ukrainian",
+            "і ї є ґ",
+            "no ы, э, ъ"
+          ],
+          [
+            "Belarusian",
+            "і ў",
+            "no и, щ"
+          ],
+          [
+            "Bulgarian",
+            "ъ used inside words (България), щ",
+            "no ы, э"
+          ],
+          [
+            "Serbian",
+            "ђ ћ џ ј љ њ",
+            "no я, ю, щ, ы"
+          ],
+          [
+            "Macedonian",
+            "ѓ ќ ѕ ј љ њ",
+            "no ђ, ћ"
+          ],
+          [
+            "Kazakh",
+            "ә ғ қ ң ө ұ ү һ і",
+            "—"
+          ],
+          [
+            "Kyrgyz",
+            "ң ө ү",
+            "—"
+          ],
+          [
+            "Mongolian",
+            "ө ү",
+            "—"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Words worth memorising"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Street**: Straße (DE), rue (FR), calle (ES), rua (PT), via (IT), ulica (PL/HR/CZ “ulice”), utca (HU), strada (RO), iela (LV), gatvė (LT), tänav (EE), katu (FI), gata (SE/NO “gate”), gade/vej (DK), jalan (MY/ID), sokak/cadde (TR), odos (GR).",
+          "**Shop / market**: magazin (RO/RU), sklep (PL), obchod (CZ), bolt (HU), pood (EE), kauppa (FI), toko (ID), kedai (MY), duka (Swahili), tienda (ES), loja (PT).",
+          "**Pharmacy**: Apotheke, apteka, aptieka, vaistinė, farmacia, farmácia, pharmacie, eczane (TR), botica (Philippines/Peru)."
+        ]
+      }
+    ],
+    "roads": [
+      {
+        "type": "heading",
+        "text": "Driving side"
+      },
+      {
+        "type": "paragraph",
+        "text": "Left-hand traffic is mostly a British-Empire inheritance (UK, Ireland, South Asia, eastern and southern Africa, Australia, NZ, Caribbean) plus Japan, Thailand, Indonesia and Mozambique-style neighbours of British colonies. Everything else drives on the right. Switch the map lens to **Driving side** to see it."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sweden** switched to the right in 1967 (“Dagen H”) and **Iceland** in 1968 — photos of Swedish left-hand traffic are pre-1967.",
+          "**Ghana** (1974) and **Nigeria** (1972) switched to the right; **Samoa** switched to the left in 2009.",
+          "**Okinawa** drove on the right under US rule until 1978.",
+          "US Virgin Islands drive on the left with left-hand-drive American cars — a famous oddity.",
+          "Mozambique, Suriname, Guyana and the Caribbean islands are left-driving outliers in their regions."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Road line systems"
+      },
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yy",
+              "edge": "w"
+            },
+            "title": "Americas",
+            "caption": "Double yellow centre, white edges"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "w"
+            },
+            "title": "Europe",
+            "caption": "White dashed centre, white edges"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "y"
+            },
+            "title": "Southern Africa",
+            "caption": "White centre, yellow edges (also Israel, Gulf, Hong Kong)"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yd",
+              "edge": "wd"
+            },
+            "title": "NO",
+            "caption": "Yellow centre, white edges — Norway (and Finland)"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "wsd"
+            },
+            "title": "DK",
+            "caption": "Very short edge dashes — Denmark"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wg",
+              "edge": "w"
+            },
+            "title": "NL",
+            "caption": "Green-filled double centre on 100 km/h roads — Netherlands"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Yellow centre lines**: USA, Canada, Mexico, Central America, Colombia, Ecuador, Peru, Bolivia, Paraguay, Brazil, Argentina (no-passing), Norway, Finland, South Korea, Taiwan, Thailand, Cambodia, Vietnam (often), Kenya (often), Rwanda/Uganda (sometimes), Philippines (sometimes).",
+          "**Chile** is the big exception in South America: mostly white centre lines.",
+          "**Yellow edge lines**: South Africa, Botswana, Eswatini, Lesotho, Namibia, Nigeria (rare), Ireland (dashed), Israel, Jordan, Palestine, UAE, Oman, Hong Kong, Macau, Singapore, Malaysia (some cities), Sri Lanka (some), Gibraltar, Jersey.",
+          "**France** uses long edge dashes and a unique dotted/diamond pattern; **Denmark** uses very short edge dashes; **Netherlands** fills a double centre line with green on 100 km/h roads.",
+          "Red edge or kerb lines: UK “red routes”, South Africa and Namibia (some); red-and-white kerbs: Tunisia, Monaco (F1 circuit)."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Road surfaces and roadside"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Red-tinted asphalt**: Åland, parts of Sweden/Finland/Norway; red cycle lanes in the Netherlands and Denmark.",
+          "**Concrete roads**: Thailand, Philippines, Indonesia (villages), Ecuador, Peru, South Korea (rural).",
+          "**Cobblestones**: Belgium, Portugal (calçada), Poland, Brazil (small towns), Chile, Uruguay.",
+          "**Red dirt**: Brazil, Paraguay, Uganda, Kenya, Madagascar, Nigeria, Ghana, Cambodia, Laos, Australia (outback).",
+          "**Snow poles**: Norway, Finland, Sweden, Iceland, Russia, Canada, Japan (Hokkaido — downward arrows)."
+        ]
+      }
+    ],
+    "furniture": [
+      {
+        "type": "heading",
+        "text": "Bollards: Europe’s fingerprints"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bollards (delineator posts) are the single most useful clue in Europe and are learnable country by country. Look at the front (facing you) and the back: many countries use a different reflector on each side."
+      },
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "bollard",
+            "spec": {
+              "style": "band",
+              "body": "w",
+              "accent": "k",
+              "reflector": "w",
+              "reflectorShape": "wide",
+              "back": {
+                "style": "band",
+                "reflectorShape": "dots"
+              }
+            },
+            "title": "DE",
+            "caption": "White, black band, white reflector; two dots on the back"
+          },
+          {
+            "kind": "bollard",
+            "spec": {
+              "style": "band",
+              "body": "w",
+              "accent": "k",
+              "reflector": "r"
+            },
+            "title": "FR",
+            "caption": "White, black band, red reflector"
+          },
+          {
+            "kind": "bollard",
+            "spec": {
+              "style": "rings",
+              "body": "w",
+              "accent": "r",
+              "reflectorShape": "none",
+              "ringPositions": [
+                30
+              ],
+              "ringHeight": 16
+            },
+            "title": "PL",
+            "caption": "White with a red band"
+          },
+          {
+            "kind": "bollard",
+            "spec": {
+              "style": "cap",
+              "body": "w",
+              "accent": "k",
+              "reflector": "o",
+              "reflectorShape": "2rect",
+              "back": {
+                "style": "band",
+                "reflector": "w",
+                "reflectorShape": "sq"
+              }
+            },
+            "title": "CZ",
+            "caption": "Black top, two orange reflectors"
+          },
+          {
+            "kind": "bollard",
+            "spec": {
+              "style": "band",
+              "body": "w",
+              "accent": "k",
+              "reflector": "y",
+              "reflectorShape": "rect"
+            },
+            "title": "ES",
+            "caption": "Black band, yellow reflector"
+          },
+          {
+            "kind": "bollard",
+            "spec": {
+              "style": "solid",
+              "body": "y",
+              "reflector": "w",
+              "reflectorShape": "rect"
+            },
+            "title": "IS",
+            "caption": "Yellow post, white reflector"
+          },
+          {
+            "kind": "bollard",
+            "spec": {
+              "style": "flat",
+              "body": "w",
+              "reflector": "r",
+              "reflectorShape": "rect"
+            },
+            "title": "AU",
+            "caption": "Flat white post, red reflector"
+          },
+          {
+            "kind": "bollard",
+            "spec": {
+              "style": "stripes",
+              "body": "w",
+              "accent": "k",
+              "reflectorShape": "none",
+              "stripeCount": 10
+            },
+            "title": "TH",
+            "caption": "Black-and-white stripes"
+          },
+          {
+            "kind": "bollard",
+            "spec": {
+              "style": "disc",
+              "body": "gr",
+              "accent": "w",
+              "reflector": "o"
+            },
+            "title": "JP",
+            "caption": "Round reflector on a thin pole"
+          },
+          {
+            "kind": "bollard",
+            "spec": {
+              "style": "rings",
+              "body": "w",
+              "accent": "g",
+              "reflectorShape": "none",
+              "rounded": true,
+              "ringPositions": [
+                28,
+                48,
+                68
+              ],
+              "ringHeight": 8
+            },
+            "title": "AD",
+            "caption": "Green-and-white rings"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "The **Americas** largely have no standard bollard — guardrail reflectors and kilometre markers do the job.",
+          "In **Africa and Asia** look instead for kilometre stones, painted kerbs and striped posts.",
+          "Snow poles (tall striped or orange sticks) mark the north: Scandinavia, Iceland, Russia, the Alps, Canada, Hokkaido."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Utility poles"
+      },
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "pole",
+            "spec": {
+              "material": "wood"
+            },
+            "title": "Wood",
+            "caption": "Nordics, UK, Ireland, USA, Canada, Japan, Australia, NZ, Philippines"
+          },
+          {
+            "kind": "pole",
+            "spec": {
+              "material": "conc",
+              "shape": "holes"
+            },
+            "title": "Concrete with holes",
+            "caption": "Hungary, Romania, Poland, Serbia, Thailand"
+          },
+          {
+            "kind": "pole",
+            "spec": {
+              "material": "conc",
+              "shape": "ladder"
+            },
+            "title": "Ladder concrete",
+            "caption": "Portugal — tapering “ladder” poles"
+          },
+          {
+            "kind": "pole",
+            "spec": {
+              "material": "conc",
+              "shape": "A"
+            },
+            "title": "A-frame concrete",
+            "caption": "Argentina — two legs joined at the top"
+          },
+          {
+            "kind": "pole",
+            "spec": {
+              "material": "conc",
+              "shape": "oct",
+              "crossarm": "pin"
+            },
+            "title": "Octagonal",
+            "caption": "Mexico, Puerto Rico, Dominican Republic"
+          },
+          {
+            "kind": "pole",
+            "spec": {
+              "material": "metal",
+              "shape": "stobie"
+            },
+            "title": "Stobie pole",
+            "caption": "South Australia — steel beams filled with concrete"
+          },
+          {
+            "kind": "pole",
+            "spec": {
+              "material": "conc",
+              "base": "w"
+            },
+            "title": "Painted base",
+            "caption": "Russia, Ukraine (white), Curaçao (white), Guatemala (red), Peru (black)"
+          },
+          {
+            "kind": "pole",
+            "spec": {
+              "material": "conc",
+              "marker": "stripe"
+            },
+            "title": "Yellow-black guard",
+            "caption": "South Korea, Taiwan — striped guards on poles"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**UK**: wooden poles with yellow lightning-bolt warning signs.",
+          "**USA**: tall wooden poles with transformers (cans); California often has metal poles.",
+          "**Japan**: dense overhead wires, poles with yellow-black striped guards and blue/grey number plates.",
+          "**Southeast Asia**: spaghetti wiring on concrete poles in Thailand, Vietnam, Cambodia, Philippines."
+        ]
+      }
+    ],
+    "signs": [
+      {
+        "type": "heading",
+        "text": "Warning signs"
+      },
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "warningSign",
+            "spec": "triangle-white-red",
+            "title": "Red-bordered triangle",
+            "caption": "Most of Europe, Africa, the Middle East, South Asia, Taiwan"
+          },
+          {
+            "kind": "warningSign",
+            "spec": "triangle-yellow-red",
+            "title": "Yellow triangle, red border",
+            "caption": "Sweden, Finland, Norway, Iceland, Poland, South Korea, Vietnam, the former Yugoslav states"
+          },
+          {
+            "kind": "warningSign",
+            "spec": "triangle-yellow-black",
+            "title": "Yellow triangle, black border",
+            "caption": "China"
+          },
+          {
+            "kind": "warningSign",
+            "spec": "diamond-yellow",
+            "title": "Yellow diamond",
+            "caption": "Americas, Australia, NZ, Ireland, Japan, Thailand, Malaysia, Indonesia"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Stop signs"
+      },
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "stopSign",
+            "spec": "STOP",
+            "title": "STOP",
+            "caption": "Most countries, even those with other languages"
+          },
+          {
+            "kind": "stopSign",
+            "spec": "PARE",
+            "title": "PARE",
+            "caption": "Brazil and most of Spanish-speaking South America, Dominican Republic, Puerto Rico"
+          },
+          {
+            "kind": "stopSign",
+            "spec": "ALTO",
+            "title": "ALTO",
+            "caption": "Mexico and Central America"
+          },
+          {
+            "kind": "stopSign",
+            "spec": "ARRÊT",
+            "title": "ARRÊT",
+            "caption": "Quebec (often with STOP)"
+          },
+          {
+            "kind": "stopSign",
+            "spec": "止まれ",
+            "title": "止まれ",
+            "caption": "Japan — inverted red triangle"
+          },
+          {
+            "kind": "stopSign",
+            "spec": "정지|STOP",
+            "title": "정지",
+            "caption": "South Korea"
+          },
+          {
+            "kind": "stopSign",
+            "spec": "停",
+            "title": "停",
+            "caption": "Taiwan, China"
+          },
+          {
+            "kind": "stopSign",
+            "spec": "قف|STOP",
+            "title": "قف",
+            "caption": "Arab countries (often bilingual)"
+          },
+          {
+            "kind": "stopSign",
+            "spec": "BERHENTI",
+            "title": "BERHENTI",
+            "caption": "Malaysia"
+          },
+          {
+            "kind": "stopSign",
+            "spec": "หยุด",
+            "title": "หยุด",
+            "caption": "Thailand"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Speed signs"
+      },
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "speedSign",
+            "spec": {
+              "value": 50,
+              "style": "ring"
+            },
+            "title": "Red ring",
+            "caption": "Global standard (km/h)"
+          },
+          {
+            "kind": "speedSign",
+            "spec": {
+              "value": 30,
+              "style": "ring",
+              "unit": "mph"
+            },
+            "title": "UK (mph)",
+            "caption": "Same ring, but mph"
+          },
+          {
+            "kind": "speedSign",
+            "spec": {
+              "value": 55,
+              "style": "us"
+            },
+            "title": "USA",
+            "caption": "Rectangular SPEED LIMIT"
+          },
+          {
+            "kind": "speedSign",
+            "spec": {
+              "value": 80,
+              "style": "ca"
+            },
+            "title": "Canada",
+            "caption": "Rectangular MAXIMUM"
+          },
+          {
+            "kind": "speedSign",
+            "spec": {
+              "value": 80,
+              "style": "ring-yellow"
+            },
+            "title": "Yellow ring sign",
+            "caption": "Sweden, Finland"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Number plates"
+      },
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "plate",
+            "spec": {
+              "front": "w",
+              "rear": "y",
+              "text": "AB12 CDE"
+            },
+            "title": "White front / yellow rear",
+            "caption": "UK, Cyprus, Gibraltar, Jersey, Isle of Man, Hong Kong, Kenya"
+          },
+          {
+            "kind": "plate",
+            "spec": {
+              "front": "y",
+              "euStrip": "NL",
+              "text": "12-ABC-3"
+            },
+            "title": "Yellow both ends",
+            "caption": "Netherlands, Luxembourg, Israel, Colombia"
+          },
+          {
+            "kind": "plate",
+            "spec": {
+              "front": "w",
+              "euStrip": "D",
+              "text": "B AB 1234"
+            },
+            "title": "EU strip",
+            "caption": "Blue band on the left = EU member (or similar on candidates)"
+          },
+          {
+            "kind": "plate",
+            "spec": {
+              "front": "k",
+              "textColor": "w",
+              "text": "WXY 1234"
+            },
+            "title": "Black plates",
+            "caption": "Malaysia, Tunisia, Macau, older Indonesia"
+          },
+          {
+            "kind": "plate",
+            "spec": {
+              "front": "w",
+              "text": "ABC1D23"
+            },
+            "title": "Mercosur",
+            "caption": "Brazil, Argentina, Uruguay, Paraguay — white with a blue top band"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "Mercosur plates arrived 2016–2023 depending on the country — useful for dating photos too.",
+          "Japan: white plates for normal cars, **yellow** for small kei cars.",
+          "Kenya and Uganda: yellow rear plates like the UK."
+        ]
+      }
+    ],
+    "sky": [
+      {
+        "type": "heading",
+        "text": "Reading the sun"
+      },
+      {
+        "type": "figures",
+        "wide": true,
+        "items": [
+          {
+            "kind": "sky",
+            "spec": 52,
+            "title": "Northern mid-latitudes",
+            "caption": "Sun low in the south"
+          },
+          {
+            "kind": "sky",
+            "spec": -34,
+            "title": "Southern mid-latitudes",
+            "caption": "Sun in the north"
+          },
+          {
+            "kind": "sky",
+            "spec": 5,
+            "title": "Tropics",
+            "caption": "Sun high, either side"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "Outside the tropics the midday sun is **south** in the northern hemisphere and **north** in the southern hemisphere.",
+          "Street View shows a compass: if the sun is roughly north and it is not early morning or evening, you are probably south of the equator.",
+          "Very long shadows at midday mean high latitude (Scandinavia, Russia, Canada, Patagonia) or winter.",
+          "A white, flat, overcast sky is typical of the UK, Ireland, Benelux, the Baltics and northern Russia; hazy, milky skies are typical of South and Southeast Asia and the Sahel (dust)."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Climate zones and what they look like"
+      },
+      {
+        "type": "table",
+        "stacked": true,
+        "headers": [
+          "Zone",
+          "What you see",
+          "Typical places"
+        ],
+        "rows": [
+          [
+            "Tropical rainforest",
+            "Dense green, palms, red soil, heavy cloud",
+            "Malaysia, Indonesia, Amazon, Congo basin, Colombia"
+          ],
+          [
+            "Tropical savanna",
+            "Tall grass, scattered trees, red dirt, dry season dust",
+            "Kenya, Uganda, Ghana, Nigeria, Cambodia, Brazil (cerrado), northern Australia"
+          ],
+          [
+            "Desert / steppe",
+            "Bare ground, low scrub, wide sky",
+            "Middle East, Sahara edge, central Australia, Mongolia, Kazakhstan, Andes altiplano"
+          ],
+          [
+            "Mediterranean",
+            "Dry summer grass, olives, cypress, terracotta roofs",
+            "Southern Europe, Turkey coast, Tunisia, central Chile, California, Western Cape, SW Australia"
+          ],
+          [
+            "Temperate oceanic",
+            "Very green fields, hedges, grey skies",
+            "UK, Ireland, Benelux, NW France, New Zealand, southern Chile"
+          ],
+          [
+            "Continental",
+            "Birch, pine, flat fields, harsh winters",
+            "Poland, Baltics, Russia, Ukraine, Canada, northern USA"
+          ],
+          [
+            "Subarctic / tundra",
+            "Spruce, lakes, snow poles, low sun",
+            "Finland, northern Sweden & Norway, Iceland (treeless), Russia, Alaska, Greenland"
+          ],
+          [
+            "Highland",
+            "Terraces, eucalyptus, adobe, thin air",
+            "Andes, Ethiopian highlands, Lesotho, Bhutan, Kyrgyzstan"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Plants that point to a place"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Eucalyptus** is native to Australia but planted widely: Portugal, Spain (Galicia), Brazil, Uruguay, South Africa, Ethiopia, Kenya, Peru.",
+          "**Oil palm plantations** in neat rows: Malaysia, Indonesia, also Colombia, Ecuador, Thailand, Ghana, Nigeria.",
+          "**Rice paddies**: South, Southeast and East Asia; Madagascar.",
+          "**Tea estates** (low clipped bushes on hills): Sri Lanka, India (Darjeeling, Assam, Kerala), Kenya, Rwanda, Malaysia (Cameron Highlands).",
+          "**Cacti** are native to the Americas; prickly pear also grows wild around the Mediterranean, South Africa and Madagascar.",
+          "**Baobabs**: Africa (Senegal, Botswana, Madagascar) and northern Australia (boab).",
+          "**Birch** with white bark: Russia, Baltics, Finland, Poland, Canada.",
+          "**Araucaria (monkey puzzle)**: southern Brazil, Chile; **ombú** and pampas grass: Argentina, Uruguay."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Soil colours"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Bright red / orange**: tropical laterite — Brazil, Paraguay, Uganda, Rwanda, Madagascar, Cambodia, northern Australia.",
+          "**Black soil**: Ukraine and southern Russia (chernozem), parts of India (Deccan).",
+          "**Pale limestone**: Malta, Mediterranean islands, Jordan, Yucatán (Mexico).",
+          "**Volcanic black**: Iceland, Canary Islands, Réunion, Indonesia (Java/Bali), Guatemala."
+        ]
+      }
+    ],
+    "history": [
+      {
+        "type": "paragraph",
+        "text": "History shapes the roadside: colonial powers left their language, driving side, road signs and architecture; wars and treaties moved borders and changed scripts. For TimeGuessr, it also gives you anchors for dating a photo."
+      },
+      {
+        "type": "heading",
+        "text": "Empires and what they left behind"
+      },
+      {
+        "type": "table",
+        "stacked": true,
+        "headers": [
+          "Empire",
+          "Peak",
+          "Look for today"
+        ],
+        "rows": [
+          [
+            "British",
+            "1800s–1960s",
+            "Left-hand traffic, English signs, UK-style plates and red pillar boxes (Malta, Cyprus, Gibraltar, Hong Kong), cricket grounds, colonial bungalows"
+          ],
+          [
+            "French",
+            "1830s–1960s",
+            "French language in West/North Africa, French-style signs and bollards in Réunion, Martinique, French Guiana, kilometre stones, boulangeries"
+          ],
+          [
+            "Spanish",
+            "1500s–1820s",
+            "Spanish language, plazas with churches, grid towns across Latin America and the Philippines (place names, Catholic churches)"
+          ],
+          [
+            "Portuguese",
+            "1500s–1975",
+            "Portuguese in Brazil, Angola, Mozambique; calçada pavements; azulejo tiles; Macau signs in Portuguese"
+          ],
+          [
+            "Dutch",
+            "1600s–1949",
+            "Indonesia (Dutch loanwords: “kantor”, “handuk”), Suriname, Curaçao (Dutch gables, Papiamentu), South Africa (Afrikaans)"
+          ],
+          [
+            "Russian / Soviet",
+            "1700s–1991",
+            "Cyrillic in Central Asia and the Caucasus, prefab apartment blocks (khrushchyovka), gas pipes above ground, white-painted tree trunks and pole bases"
+          ],
+          [
+            "Ottoman",
+            "1300s–1922",
+            "Mosques and minarets in the Balkans, Turkish loanwords, old bazaars (Bosnia, North Macedonia, Bulgaria)"
+          ],
+          [
+            "Japanese",
+            "1895–1945",
+            "Japanese-era buildings and road styles in Taiwan and South Korea; left-hand traffic in Japan only"
+          ],
+          [
+            "American",
+            "1898–1946 (Philippines)",
+            "English in the Philippines, US-style yellow lines and signs, jeepneys; US territories (Guam, Puerto Rico) with US road signs"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A global timeline for dating photos"
+      },
+      {
+        "type": "timeline",
+        "items": [
+          {
+            "year": 1888,
+            "event": "Kodak box camera — photography goes amateur"
+          },
+          {
+            "year": 1908,
+            "event": "Ford Model T: cars start to appear in street scenes"
+          },
+          {
+            "year": 1914,
+            "event": "World War I begins (to 1918); empires collapse afterwards",
+            "tag": "War"
+          },
+          {
+            "year": 1918,
+            "event": "Spanish flu pandemic"
+          },
+          {
+            "year": 1922,
+            "event": "Soviet Union formed; Irish Free State"
+          },
+          {
+            "year": 1929,
+            "event": "Wall Street crash, Great Depression"
+          },
+          {
+            "year": 1935,
+            "event": "Kodachrome: colour photos begin to appear"
+          },
+          {
+            "year": 1939,
+            "event": "World War II begins (to 1945)",
+            "tag": "War"
+          },
+          {
+            "year": 1945,
+            "event": "United Nations founded; Germany and Korea divided"
+          },
+          {
+            "year": 1947,
+            "event": "India and Pakistan independent; Partition",
+            "tag": "Decolonisation"
+          },
+          {
+            "year": 1948,
+            "event": "Israel founded; apartheid laws in South Africa"
+          },
+          {
+            "year": 1949,
+            "event": "People’s Republic of China; NATO founded"
+          },
+          {
+            "year": 1950,
+            "event": "Korean War (to 1953)",
+            "tag": "War"
+          },
+          {
+            "year": 1957,
+            "event": "Ghana becomes the first sub-Saharan colony to gain independence",
+            "tag": "Decolonisation"
+          },
+          {
+            "year": 1960,
+            "event": "“Year of Africa”: 17 African countries become independent",
+            "tag": "Decolonisation"
+          },
+          {
+            "year": 1961,
+            "event": "Berlin Wall built"
+          },
+          {
+            "year": 1967,
+            "event": "Sweden switches to driving on the right"
+          },
+          {
+            "year": 1969,
+            "event": "Moon landing"
+          },
+          {
+            "year": 1973,
+            "event": "Oil crisis"
+          },
+          {
+            "year": 1975,
+            "event": "Vietnam War ends; Portuguese colonies independent"
+          },
+          {
+            "year": 1979,
+            "event": "Iranian Revolution"
+          },
+          {
+            "year": 1986,
+            "event": "Chernobyl disaster"
+          },
+          {
+            "year": 1989,
+            "event": "Fall of the Berlin Wall"
+          },
+          {
+            "year": 1990,
+            "event": "German reunification"
+          },
+          {
+            "year": 1991,
+            "event": "Soviet Union dissolves into 15 states; Yugoslav wars begin",
+            "tag": "Borders"
+          },
+          {
+            "year": 1993,
+            "event": "Czechoslovakia splits; EU created by Maastricht Treaty"
+          },
+          {
+            "year": 1994,
+            "event": "End of apartheid in South Africa"
+          },
+          {
+            "year": 1997,
+            "event": "Hong Kong returns to China"
+          },
+          {
+            "year": 1999,
+            "event": "Macau returns to China"
+          },
+          {
+            "year": 2001,
+            "event": "9/11 attacks; first wave of digital cameras"
+          },
+          {
+            "year": 2002,
+            "event": "Euro notes and coins in 12 countries",
+            "tag": "Euro"
+          },
+          {
+            "year": 2004,
+            "event": "EU grows by 10 countries; Indian Ocean tsunami"
+          },
+          {
+            "year": 2007,
+            "event": "First iPhone: smartphones appear in street photos from ~2009"
+          },
+          {
+            "year": 2008,
+            "event": "Global financial crisis"
+          },
+          {
+            "year": 2011,
+            "event": "Arab Spring; Fukushima disaster; South Sudan independent"
+          },
+          {
+            "year": 2014,
+            "event": "Russia annexes Crimea"
+          },
+          {
+            "year": 2016,
+            "event": "Brexit referendum"
+          },
+          {
+            "year": 2020,
+            "event": "COVID-19: face masks in photos 2020–2022"
+          },
+          {
+            "year": 2022,
+            "event": "Russia’s full-scale invasion of Ukraine; Queen Elizabeth II dies"
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "title": "TimeGuessr: how to date a photo",
+        "items": [
+          "**Photo medium**: daguerreotype/sepia (before ~1900), black-and-white glass plates (1880s–1920s), black-and-white film (to the 1960s), saturated early colour (1950s–70s), faded orange 1970s prints, sharp digital (2000s+), phone HDR (2010s+).",
+          "**Cars**: horse carts and trams (pre-1920s), round fenders (1930s–50s), tail fins (late 1950s), boxy shapes (1970s–80s), rounded aero cars (1990s), SUVs everywhere (2010s+).",
+          "**Clothes**: hats on everyone (before ~1960), flared trousers (1970s), big hair and neon (1980s), baggy (1990s), skinny jeans and smartphones (2010s), masks (2020–22).",
+          "**Street lights**: orange sodium lamps (1960s–2010s) give way to white LEDs (mid-2010s+).",
+          "**Currency and flags**: prices in marks/francs/lire mean before 2002 in the eurozone; a 48-star US flag means before 1959; Canada’s Red Ensign means before 1965.",
+          "**Border changes**: USSR, Yugoslavia, Czechoslovakia, East Germany signage dates photos to before 1990–93.",
+          "**Big events**: Olympic logos, World Cups, royal events and wars date a photo to a single year — see the tables below."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Decolonisation by decade"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**1940s**: Philippines (1946), India & Pakistan (1947), Myanmar, Sri Lanka, Israel (1948), Indonesia (1949).",
+          "**1950s**: Libya (1951), Morocco, Tunisia, Sudan (1956), Ghana, Malaya (1957), Guinea (1958).",
+          "**1960s**: most of francophone Africa, Nigeria, DR Congo (1960); Tanzania (1961); Uganda, Rwanda, Algeria, Jamaica (1962); Kenya (1963); Malawi, Zambia, Malta (1964); Singapore (1965); Botswana, Lesotho (1966); Eswatini (1968).",
+          "**1970s**: Bangladesh (1971), Angola, Mozambique (1975), Papua New Guinea (1975).",
+          "**1980s–90s**: Zimbabwe (1980), Namibia (1990), Eritrea (1993), East Timor (2002), South Sudan (2011)."
+        ]
+      }
+    ]
+  }
+}

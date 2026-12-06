@@ -1,0 +1,115 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "AE",
+  "name": "United Arab Emirates",
+  "streetView": "official",
+  "tells": [
+    "Arabic and English; skyscrapers and desert",
+    "Yellow edge lines, white centre",
+    "Black-and-yellow or black-and-white kerbs",
+    "Plates name the emirate (Dubai, Abu Dhabi…)",
+    "Date palms along highways"
+  ],
+  "language": {
+    "summary": "Arabic; English everywhere.",
+    "sample": "دبي · Dubai · شارع"
+  },
+  "people": [
+    "Huge malls, mosques, Land Cruisers"
+  ],
+  "environment": [
+    "Sand desert; Hajar mountains in the north-east"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "stopSign": "قف|STOP"
+  },
+  "coverageNotes": [
+    "Gen 3; white-backed car"
+  ],
+  "confusedWith": [
+    {
+      "code": "QA",
+      "how": "Qatar is flatter"
+    },
+    {
+      "code": "OM",
+      "how": "Oman: lower-rise towns, mountains"
+    }
+  ],
+  "history": [
+    {
+      "year": 1820,
+      "event": "British treaties (Trucial States)"
+    },
+    {
+      "year": 1971,
+      "event": "Federation formed"
+    },
+    {
+      "year": 2010,
+      "event": "Burj Khalifa opens"
+    },
+    {
+      "year": 2021,
+      "event": "Expo 2020 Dubai opens"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Dubai",
+      "center": [
+        25.2,
+        55.27
+      ],
+      "clues": [
+        "Skyscrapers, 12-lane highways"
+      ]
+    },
+    {
+      "name": "Abu Dhabi",
+      "center": [
+        24.45,
+        54.38
+      ],
+      "clues": [
+        "Capital, mosques"
+      ]
+    },
+    {
+      "name": "Sharjah",
+      "center": [
+        25.35,
+        55.4
+      ],
+      "clues": [
+        "Denser older city"
+      ]
+    },
+    {
+      "name": "Al Ain",
+      "center": [
+        24.2,
+        55.75
+      ],
+      "clues": [
+        "Oasis city, mountains"
+      ]
+    },
+    {
+      "name": "Ras Al Khaimah",
+      "center": [
+        25.79,
+        55.95
+      ],
+      "clues": [
+        "Mountains in the north"
+      ]
+    }
+  ]
+}

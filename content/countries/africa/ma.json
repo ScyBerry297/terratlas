@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "MA",
+  "name": "Morocco",
+  "streetView": "none",
+  "tells": [
+    "No official coverage, but common in TimeGuessr photos",
+    "Arabic, Tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ script) and French on signs",
+    "Red-earth cities (Marrakesh), blue Chefchaouen"
+  ],
+  "language": {
+    "summary": "Arabic and Tamazight; French widely used.",
+    "sample": "مراكش · ⵎⵕⵕⴰⴽⵛ · Marrakech"
+  },
+  "environment": [
+    "Atlas mountains, Sahara, Atlantic and Mediterranean coasts"
+  ],
+  "history": [
+    {
+      "year": 1912,
+      "event": "French and Spanish protectorates"
+    },
+    {
+      "year": 1956,
+      "event": "Independence"
+    },
+    {
+      "year": 1975,
+      "event": "Green March into Western Sahara"
+    },
+    {
+      "year": 2030,
+      "event": "Co-hosts the World Cup (planned)"
+    }
+  ]
+}

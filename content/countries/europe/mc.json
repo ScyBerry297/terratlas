@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "MC",
+  "name": "Monaco",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "Dense towers on cliffs by the sea",
+    "French text; red-and-white kerbs from the Formula 1 circuit",
+    "Bollards: white with two red rings"
+  ],
+  "language": {
+    "summary": "French; Monégasque and Italian also heard.",
+    "sample": "Boulevard Princesse Charlotte · Monte-Carlo"
+  },
+  "people": [
+    "Yachts, casinos, luxury cars"
+  ],
+  "environment": [
+    "Steep Mediterranean coast"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "rings",
+        "body": "w",
+        "accent": "r",
+        "reflectorShape": "none",
+        "rounded": true,
+        "ringPositions": [
+          32,
+          50
+        ],
+        "ringHeight": 7,
+        "label": "Two red rings"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Tiny but fully covered, including older Gen 2"
+  ],
+  "confusedWith": [
+    {
+      "code": "FR",
+      "how": "French Riviera: French plates and orange-reflector bollards"
+    }
+  ],
+  "history": [
+    {
+      "year": 1297,
+      "event": "The Grimaldi family seizes the Rock"
+    },
+    {
+      "year": 1861,
+      "event": "Independence recognised by France"
+    },
+    {
+      "year": 1929,
+      "event": "First Monaco Grand Prix"
+    },
+    {
+      "year": 1956,
+      "event": "Prince Rainier marries Grace Kelly"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Monte Carlo",
+      "center": [
+        43.74,
+        7.425
+      ],
+      "span": 0.02,
+      "clues": [
+        "Casino, Grand Prix circuit"
+      ]
+    },
+    {
+      "name": "Monaco-Ville",
+      "center": [
+        43.731,
+        7.42
+      ],
+      "span": 0.02,
+      "clues": [
+        "The Rock and palace"
+      ]
+    },
+    {
+      "name": "Fontvieille",
+      "center": [
+        43.728,
+        7.415
+      ],
+      "span": 0.02,
+      "clues": [
+        "Reclaimed-land district"
+      ]
+    }
+  ]
+}

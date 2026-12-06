@@ -1,0 +1,164 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "PH",
+  "name": "Philippines",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **right**; jeepneys and motorcycle tricycles",
+    "English and Filipino signs; Spanish-style place names (San, Santa, Del)",
+    "Concrete roads; white or yellow centre lines",
+    "Catholic churches, sari-sari stores, outdoor basketball courts",
+    "Wooden poles with masses of wires"
+  ],
+  "language": {
+    "summary": "Filipino (Tagalog) and English; Cebuano and others regionally.",
+    "sample": "Barangay San Isidro · Sari-sari Store · Mabuhay",
+    "notes": [
+      "“Barangay” (village) signs everywhere",
+      "Tagalog “ng”, “mga”; Spanish loanwords"
+    ]
+  },
+  "people": [
+    "Catholic fiestas and churches; mosques in Mindanao",
+    "Jollibee restaurants; tricycles"
+  ],
+  "environment": [
+    "Tropical islands, rice terraces in the Cordillera",
+    "Volcanoes (Mayon, Taal)"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "wood",
+        "label": "Mostly wood, heavy wiring"
+      }
+    ],
+    "warningSign": "diamond-yellow"
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "ID",
+      "how": "Indonesia drives on the left"
+    },
+    {
+      "code": "MY",
+      "how": "Malaysia drives on the left; black plates"
+    }
+  ],
+  "history": [
+    {
+      "year": 1521,
+      "event": "Magellan arrives"
+    },
+    {
+      "year": 1565,
+      "event": "Spanish colonisation"
+    },
+    {
+      "year": 1898,
+      "event": "Independence declared; US takes control"
+    },
+    {
+      "year": 1942,
+      "event": "Japanese occupation",
+      "tag": "War"
+    },
+    {
+      "year": 1946,
+      "event": "Independence"
+    },
+    {
+      "year": 1986,
+      "event": "People Power Revolution"
+    },
+    {
+      "year": 2013,
+      "event": "Typhoon Haiyan"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Metro Manila",
+      "center": [
+        14.6,
+        121
+      ],
+      "clues": [
+        "Jeepneys, malls, slums and towers"
+      ]
+    },
+    {
+      "name": "Ilocos",
+      "center": [
+        17.6,
+        120.6
+      ],
+      "clues": [
+        "Spanish churches, north-west coast"
+      ]
+    },
+    {
+      "name": "Cordillera (Baguio)",
+      "center": [
+        16.41,
+        120.6
+      ],
+      "clues": [
+        "Pine highlands, rice terraces"
+      ]
+    },
+    {
+      "name": "Bicol",
+      "center": [
+        13.4,
+        123.5
+      ],
+      "clues": [
+        "Mayon volcano"
+      ]
+    },
+    {
+      "name": "Cebu & Visayas",
+      "center": [
+        10.3,
+        123.9
+      ],
+      "clues": [
+        "Islands, Cebuano"
+      ]
+    },
+    {
+      "name": "Palawan",
+      "center": [
+        9.8,
+        118.7
+      ],
+      "clues": [
+        "Karst islands"
+      ]
+    },
+    {
+      "name": "Mindanao (Davao)",
+      "center": [
+        7.07,
+        125.6
+      ],
+      "clues": [
+        "Mosques in the west, banana plantations"
+      ]
+    }
+  ]
+}

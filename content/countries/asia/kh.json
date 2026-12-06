@@ -1,0 +1,157 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "KH",
+  "name": "Cambodia",
+  "streetView": "official",
+  "tells": [
+    "Khmer script: tall and ornate, with letters stacked below the line",
+    "Drives on the **right**; **yellow** centre lines",
+    "Flat red-dirt land with **sugar palms** and rice paddies",
+    "Wooden stilt houses; pagodas with curved naga roofs",
+    "Tuk-tuks (remorks) pulled by motorbikes"
+  ],
+  "language": {
+    "summary": "Khmer; English on many shop signs.",
+    "sample": "ភ្នំពេញ · ផ្លូវ · កម្ពុជា",
+    "letters": [
+      "ក",
+      "ព",
+      "ញ",
+      "្"
+    ],
+    "notes": [
+      "Many subscript consonants hang below the line",
+      "Shop signs often add English (“Mart”, “Coffee”)"
+    ]
+  },
+  "people": [
+    "Monks in saffron, cows on the roadside",
+    "Cambodian People’s Party signboards in villages"
+  ],
+  "environment": [
+    "Very flat plain around the Tonlé Sap lake",
+    "Sugar palms everywhere",
+    "Dusty brown dry season vs green wet season"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      },
+      {
+        "centre": "yy",
+        "edge": "w"
+      }
+    ],
+    "notes": [
+      "Red dirt shoulders; many town roads are concrete"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3, plus newer lower-quality imagery (“Gen 5”)"
+  ],
+  "confusedWith": [
+    {
+      "code": "TH",
+      "how": "Thai script is rounder with loops; Thailand drives on the left"
+    },
+    {
+      "code": "LA",
+      "how": "Lao is simpler and rounder; Laos is mountainous"
+    },
+    {
+      "code": "VN",
+      "how": "Vietnam writes Latin letters"
+    }
+  ],
+  "history": [
+    {
+      "year": 802,
+      "event": "Khmer Empire founded"
+    },
+    {
+      "year": 1113,
+      "event": "Angkor Wat construction begins"
+    },
+    {
+      "year": 1863,
+      "event": "French protectorate"
+    },
+    {
+      "year": 1953,
+      "event": "Independence"
+    },
+    {
+      "year": 1975,
+      "event": "Khmer Rouge seize power (to 1979)",
+      "tag": "War"
+    },
+    {
+      "year": 1993,
+      "event": "UN-run elections; monarchy restored"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Phnom Penh",
+      "center": [
+        11.56,
+        104.92
+      ],
+      "clues": [
+        "Capital on the Mekong, colonial buildings"
+      ]
+    },
+    {
+      "name": "Siem Reap & Angkor",
+      "center": [
+        13.36,
+        103.86
+      ],
+      "clues": [
+        "Temples, tourist town"
+      ]
+    },
+    {
+      "name": "Battambang",
+      "center": [
+        13.1,
+        103.2
+      ],
+      "clues": [
+        "Rice fields, colonial town"
+      ]
+    },
+    {
+      "name": "Sihanoukville",
+      "center": [
+        10.63,
+        103.52
+      ],
+      "clues": [
+        "Coast, casinos"
+      ]
+    },
+    {
+      "name": "Kampot & Kep",
+      "center": [
+        10.6,
+        104.18
+      ],
+      "clues": [
+        "Pepper farms, salt fields, karst"
+      ]
+    },
+    {
+      "name": "North-east (Ratanakiri)",
+      "center": [
+        13.73,
+        107
+      ],
+      "clues": [
+        "Red soil, hills, rubber"
+      ]
+    }
+  ]
+}

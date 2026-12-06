@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "TN",
+  "name": "Tunisia",
+  "streetView": "official",
+  "tells": [
+    "Arabic and French signs",
+    "White houses with blue doors and windows",
+    "Olive groves, dry hills; desert in the south",
+    "Red-and-white kerbs in towns",
+    "Plates: black with white Arabic text"
+  ],
+  "language": {
+    "summary": "Arabic and French.",
+    "sample": "تونس · Tunis · Rue",
+    "notes": [
+      "Bilingual Arabic/French street signs"
+    ]
+  },
+  "people": [
+    "Mosques, cafés, louages (shared taxis)"
+  ],
+  "environment": [
+    "Mediterranean north, olive plains in the centre, Sahara in the south"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "wd"
+      }
+    ],
+    "plate": {
+      "front": "k",
+      "textColor": "w",
+      "text": "123 تونس 4567"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3; short stubby antenna"
+  ],
+  "confusedWith": [
+    {
+      "code": "EG",
+      "how": "Egypt: little coverage"
+    },
+    {
+      "code": "MT",
+      "how": "Malta: left-hand traffic"
+    }
+  ],
+  "history": [
+    {
+      "year": 1881,
+      "event": "French protectorate"
+    },
+    {
+      "year": 1956,
+      "event": "Independence"
+    },
+    {
+      "year": 1987,
+      "event": "Ben Ali takes power"
+    },
+    {
+      "year": 2011,
+      "event": "Revolution starts the Arab Spring"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Tunis",
+      "center": [
+        36.8,
+        10.18
+      ],
+      "clues": [
+        "Capital, medina"
+      ]
+    },
+    {
+      "name": "Sousse & Sahel",
+      "center": [
+        35.83,
+        10.6
+      ],
+      "clues": [
+        "Resorts, olive groves"
+      ]
+    },
+    {
+      "name": "Sfax",
+      "center": [
+        34.74,
+        10.76
+      ],
+      "clues": [
+        "Olive capital"
+      ]
+    },
+    {
+      "name": "Djerba",
+      "center": [
+        33.8,
+        10.85
+      ],
+      "clues": [
+        "Island, flat white houses"
+      ]
+    },
+    {
+      "name": "South (Tozeur)",
+      "center": [
+        33.92,
+        8.13
+      ],
+      "clues": [
+        "Desert oases"
+      ]
+    }
+  ]
+}

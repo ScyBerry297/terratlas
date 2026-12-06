@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+
+# Generated or vendored files: hide them from diffs and language stats.
+data/** linguist-generated=true -diff
+vendor/** linguist-vendored=true
+package-lock.json linguist-generated=true -diff
+tools/geo/package-lock.json linguist-generated=true -diff

@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "SZ",
+  "name": "Eswatini",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; Southern Africa yellow edge lines",
+    "Green hills, pine plantations and sugar cane",
+    "siSwati names (Mbabane, Manzini, Lobamba)",
+    "Triple white dividing lines are common"
+  ],
+  "language": {
+    "summary": "siSwati and English.",
+    "sample": "Mbabane · Manzini · Ngwenya"
+  },
+  "people": [
+    "Royal kraals, Umhlanga reed dance",
+    "Round thatched huts in rural areas"
+  ],
+  "environment": [
+    "Highveld pine forest, lowveld sugar cane and bush"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      },
+      {
+        "centre": "ww",
+        "edge": "y"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3; the same white car as the rest of Southern Africa"
+  ],
+  "confusedWith": [
+    {
+      "code": "ZA",
+      "how": "South Africa: broader, Afrikaans signs"
+    },
+    {
+      "code": "LS",
+      "how": "Lesotho: treeless mountains"
+    }
+  ],
+  "history": [
+    {
+      "year": 1903,
+      "event": "British protectorate"
+    },
+    {
+      "year": 1968,
+      "event": "Independence"
+    },
+    {
+      "year": 2018,
+      "event": "Renamed from Swaziland"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Mbabane",
+      "center": [
+        -26.32,
+        31.13
+      ],
+      "clues": [
+        "Capital in the hills"
+      ]
+    },
+    {
+      "name": "Manzini",
+      "center": [
+        -26.49,
+        31.38
+      ],
+      "clues": [
+        "Commercial hub"
+      ]
+    },
+    {
+      "name": "Lowveld",
+      "center": [
+        -26.83,
+        31.93
+      ],
+      "clues": [
+        "Sugar cane, hot"
+      ]
+    },
+    {
+      "name": "Highveld (Piggs Peak)",
+      "center": [
+        -25.96,
+        31.25
+      ],
+      "clues": [
+        "Pine forests"
+      ]
+    }
+  ]
+}

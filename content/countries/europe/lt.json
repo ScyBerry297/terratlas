@@ -1,0 +1,156 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "LT",
+  "name": "Lithuania",
+  "streetView": "official",
+  "tells": [
+    "Lithuanian: **ė į ų ū č š ž**; “gatvė” (street)",
+    "Bollards: generic black and white with an **orange** reflector front, white back",
+    "Concrete poles with insulator “bulbs” in 1×1, 2×2 or 3×3 patterns",
+    "Wooden crosses and shrines by the road",
+    "Plates: white, EU strip **LT**"
+  ],
+  "language": {
+    "summary": "Lithuanian; Polish around Vilnius, some Russian.",
+    "sample": "Gedimino prospektas · Gatvė · Parduotuvė · Vaistinė",
+    "letters": [
+      "ė",
+      "į",
+      "ų",
+      "ū",
+      "č",
+      "š",
+      "ž"
+    ]
+  },
+  "people": [
+    "Catholic roadside crosses and shrines",
+    "Soviet blocks, Maxima supermarkets"
+  ],
+  "environment": [
+    "Flat farmland and forests; lakes in the east",
+    "Dunes on the Curonian Spit"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "o",
+        "back": {
+          "style": "band",
+          "reflector": "w"
+        },
+        "label": "Orange front, white back"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "label": "Insulator “bulbs” in grid patterns"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "LT",
+      "text": "ABC 123"
+    },
+    "notes": [
+      "Many gravel roads have no markings"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "LV",
+      "how": "Latvian has macrons and ķ ļ ņ"
+    },
+    {
+      "code": "PL",
+      "how": "Polish has ł ą ę; red-banded bollards"
+    }
+  ],
+  "history": [
+    {
+      "year": 1386,
+      "event": "Union with Poland"
+    },
+    {
+      "year": 1795,
+      "event": "Annexed by Russia"
+    },
+    {
+      "year": 1918,
+      "event": "Independence"
+    },
+    {
+      "year": 1940,
+      "event": "Soviet occupation"
+    },
+    {
+      "year": 1990,
+      "event": "First Soviet republic to declare independence"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Vilnius",
+      "center": [
+        54.69,
+        25.28
+      ],
+      "clues": [
+        "Baroque old town, Polish minority nearby"
+      ]
+    },
+    {
+      "name": "Kaunas",
+      "center": [
+        54.9,
+        23.9
+      ],
+      "clues": [
+        "Second city, interwar architecture"
+      ]
+    },
+    {
+      "name": "Klaipėda & coast",
+      "center": [
+        55.71,
+        21.13
+      ],
+      "clues": [
+        "Port, dunes, Curonian Spit"
+      ]
+    },
+    {
+      "name": "Aukštaitija lakes",
+      "center": [
+        55.4,
+        26
+      ],
+      "clues": [
+        "Lakes and pine forest"
+      ]
+    },
+    {
+      "name": "Samogitia",
+      "center": [
+        55.9,
+        22.3
+      ],
+      "clues": [
+        "Rolling north-west farmland"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "JE",
+  "name": "Jersey",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "Drives on the left; **yellow edge lines** with white centre lines",
+    "UK-style plates starting with **J**",
+    "Granite houses and narrow “green lanes”",
+    "Norman-French road names (La Rue de …)"
+  ],
+  "language": {
+    "summary": "English; Jèrriais and French in place names.",
+    "sample": "La Rue des Prés · La Route de St Aubin"
+  },
+  "people": [
+    "Granite farmhouses, Jersey cows"
+  ],
+  "environment": [
+    "Small green island with high tides"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "rear": "y",
+      "text": "J 12345"
+    }
+  },
+  "coverageNotes": [
+    "Fully covered"
+  ],
+  "confusedWith": [
+    {
+      "code": "GB",
+      "how": "UK plates have letters and numbers, not J"
+    },
+    {
+      "code": "FR",
+      "how": "France is just across the water: right-hand traffic"
+    }
+  ],
+  "history": [
+    {
+      "year": 1204,
+      "event": "Stays with the English Crown after Normandy is lost"
+    },
+    {
+      "year": 1940,
+      "event": "German occupation (to 1945)",
+      "tag": "War"
+    }
+  ],
+  "regions": [
+    {
+      "name": "St Helier",
+      "center": [
+        49.19,
+        -2.11
+      ],
+      "span": 0.08,
+      "clues": [
+        "Main town and harbour"
+      ]
+    },
+    {
+      "name": "St Ouen",
+      "center": [
+        49.23,
+        -2.2
+      ],
+      "span": 0.08,
+      "clues": [
+        "Windy west coast"
+      ]
+    },
+    {
+      "name": "Gorey",
+      "center": [
+        49.2,
+        -2.02
+      ],
+      "span": 0.08,
+      "clues": [
+        "East coast castle"
+      ]
+    }
+  ]
+}

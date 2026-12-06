@@ -1,0 +1,174 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "SE",
+  "name": "Sweden",
+  "streetView": "official",
+  "tells": [
+    "Bollards: white with a **black rectangle** containing a white reflector",
+    "Red wooden houses (Falu red) with white trim",
+    "Warning and speed signs with **yellow** backgrounds",
+    "Swedish **å ä ö**; “väg”, “gata”",
+    "Short white edge dashes; white centre lines"
+  ],
+  "language": {
+    "summary": "Swedish; Finnish and Sámi in the north.",
+    "sample": "Storgatan · Affär · Apotek · Systembolaget",
+    "letters": [
+      "å",
+      "ä",
+      "ö"
+    ]
+  },
+  "people": [
+    "Falu-red cottages, Lutheran churches",
+    "ICA and Coop supermarkets, Volvos"
+  ],
+  "environment": [
+    "Pine and spruce forest, lakes; flat farmland in Skåne",
+    "Mountains along the Norwegian border"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "wsd"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "w",
+        "label": "Black rectangle with white reflector"
+      }
+    ],
+    "warningSign": "triangle-yellow-red",
+    "speedSign": {
+      "value": 70,
+      "style": "ring-yellow"
+    },
+    "plate": {
+      "front": "w",
+      "euStrip": "S",
+      "text": "ABC 12A"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "NO",
+      "how": "Norway: yellow centre lines, fjords"
+    },
+    {
+      "code": "FI",
+      "how": "Finland: Finnish double letters"
+    },
+    {
+      "code": "DK",
+      "how": "Denmark: red-border plates"
+    }
+  ],
+  "history": [
+    {
+      "year": 1523,
+      "event": "Gustav Vasa: independent Sweden"
+    },
+    {
+      "year": 1814,
+      "event": "Last war; union with Norway (to 1905)"
+    },
+    {
+      "year": 1967,
+      "event": "Dagen H: switches to driving on the right"
+    },
+    {
+      "year": 2024,
+      "event": "Joins NATO"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Stockholm",
+      "center": [
+        59.33,
+        18.07
+      ],
+      "clues": [
+        "Islands, ochre buildings"
+      ]
+    },
+    {
+      "name": "Gothenburg & west coast",
+      "center": [
+        57.71,
+        11.97
+      ],
+      "clues": [
+        "Granite coast, fishing villages"
+      ]
+    },
+    {
+      "name": "Skåne",
+      "center": [
+        55.8,
+        13.5
+      ],
+      "clues": [
+        "Flat farmland, half-timbered farms"
+      ]
+    },
+    {
+      "name": "Småland",
+      "center": [
+        57,
+        15
+      ],
+      "clues": [
+        "Forests and red houses"
+      ]
+    },
+    {
+      "name": "Dalarna",
+      "center": [
+        60.7,
+        14.5
+      ],
+      "clues": [
+        "Folk-culture heartland"
+      ]
+    },
+    {
+      "name": "Norrland",
+      "center": [
+        63.8,
+        16
+      ],
+      "clues": [
+        "Endless forest and rivers"
+      ]
+    },
+    {
+      "name": "Lapland (Kiruna)",
+      "center": [
+        67.85,
+        20.23
+      ],
+      "clues": [
+        "Mines, mountains, reindeer"
+      ]
+    },
+    {
+      "name": "Gotland",
+      "center": [
+        57.5,
+        18.5
+      ],
+      "clues": [
+        "Limestone island, medieval Visby"
+      ]
+    }
+  ]
+}

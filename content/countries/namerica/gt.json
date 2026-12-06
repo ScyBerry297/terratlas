@@ -1,0 +1,138 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "GT",
+  "name": "Guatemala",
+  "streetView": "official",
+  "tells": [
+    "Spanish; **ALTO** stop signs; yellow centre lines",
+    "Poles with **red-painted bases**",
+    "“Chicken buses” — painted old school buses",
+    "Volcanoes and highland Maya towns; woven huipiles",
+    "Roof-rack Google car"
+  ],
+  "language": {
+    "summary": "Spanish; 20+ Mayan languages.",
+    "sample": "Tienda · Antigua · Comedor · ALTO"
+  },
+  "people": [
+    "Mayan dress, markets, Catholic and evangelical churches"
+  ],
+  "environment": [
+    "Volcanic highlands, Pacific lowlands with sugar cane, jungle in Petén"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "base": "r",
+        "label": "Red-painted base"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "stopSign": "ALTO"
+  },
+  "coverageNotes": [
+    "Gen 3; roof-rack car across the country"
+  ],
+  "confusedWith": [
+    {
+      "code": "MX",
+      "how": "Mexico: octagonal poles, OXXO"
+    },
+    {
+      "code": "PA",
+      "how": "Panama: canal, no Mayan dress"
+    }
+  ],
+  "history": [
+    {
+      "year": 1524,
+      "event": "Spanish conquest"
+    },
+    {
+      "year": 1821,
+      "event": "Independence"
+    },
+    {
+      "year": 1954,
+      "event": "CIA-backed coup"
+    },
+    {
+      "year": 1960,
+      "event": "Civil war begins (to 1996)",
+      "tag": "War"
+    },
+    {
+      "year": 1996,
+      "event": "Peace accords"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Guatemala City",
+      "center": [
+        14.63,
+        -90.51
+      ],
+      "clues": [
+        "Capital in a highland valley"
+      ]
+    },
+    {
+      "name": "Antigua",
+      "center": [
+        14.56,
+        -90.73
+      ],
+      "clues": [
+        "Colonial town under volcanoes"
+      ]
+    },
+    {
+      "name": "Lake Atitlán",
+      "center": [
+        14.7,
+        -91.2
+      ],
+      "clues": [
+        "Lake ringed by volcanoes"
+      ]
+    },
+    {
+      "name": "Western Highlands",
+      "center": [
+        14.84,
+        -91.52
+      ],
+      "clues": [
+        "Quetzaltenango, Mayan towns"
+      ]
+    },
+    {
+      "name": "Petén",
+      "center": [
+        16.9,
+        -89.9
+      ],
+      "clues": [
+        "Jungle, Tikal"
+      ]
+    },
+    {
+      "name": "Pacific lowlands",
+      "center": [
+        14.3,
+        -90.78
+      ],
+      "clues": [
+        "Sugar cane, heat"
+      ]
+    }
+  ]
+}

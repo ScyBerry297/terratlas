@@ -1,0 +1,230 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "IT",
+  "name": "Italy",
+  "streetView": "official",
+  "tells": [
+    "Italian without special letters: **via, piazza, tabacchi, farmacia**",
+    "Plates: white with **blue strips on both ends**",
+    "Motorway signs **green**, other roads **blue**",
+    "Terracotta roofs, cypress trees, hilltop towns",
+    "Vespas and small Fiats"
+  ],
+  "language": {
+    "summary": "Italian; German in South Tyrol, French in Aosta, Slovene near Trieste, Sardinian.",
+    "sample": "Via Roma · Piazza Garibaldi · Tabacchi · Farmacia",
+    "letters": [
+      "à",
+      "è",
+      "ò",
+      "zz",
+      "gli"
+    ],
+    "notes": [
+      "Bilingual Italian/German signs in South Tyrol",
+      "“Tabacchi” shops with a T sign, “Alimentari” grocers"
+    ]
+  },
+  "people": [
+    "Bell towers, piazzas, washing hanging across alleys in the south",
+    "Hilltop villages in Tuscany and Umbria"
+  ],
+  "environment": [
+    "Alps and Dolomites; flat Po Valley with poplars; Apennine spine",
+    "Mediterranean south: olives, prickly pear, dry hills",
+    "Volcanoes: Etna, Vesuvius"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "o",
+        "reflectorShape": "sq",
+        "label": "Sardinia: orange square"
+      }
+    ],
+    "directionSigns": [
+      {
+        "background": "g",
+        "foreground": "w",
+        "text": "A1 Milano",
+        "label": "Autostrada: green"
+      },
+      {
+        "background": "b",
+        "foreground": "w",
+        "text": "Firenze 30",
+        "label": "Other roads: blue"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "I",
+      "text": "AB 123CD",
+      "label": "Blue strip on both ends"
+    },
+    "notes": [
+      "Yellow centre lines are rare (mostly in the south)"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 2, 3 and 4; very dense"
+  ],
+  "confusedWith": [
+    {
+      "code": "SM",
+      "how": "San Marino: RSM plates, black-capped bollards"
+    },
+    {
+      "code": "MT",
+      "how": "Malta drives on the left"
+    },
+    {
+      "code": "CH",
+      "how": "Ticino (Swiss Italian) also has green motorway signs — check plates"
+    }
+  ],
+  "history": [
+    {
+      "year": 1861,
+      "event": "Kingdom of Italy unified"
+    },
+    {
+      "year": 1870,
+      "event": "Rome becomes the capital"
+    },
+    {
+      "year": 1915,
+      "event": "Enters WWI",
+      "tag": "War"
+    },
+    {
+      "year": 1922,
+      "event": "Mussolini’s fascist regime"
+    },
+    {
+      "year": 1946,
+      "event": "Republic replaces the monarchy"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Rome & Lazio",
+      "center": [
+        41.9,
+        12.5
+      ],
+      "clues": [
+        "Umbrella pines, ancient ruins, scooters"
+      ]
+    },
+    {
+      "name": "Milan & Lombardy",
+      "center": [
+        45.46,
+        9.19
+      ],
+      "clues": [
+        "Industrial north, lakes"
+      ]
+    },
+    {
+      "name": "Venice & Veneto",
+      "center": [
+        45.44,
+        12.33
+      ],
+      "clues": [
+        "Lagoon, flat farmland, Prosecco hills"
+      ]
+    },
+    {
+      "name": "Tuscany",
+      "center": [
+        43.35,
+        11.3
+      ],
+      "clues": [
+        "Cypress avenues, rolling hills, stone farmhouses"
+      ]
+    },
+    {
+      "name": "South Tyrol & Dolomites",
+      "center": [
+        46.5,
+        11.35
+      ],
+      "clues": [
+        "German/Italian signs, alpine villages"
+      ]
+    },
+    {
+      "name": "Naples & Campania",
+      "center": [
+        40.85,
+        14.27
+      ],
+      "clues": [
+        "Dense city, Vesuvius, Amalfi coast"
+      ]
+    },
+    {
+      "name": "Puglia",
+      "center": [
+        41,
+        16.9
+      ],
+      "clues": [
+        "Olive groves, white towns, trulli"
+      ]
+    },
+    {
+      "name": "Sicily",
+      "center": [
+        37.5,
+        14
+      ],
+      "clues": [
+        "Dry hills, Etna, baroque towns"
+      ]
+    },
+    {
+      "name": "Sardinia",
+      "center": [
+        40.1,
+        9
+      ],
+      "clues": [
+        "Rocky island, orange-reflector bollards"
+      ]
+    },
+    {
+      "name": "Po Valley",
+      "center": [
+        45,
+        10.5
+      ],
+      "clues": [
+        "Flat, poplar plantations, fog"
+      ]
+    },
+    {
+      "name": "Liguria",
+      "center": [
+        44.4,
+        8.9
+      ],
+      "clues": [
+        "Pastel houses on a steep coast"
+      ]
+    }
+  ]
+}

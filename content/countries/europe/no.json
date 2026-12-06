@@ -1,0 +1,165 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "NO",
+  "name": "Norway",
+  "streetView": "official",
+  "tells": [
+    "**Yellow centre lines**, white edges",
+    "Fjords, mountains, tunnels and ferries",
+    "Red, white and yellow wooden houses",
+    "Norwegian **æ ø å**; “vei/veg”, “gate”",
+    "Lots of electric cars (EL plates); snow poles everywhere"
+  ],
+  "language": {
+    "summary": "Norwegian (Bokmål and Nynorsk); Sámi in the north.",
+    "sample": "Storgata · Veien · Butikk · Apotek",
+    "letters": [
+      "æ",
+      "ø",
+      "å"
+    ],
+    "notes": [
+      "“vei/veg” (road), “gate” (street)",
+      "Sámi names on signs in Finnmark"
+    ]
+  },
+  "people": [
+    "Wooden houses, turf roofs, stave churches",
+    "Teslas everywhere; Rema 1000, Kiwi, Coop"
+  ],
+  "environment": [
+    "Fjords and mountains, pine, spruce and birch",
+    "Very long summer days, snowy winters",
+    "Arctic north: Lofoten, Finnmark"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ],
+    "warningSign": "triangle-yellow-red",
+    "plate": {
+      "front": "w",
+      "text": "EL 12345",
+      "label": "EL prefix = electric car"
+    },
+    "notes": [
+      "Black-and-white bollards are uncommon; snow poles are common",
+      "Many tunnels and car ferries"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "SE",
+      "how": "Sweden: white centre lines, flatter"
+    },
+    {
+      "code": "FI",
+      "how": "Finland: Finnish text, also yellow lines"
+    },
+    {
+      "code": "IS",
+      "how": "Iceland: no trees, yellow bollards"
+    }
+  ],
+  "history": [
+    {
+      "year": 1397,
+      "event": "Kalmar Union"
+    },
+    {
+      "year": 1814,
+      "event": "Constitution; union with Sweden"
+    },
+    {
+      "year": 1905,
+      "event": "Full independence"
+    },
+    {
+      "year": 1940,
+      "event": "German occupation",
+      "tag": "War"
+    },
+    {
+      "year": 1969,
+      "event": "Oil found in the North Sea"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Oslo",
+      "center": [
+        59.91,
+        10.75
+      ],
+      "clues": [
+        "Capital on a fjord, trams"
+      ]
+    },
+    {
+      "name": "Bergen & western fjords",
+      "center": [
+        60.39,
+        5.32
+      ],
+      "clues": [
+        "Steep fjords, rain, ferries"
+      ]
+    },
+    {
+      "name": "Trondheim",
+      "center": [
+        63.43,
+        10.4
+      ],
+      "clues": [
+        "Wooden wharf houses"
+      ]
+    },
+    {
+      "name": "Lofoten",
+      "center": [
+        68.15,
+        13.7
+      ],
+      "clues": [
+        "Arctic peaks, red fishing cabins"
+      ]
+    },
+    {
+      "name": "Finnmark",
+      "center": [
+        70,
+        24
+      ],
+      "clues": [
+        "Tundra, Sámi culture"
+      ]
+    },
+    {
+      "name": "Southern coast",
+      "center": [
+        58.15,
+        8
+      ],
+      "clues": [
+        "White wooden towns"
+      ]
+    },
+    {
+      "name": "Eastern valleys",
+      "center": [
+        61.5,
+        10
+      ],
+      "clues": [
+        "Gudbrandsdalen farms and forests"
+      ]
+    }
+  ]
+}

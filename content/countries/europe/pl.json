@@ -1,0 +1,200 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "PL",
+  "name": "Poland",
+  "streetView": "official",
+  "tells": [
+    "Polish: **ł ą ę ś ź ż ń**, “ul.”",
+    "Bollards: white with a **red band**",
+    "Warning signs with **yellow** backgrounds",
+    "Plates: white, EU strip **PL**, area code (WA = Warsaw)",
+    "Wayside crosses and shrines; Żabka shops"
+  ],
+  "language": {
+    "summary": "Polish; Kashubian near Gdańsk.",
+    "sample": "ul. Słoneczna · Sklep · Apteka · Żabka",
+    "letters": [
+      "ł",
+      "ą",
+      "ę",
+      "ś",
+      "ź",
+      "ż",
+      "ń",
+      "ó"
+    ],
+    "notes": [
+      "“ul.” before street names",
+      "Żabka shops with a green frog logo",
+      "Kashubian bilingual signs"
+    ]
+  },
+  "people": [
+    "Catholic shrines and crosses",
+    "Communist-era blocks"
+  ],
+  "environment": [
+    "Flat plains; Tatra mountains in the south",
+    "Masurian lakes; continental climate"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "rings",
+        "body": "w",
+        "accent": "r",
+        "reflectorShape": "none",
+        "ringPositions": [
+          30
+        ],
+        "ringHeight": 16,
+        "label": "One red band"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "shape": "holes",
+        "label": "Slim concrete with holes"
+      }
+    ],
+    "warningSign": "triangle-yellow-red",
+    "plate": {
+      "front": "w",
+      "euStrip": "PL",
+      "text": "WA 12345"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "CZ",
+      "how": "Czech bollards: black top with two orange reflectors"
+    },
+    {
+      "code": "LT",
+      "how": "Lithuanian: ė į ų"
+    },
+    {
+      "code": "SK",
+      "how": "Slovak: ľ ô ä"
+    }
+  ],
+  "history": [
+    {
+      "year": 1795,
+      "event": "Partitioned out of existence"
+    },
+    {
+      "year": 1918,
+      "event": "Independence"
+    },
+    {
+      "year": 1939,
+      "event": "Invaded by Germany and the USSR",
+      "tag": "War"
+    },
+    {
+      "year": 1945,
+      "event": "Borders shift west"
+    },
+    {
+      "year": 1980,
+      "event": "Solidarity movement"
+    },
+    {
+      "year": 1989,
+      "event": "Free elections"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Warsaw",
+      "center": [
+        52.23,
+        21.01
+      ],
+      "clues": [
+        "Rebuilt capital, Palace of Culture"
+      ]
+    },
+    {
+      "name": "Kraków",
+      "center": [
+        50.06,
+        19.94
+      ],
+      "clues": [
+        "Old town, Lesser Poland hills"
+      ]
+    },
+    {
+      "name": "Tatras & Podhale",
+      "center": [
+        49.3,
+        19.95
+      ],
+      "clues": [
+        "Wooden highland houses, Zakopane"
+      ]
+    },
+    {
+      "name": "Gdańsk & Pomerania",
+      "center": [
+        54.35,
+        18.65
+      ],
+      "clues": [
+        "Baltic coast, brick Gothic"
+      ]
+    },
+    {
+      "name": "Masuria",
+      "center": [
+        53.8,
+        21.5
+      ],
+      "clues": [
+        "Lakes and forests"
+      ]
+    },
+    {
+      "name": "Silesia",
+      "center": [
+        50.26,
+        19.02
+      ],
+      "clues": [
+        "Industrial cities, mines"
+      ]
+    },
+    {
+      "name": "Wrocław",
+      "center": [
+        51.11,
+        17.03
+      ],
+      "clues": [
+        "Lower Silesia, German-era buildings"
+      ]
+    },
+    {
+      "name": "Poznań",
+      "center": [
+        52.41,
+        16.93
+      ],
+      "clues": [
+        "Flat west, farmland"
+      ]
+    }
+  ]
+}

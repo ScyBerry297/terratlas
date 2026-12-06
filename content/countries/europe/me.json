@@ -1,0 +1,151 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "ME",
+  "name": "Montenegro",
+  "streetView": "official",
+  "tells": [
+    "Latin and Cyrillic; Montenegrin adds **ś** and **ź**",
+    "Bollards: white with a **black cap** and **red** rectangle",
+    "Limestone mountains plunging into the Bay of Kotor",
+    "Plates: white, blue strip **MNE**",
+    "Uses the euro without being in the EU"
+  ],
+  "language": {
+    "summary": "Montenegrin/Serbian; Albanian in the south-east.",
+    "sample": "Ulica Slobode · Улица · Prodavnica",
+    "letters": [
+      "č",
+      "ć",
+      "đ",
+      "š",
+      "ž",
+      "ś",
+      "ź"
+    ]
+  },
+  "people": [
+    "Orthodox monasteries (Ostrog) and Catholic churches on the coast",
+    "Stone villages, unfinished houses"
+  ],
+  "environment": [
+    "Mediterranean coast; very high karst mountains inland (Durmitor)",
+    "Green north, dry south"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "cap",
+        "body": "w",
+        "accent": "k",
+        "reflector": "r",
+        "label": "Black cap, red rectangle"
+      }
+    ],
+    "warningSign": "triangle-yellow-red",
+    "plate": {
+      "front": "w",
+      "euStrip": "MNE",
+      "text": "PG AB123"
+    },
+    "notes": [
+      "Stone blocks on mountain curves"
+    ]
+  },
+  "coverageNotes": [
+    "Big refresh together with Albania, North Macedonia and Serbia"
+  ],
+  "confusedWith": [
+    {
+      "code": "HR",
+      "how": "Croatian plates have the chequerboard; no Cyrillic"
+    },
+    {
+      "code": "BA",
+      "how": "Bosnian plates show BIH"
+    },
+    {
+      "code": "AL",
+      "how": "Albanian text with ë"
+    }
+  ],
+  "history": [
+    {
+      "year": 1878,
+      "event": "Independence recognised at the Congress of Berlin"
+    },
+    {
+      "year": 1918,
+      "event": "Joins Yugoslavia"
+    },
+    {
+      "year": 1992,
+      "event": "Federation with Serbia"
+    },
+    {
+      "year": 2006,
+      "event": "Independence by referendum"
+    },
+    {
+      "year": 2017,
+      "event": "Joins NATO"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Podgorica",
+      "center": [
+        42.44,
+        19.26
+      ],
+      "clues": [
+        "Flat capital with blocks"
+      ]
+    },
+    {
+      "name": "Bay of Kotor",
+      "center": [
+        42.42,
+        18.7
+      ],
+      "clues": [
+        "Fjord-like bay, Venetian towns"
+      ]
+    },
+    {
+      "name": "Budva coast",
+      "center": [
+        42.29,
+        18.84
+      ],
+      "clues": [
+        "Beach resorts"
+      ]
+    },
+    {
+      "name": "Durmitor & north",
+      "center": [
+        43.15,
+        19.08
+      ],
+      "clues": [
+        "High mountains, canyons"
+      ]
+    },
+    {
+      "name": "Bar & Ulcinj",
+      "center": [
+        41.93,
+        19.21
+      ],
+      "clues": [
+        "Albanian-speaking south, olives"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "SK",
+  "name": "Slovakia",
+  "streetView": "official",
+  "tells": [
+    "Slovak: **ľ ĺ ŕ ô ä** (no ř or ů)",
+    "Bollards: white with a black segment holding a white or **orange** reflector",
+    "Tatra mountains, wooden villages, castle ruins",
+    "Plates: white, EU strip **SK**"
+  ],
+  "language": {
+    "summary": "Slovak; Hungarian in the south.",
+    "sample": "Námestie SNP · Potraviny · Lekáreň",
+    "letters": [
+      "ľ",
+      "ĺ",
+      "ŕ",
+      "ô",
+      "ä",
+      "č",
+      "š",
+      "ž"
+    ]
+  },
+  "people": [
+    "Wooden churches in the east, castle ruins",
+    "Communist blocks and Kia/Škoda factories"
+  ],
+  "environment": [
+    "Carpathians and High Tatras; Danube lowland in the south-west"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "cap",
+        "body": "w",
+        "accent": "k",
+        "reflector": "o",
+        "label": "Orange or white reflector"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "SK",
+      "text": "BA-123AB"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "CZ",
+      "how": "Czech bollards have two orange reflectors; Czech uses ě ř ů"
+    },
+    {
+      "code": "HU",
+      "how": "Hungarian ő ű; southern Slovakia also has Hungarian names"
+    }
+  ],
+  "history": [
+    {
+      "year": 1918,
+      "event": "Part of Czechoslovakia"
+    },
+    {
+      "year": 1939,
+      "event": "Nazi client state",
+      "tag": "War"
+    },
+    {
+      "year": 1968,
+      "event": "Prague Spring"
+    },
+    {
+      "year": 1993,
+      "event": "Independence"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Bratislava",
+      "center": [
+        48.15,
+        17.11
+      ],
+      "clues": [
+        "Capital on the Danube, castle, blocks"
+      ]
+    },
+    {
+      "name": "High Tatras",
+      "center": [
+        49.15,
+        20.2
+      ],
+      "clues": [
+        "Alpine peaks and resorts"
+      ]
+    },
+    {
+      "name": "Košice & east",
+      "center": [
+        48.72,
+        21.26
+      ],
+      "clues": [
+        "Eastern city, wooden churches nearby"
+      ]
+    },
+    {
+      "name": "Central (Banská Bystrica)",
+      "center": [
+        48.74,
+        19.15
+      ],
+      "clues": [
+        "Mountains and mining towns"
+      ]
+    },
+    {
+      "name": "South (Komárno)",
+      "center": [
+        47.76,
+        18.13
+      ],
+      "clues": [
+        "Hungarian-speaking lowland"
+      ]
+    }
+  ]
+}

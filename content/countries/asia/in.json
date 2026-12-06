@@ -1,0 +1,300 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "IN",
+  "name": "India",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; auto-rickshaws, cows and crowded roadsides",
+    "Many scripts: Devanagari in the north; Tamil, Telugu, Kannada, Malayalam, Bengali, Gurmukhi, Gujarati by state",
+    "Plates: white with black text, state code first (MH, DL, KA…); yellow = commercial",
+    "Kilometre stones with **yellow** tops on national highways",
+    "Imagery is often blurry and the car hidden by blur"
+  ],
+  "language": {
+    "summary": "Hindi and English nationally, plus 20 other official languages by state.",
+    "sample": "नई दिल्ली · சென்னை · ಬೆಂಗಳೂರು · ਅੰਮ੍ਰਿਤਸਰ",
+    "letters": [
+      "न",
+      "ई",
+      "ச",
+      "ಬ",
+      "ਅ"
+    ],
+    "notes": [
+      "Read the script to find the state — see the Regions tab",
+      "National highway signs: Hindi + English + the state language",
+      "“Nagar”, “Marg”, “Chowk”, “Road” in addresses"
+    ]
+  },
+  "people": [
+    "Temples, mosques, gurdwaras and churches",
+    "Tata and Ashok Leyland trucks painted with “Horn OK Please”",
+    "Chai stalls; Jio and Airtel adverts"
+  ],
+  "environment": [
+    "Himalaya in the north; flat Ganges plain; Thar desert in Rajasthan",
+    "Deccan plateau with red and black soils",
+    "Tropical Kerala coast with coconut palms",
+    "Monsoon green from July to September; dusty brown before it"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "block",
+        "body": "w",
+        "accent": "y",
+        "text": "NH 48",
+        "label": "National highway stone"
+      },
+      {
+        "style": "block",
+        "body": "w",
+        "accent": "g",
+        "text": "SH 17",
+        "label": "State highway stone"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "text": "MH 12 AB 1234",
+      "label": "White = private; yellow = commercial"
+    },
+    "notes": [
+      "Yellow-and-black painted kerbs in many cities",
+      "Speed breakers and diversions everywhere"
+    ]
+  },
+  "coverageNotes": [
+    "Google relaunched India in 2022 with partner imagery; quality is often low and the car is blurred"
+  ],
+  "confusedWith": [
+    {
+      "code": "BD",
+      "how": "Bangladesh writes Bengali on everything, including plates"
+    },
+    {
+      "code": "NP",
+      "how": "Nepal also uses Devanagari but has red private plates"
+    },
+    {
+      "code": "PK",
+      "how": "Pakistan writes Urdu in Arabic script"
+    },
+    {
+      "code": "LK",
+      "how": "Sri Lanka: Sinhala and Tamil"
+    }
+  ],
+  "history": [
+    {
+      "year": 1526,
+      "event": "Mughal Empire founded"
+    },
+    {
+      "year": 1858,
+      "event": "British Raj begins"
+    },
+    {
+      "year": 1919,
+      "event": "Amritsar massacre"
+    },
+    {
+      "year": 1947,
+      "event": "Independence and Partition",
+      "tag": "Decolonisation"
+    },
+    {
+      "year": 1950,
+      "event": "Becomes a republic"
+    },
+    {
+      "year": 1984,
+      "event": "Bhopal gas disaster"
+    },
+    {
+      "year": 1991,
+      "event": "Economic liberalisation"
+    },
+    {
+      "year": 2023,
+      "event": "Chandrayaan-3 lands near the Moon’s south pole"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Delhi",
+      "center": [
+        28.61,
+        77.21
+      ],
+      "clues": [
+        "Hindi in Devanagari, flyovers, metro, CNG buses",
+        "Flyovers, metro pillars, CNG buses"
+      ]
+    },
+    {
+      "name": "Punjab",
+      "center": [
+        31,
+        75.5
+      ],
+      "clues": [
+        "Gurmukhi script, Sikh gurdwaras, wheat fields",
+        "Golden wheat fields, Sikh gurdwaras"
+      ]
+    },
+    {
+      "name": "Rajasthan",
+      "center": [
+        26.9,
+        73
+      ],
+      "clues": [
+        "Desert, forts, colourful turbans",
+        "Sand-coloured forts, camels"
+      ]
+    },
+    {
+      "name": "Uttar Pradesh",
+      "center": [
+        26.8,
+        80.9
+      ],
+      "clues": [
+        "Flat Ganges plain, Hindi, brick kilns"
+      ]
+    },
+    {
+      "name": "Mumbai & Maharashtra",
+      "center": [
+        19.08,
+        72.88
+      ],
+      "clues": [
+        "Marathi in Devanagari, black-and-yellow taxis"
+      ]
+    },
+    {
+      "name": "Gujarat",
+      "center": [
+        23,
+        72.6
+      ],
+      "clues": [
+        "Gujarati script (no top bar)"
+      ]
+    },
+    {
+      "name": "Kolkata & West Bengal",
+      "center": [
+        22.57,
+        88.36
+      ],
+      "clues": [
+        "Bengali script, yellow Ambassador taxis"
+      ]
+    },
+    {
+      "name": "Tamil Nadu",
+      "center": [
+        11,
+        78.5
+      ],
+      "clues": [
+        "Tamil script, temple towers (gopurams)",
+        "Tall colourful temple gopurams"
+      ]
+    },
+    {
+      "name": "Kerala",
+      "center": [
+        10,
+        76.3
+      ],
+      "clues": [
+        "Malayalam, coconut palms, churches, red flags",
+        "Backwaters, coconut palms, red communist flags and churches"
+      ]
+    },
+    {
+      "name": "Karnataka (Bengaluru)",
+      "center": [
+        12.97,
+        77.59
+      ],
+      "clues": [
+        "Kannada script, tech city"
+      ]
+    },
+    {
+      "name": "Telangana & Andhra",
+      "center": [
+        17.38,
+        78.48
+      ],
+      "clues": [
+        "Telugu script, rocky Deccan"
+      ]
+    },
+    {
+      "name": "Odisha",
+      "center": [
+        20.3,
+        85.8
+      ],
+      "clues": [
+        "Odia script with round tops"
+      ]
+    },
+    {
+      "name": "Himachal & Uttarakhand",
+      "center": [
+        31.1,
+        77.17
+      ],
+      "clues": [
+        "Mountain roads, pine, Devanagari"
+      ]
+    },
+    {
+      "name": "North-east (Assam)",
+      "center": [
+        26.1,
+        91.7
+      ],
+      "clues": [
+        "Tea gardens, Assamese (Bengali-like) script"
+      ]
+    },
+    {
+      "name": "Goa",
+      "center": [
+        15.5,
+        73.9
+      ],
+      "clues": [
+        "Portuguese-era churches, beaches"
+      ]
+    },
+    {
+      "name": "Ladakh",
+      "center": [
+        34.15,
+        77.58
+      ],
+      "clues": [
+        "High desert, Buddhist monasteries"
+      ]
+    }
+  ]
+}

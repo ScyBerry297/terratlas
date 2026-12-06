@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "GI",
+  "name": "Gibraltar",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "The Rock towers over a tiny town",
+    "Drives on the **right**, but plates are UK-style (white front, yellow rear)",
+    "English signs, red phone and post boxes",
+    "Yellow edge lines, white centre lines and zig-zags"
+  ],
+  "language": {
+    "summary": "English; Spanish and the local mix Llanito are widely spoken.",
+    "sample": "Main Street · Winston Churchill Avenue"
+  },
+  "people": [
+    "British pubs and Barbary macaques",
+    "The main road crosses the airport runway"
+  ],
+  "environment": [
+    "A limestone rock 426 m high above the Mediterranean"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "rear": "y",
+      "text": "G 1234 A"
+    },
+    "notes": [
+      "Drives on the right since 1929, despite being British"
+    ]
+  },
+  "coverageNotes": [
+    "Tiny but fully covered"
+  ],
+  "confusedWith": [
+    {
+      "code": "ES",
+      "how": "Spain surrounds it: Spanish plates and text"
+    }
+  ],
+  "history": [
+    {
+      "year": 1704,
+      "event": "Captured by an Anglo-Dutch fleet"
+    },
+    {
+      "year": 1713,
+      "event": "Ceded to Britain (Treaty of Utrecht)"
+    },
+    {
+      "year": 1969,
+      "event": "Spain closes the border (until 1985)"
+    },
+    {
+      "year": 2002,
+      "event": "Referendum rejects shared sovereignty"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Town & Main Street",
+      "center": [
+        36.14,
+        -5.353
+      ],
+      "span": 0.03,
+      "clues": [
+        "Narrow streets, British shops"
+      ]
+    },
+    {
+      "name": "Upper Rock",
+      "center": [
+        36.128,
+        -5.345
+      ],
+      "span": 0.03,
+      "clues": [
+        "Nature reserve, macaques"
+      ]
+    },
+    {
+      "name": "Europa Point",
+      "center": [
+        36.11,
+        -5.345
+      ],
+      "span": 0.03,
+      "clues": [
+        "Southern tip, lighthouse, mosque"
+      ]
+    }
+  ]
+}

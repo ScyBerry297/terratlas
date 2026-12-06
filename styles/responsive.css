@@ -1,0 +1,37 @@
+/* Narrow screens: stacked tables and smaller flags. */
+@media (max-width: 600px) {
+  table.t {
+    font-size: 13px;
+  }
+  .stack thead {
+    display: none;
+  }
+  .stack tr {
+    display: grid;
+    padding-block: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  .stack td {
+    display: flow-root;
+    border: 0;
+    padding: 3px 0;
+    padding-inline-start: 7.5em;
+    text-align: start;
+  }
+  .stack td::before {
+    content: attr(data-l);
+    float: inline-start;
+    width: 7em;
+    margin-inline-start: -7.5em;
+    white-space: normal;
+    color: var(--mut);
+    font-weight: 600;
+  }
+  .stack td:empty {
+    display: none;
+  }
+  .hero img.flag {
+    width: 64px;
+    height: 48px;
+  }
+}

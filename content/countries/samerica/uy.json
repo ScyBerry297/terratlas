@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "UY",
+  "name": "Uruguay",
+  "streetView": "official",
+  "tells": [
+    "Spanish; white centre line often framed in **yellow**",
+    "White-painted wooden poles (vs Argentina’s concrete A-frames)",
+    "White/yellow bollards",
+    "Gentle green hills, eucalyptus, cattle",
+    "Mercosur plates"
+  ],
+  "language": {
+    "summary": "Spanish.",
+    "sample": "Avenida 18 de Julio · Almacén · PARE"
+  },
+  "people": [
+    "Mate drinkers, old cars, beach towns"
+  ],
+  "environment": [
+    "Rolling grassland, eucalyptus plantations"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wy",
+        "edge": "w"
+      },
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "wood",
+        "color": "#eeeae0",
+        "label": "White-painted wood"
+      }
+    ],
+    "stopSign": "PARE",
+    "plate": {
+      "front": "w",
+      "text": "ABC 1234",
+      "label": "Mercosur"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3; black-backed car"
+  ],
+  "confusedWith": [
+    {
+      "code": "AR",
+      "how": "Argentina: A-frame poles"
+    },
+    {
+      "code": "BR",
+      "how": "Brazil: Portuguese"
+    }
+  ],
+  "history": [
+    {
+      "year": 1828,
+      "event": "Independence"
+    },
+    {
+      "year": 1930,
+      "event": "Hosts and wins the first World Cup"
+    },
+    {
+      "year": 1973,
+      "event": "Military dictatorship (to 1985)"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Montevideo",
+      "center": [
+        -34.9,
+        -56.16
+      ],
+      "clues": [
+        "Capital, rambla"
+      ]
+    },
+    {
+      "name": "Punta del Este",
+      "center": [
+        -34.96,
+        -54.95
+      ],
+      "clues": [
+        "Resort"
+      ]
+    },
+    {
+      "name": "Colonia",
+      "center": [
+        -34.47,
+        -57.84
+      ],
+      "clues": [
+        "Colonial town"
+      ]
+    },
+    {
+      "name": "Interior",
+      "center": [
+        -32.5,
+        -56
+      ],
+      "span": 3,
+      "clues": [
+        "Rolling pasture"
+      ]
+    }
+  ]
+}

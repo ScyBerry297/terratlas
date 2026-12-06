@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "CR",
+  "name": "Costa Rica",
+  "streetView": "limited",
+  "tells": [
+    "Trekker coverage only, plus boats",
+    "Spanish; “Pura vida”",
+    "Rainforest, volcanoes, beaches"
+  ],
+  "language": {
+    "summary": "Spanish.",
+    "sample": "Pura vida · Soda · San José"
+  },
+  "environment": [
+    "Rainforest, cloud forest, volcanoes"
+  ],
+  "coverageNotes": [
+    "Gen 3 trekker; boats at Caño and Cocos islands"
+  ],
+  "history": [
+    {
+      "year": 1821,
+      "event": "Independence"
+    },
+    {
+      "year": 1948,
+      "event": "Army abolished"
+    }
+  ],
+  "regions": [
+    {
+      "name": "San José",
+      "center": [
+        9.93,
+        -84.08
+      ],
+      "clues": [
+        "Central valley"
+      ]
+    },
+    {
+      "name": "Arenal",
+      "center": [
+        10.46,
+        -84.7
+      ],
+      "clues": [
+        "Volcano"
+      ]
+    }
+  ]
+}

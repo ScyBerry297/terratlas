@@ -1,0 +1,141 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "FO",
+  "name": "Faroe Islands",
+  "streetView": "official",
+  "tells": [
+    "Treeless green mountains, fjords and sheep",
+    "Faroese: **ð ø á í ó ú ý**",
+    "Grass-roofed and black-tarred wooden houses",
+    "Bollards are small sticks, half yellow and half red",
+    "Many tunnels, some under the sea"
+  ],
+  "language": {
+    "summary": "Faroese and Danish.",
+    "sample": "Tórshavn · Gøta · Vegur · Handil",
+    "letters": [
+      "ð",
+      "ø",
+      "á",
+      "í",
+      "ó",
+      "ú",
+      "ý"
+    ],
+    "notes": [
+      "Faroese has ð but no þ (Icelandic has both)"
+    ]
+  },
+  "people": [
+    "Small villages with colourful houses and a white church",
+    "Fishing harbours and salmon farms"
+  ],
+  "environment": [
+    "No trees; steep grassy slopes, mist and waterfalls",
+    "Cool, windy and rainy all year"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "n",
+        "edge": "wd"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "stick",
+        "body": "r",
+        "accent": "y",
+        "label": "Short sticks, half yellow, half red"
+      }
+    ],
+    "notes": [
+      "Centre lines are rare outside towns",
+      "Single-lane tunnels with passing bays"
+    ]
+  },
+  "coverageNotes": [
+    "Some imagery was famously captured by cameras on sheep (“Sheep View”, 2016)"
+  ],
+  "confusedWith": [
+    {
+      "code": "IS",
+      "how": "Iceland: yellow bollards, þ, black volcanic ground"
+    },
+    {
+      "code": "NO",
+      "how": "Norway: trees, yellow centre lines"
+    }
+  ],
+  "history": [
+    {
+      "year": 1035,
+      "event": "Under Norwegian rule"
+    },
+    {
+      "year": 1814,
+      "event": "Stays with Denmark"
+    },
+    {
+      "year": 1948,
+      "event": "Home rule within the Danish realm"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Tórshavn",
+      "center": [
+        62.01,
+        -6.77
+      ],
+      "span": 0.4,
+      "clues": [
+        "Capital, colourful harbour houses"
+      ]
+    },
+    {
+      "name": "Eysturoy",
+      "center": [
+        62.2,
+        -6.9
+      ],
+      "span": 0.4,
+      "clues": [
+        "Fjords and villages, undersea tunnel"
+      ]
+    },
+    {
+      "name": "Vágar",
+      "center": [
+        62.07,
+        -7.25
+      ],
+      "span": 0.4,
+      "clues": [
+        "Airport island and Gásadalur waterfall"
+      ]
+    },
+    {
+      "name": "Klaksvík & northern isles",
+      "center": [
+        62.23,
+        -6.58
+      ],
+      "span": 0.4,
+      "clues": [
+        "Fishing town, steep islands"
+      ]
+    },
+    {
+      "name": "Suðuroy",
+      "center": [
+        61.55,
+        -6.85
+      ],
+      "span": 0.4,
+      "clues": [
+        "Southernmost island, ferry link"
+      ]
+    }
+  ]
+}

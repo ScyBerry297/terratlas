@@ -1,0 +1,142 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "GE",
+  "name": "Georgia",
+  "streetView": "official",
+  "tells": [
+    "Georgian script: round letters, no capitals",
+    "Orthodox churches with conical domes",
+    "Caucasus mountains; Soviet blocks; old Mercedes and Opels",
+    "Vineyards in Kakheti"
+  ],
+  "language": {
+    "summary": "Georgian.",
+    "sample": "თბილისი · ქუჩა · მაღაზია",
+    "letters": [
+      "თ",
+      "ბ",
+      "ლ",
+      "ქ",
+      "ჩ"
+    ],
+    "notes": [
+      "Round, flowing letters on a baseline — very different from Armenian’s hooks"
+    ]
+  },
+  "people": [
+    "Wine, supra feasts, monasteries on hills"
+  ],
+  "environment": [
+    "Greater Caucasus in the north; subtropical Black Sea coast; dry east"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Launched on Street View in June 2026"
+  ],
+  "confusedWith": [
+    {
+      "code": "AM",
+      "how": "Armenian has hooked letters"
+    },
+    {
+      "code": "TR",
+      "how": "Turkey: Latin script"
+    },
+    {
+      "code": "RU",
+      "how": "Russia: Cyrillic"
+    }
+  ],
+  "history": [
+    {
+      "year": 1801,
+      "event": "Annexed by Russia"
+    },
+    {
+      "year": 1921,
+      "event": "Soviet rule"
+    },
+    {
+      "year": 1991,
+      "event": "Independence"
+    },
+    {
+      "year": 2003,
+      "event": "Rose Revolution"
+    },
+    {
+      "year": 2008,
+      "event": "War with Russia",
+      "tag": "War"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Tbilisi",
+      "center": [
+        41.72,
+        44.79
+      ],
+      "clues": [
+        "Old town with balconies, Soviet blocks"
+      ]
+    },
+    {
+      "name": "Kakheti",
+      "center": [
+        41.8,
+        45.6
+      ],
+      "clues": [
+        "Wine country"
+      ]
+    },
+    {
+      "name": "Batumi",
+      "center": [
+        41.64,
+        41.63
+      ],
+      "clues": [
+        "Black Sea resort"
+      ]
+    },
+    {
+      "name": "Kutaisi",
+      "center": [
+        42.27,
+        42.7
+      ],
+      "clues": [
+        "Western lowlands"
+      ]
+    },
+    {
+      "name": "Svaneti",
+      "center": [
+        43.05,
+        42.73
+      ],
+      "clues": [
+        "Stone defensive towers"
+      ]
+    },
+    {
+      "name": "Kazbegi",
+      "center": [
+        42.66,
+        44.64
+      ],
+      "clues": [
+        "High mountains, Gergeti church"
+      ]
+    }
+  ]
+}

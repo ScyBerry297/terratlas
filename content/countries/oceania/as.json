@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "AS",
+  "name": "American Samoa",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "US territory with Samoan language",
+    "Open-sided fale houses, family graves in front yards",
+    "Blue truck on Tutuila",
+    "Yellow lines only on Tutuila"
+  ],
+  "language": {
+    "summary": "Samoan and English.",
+    "sample": "Pago Pago · Fale · Talofa"
+  },
+  "environment": [
+    "Steep volcanic islands, rainforest"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "n"
+      }
+    ],
+    "poles": [
+      {
+        "material": "wood",
+        "color": "#3a6fb5",
+        "label": "Often painted blue"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3; different trucks per island"
+  ],
+  "history": [
+    {
+      "year": 1900,
+      "event": "Becomes a US territory"
+    },
+    {
+      "year": 2009,
+      "event": "Tsunami"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Tutuila (Pago Pago)",
+      "center": [
+        -14.28,
+        -170.7
+      ],
+      "span": 0.2,
+      "clues": [
+        "Harbour, main island"
+      ]
+    },
+    {
+      "name": "Manu’a islands",
+      "center": [
+        -14.23,
+        -169.5
+      ],
+      "span": 0.3,
+      "clues": [
+        "Remote islands"
+      ]
+    }
+  ]
+}

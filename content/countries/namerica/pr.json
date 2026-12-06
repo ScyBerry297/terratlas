@@ -1,0 +1,135 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "PR",
+  "name": "Puerto Rico",
+  "streetView": "official",
+  "tells": [
+    "Spanish with US-style signs; **PARE**",
+    "Speed in **mph**, distances in **km**",
+    "Short US-style plates; yellow centre lines",
+    "Concrete houses, tropical mountains"
+  ],
+  "language": {
+    "summary": "Spanish and English.",
+    "sample": "Calle Fortaleza · PARE · Panadería"
+  },
+  "people": [
+    "Bakeries, US chains, Catholic churches"
+  ],
+  "environment": [
+    "Tropical; El Yunque rainforest; drier south"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      },
+      {
+        "centre": "yy",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "shape": "oct",
+        "label": "Octagonal concrete"
+      }
+    ],
+    "stopSign": "PARE",
+    "plate": {
+      "front": "w",
+      "text": "ABC-123",
+      "shape": "us",
+      "topText": "PUERTO RICO"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3; new coverage added in 2025"
+  ],
+  "confusedWith": [
+    {
+      "code": "DO",
+      "how": "Dominican Republic: no US plates"
+    },
+    {
+      "code": "US",
+      "how": "Mainland US: English"
+    }
+  ],
+  "history": [
+    {
+      "year": 1493,
+      "event": "Columbus arrives"
+    },
+    {
+      "year": 1898,
+      "event": "Ceded to the US"
+    },
+    {
+      "year": 1917,
+      "event": "US citizenship"
+    },
+    {
+      "year": 1952,
+      "event": "Commonwealth status"
+    },
+    {
+      "year": 2017,
+      "event": "Hurricane Maria"
+    }
+  ],
+  "regions": [
+    {
+      "name": "San Juan",
+      "center": [
+        18.47,
+        -66.1
+      ],
+      "clues": [
+        "Colourful old town"
+      ]
+    },
+    {
+      "name": "Ponce",
+      "center": [
+        18.01,
+        -66.61
+      ],
+      "clues": [
+        "South coast city"
+      ]
+    },
+    {
+      "name": "Mayagüez",
+      "center": [
+        18.2,
+        -67.14
+      ],
+      "clues": [
+        "West coast"
+      ]
+    },
+    {
+      "name": "Central mountains",
+      "center": [
+        18.2,
+        -66.5
+      ],
+      "clues": [
+        "Coffee country"
+      ]
+    },
+    {
+      "name": "Vieques & Culebra",
+      "center": [
+        18.12,
+        -65.4
+      ],
+      "clues": [
+        "Small islands"
+      ]
+    }
+  ]
+}

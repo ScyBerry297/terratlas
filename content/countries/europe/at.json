@@ -1,0 +1,175 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "AT",
+  "name": "Austria",
+  "streetView": "official",
+  "tells": [
+    "German with Austrian words: **-gasse**, **Trafik**, **Gasthof**, **Jause**",
+    "Bollards: white with a **black top**; reflectors differ front and back",
+    "Plates: white with **red bars top and bottom**, EU strip **A**",
+    "Alpine villages with flower balconies and onion-domed churches",
+    "Very clean roads; few road markings on small lanes"
+  ],
+  "language": {
+    "summary": "German (Austrian German). Slovene in southern Carinthia, Croatian and Hungarian in Burgenland.",
+    "sample": "Hauptstraße · Gasthof · Trafik · Bäckerei",
+    "letters": [
+      "ä",
+      "ö",
+      "ü",
+      "ß"
+    ],
+    "notes": [
+      "Street names end in **-gasse** far more than in Germany",
+      "Austrian food words: Marille (apricot), Erdäpfel (potatoes), Jause (snack)",
+      "Bilingual German/Slovene place signs in southern Carinthia"
+    ]
+  },
+  "people": [
+    "Baroque churches with onion domes, wooden farmhouses with flower boxes",
+    "Gasthöfe with painted façades; ski lifts on the hills",
+    "“Trafik” tobacco kiosks; yellow post boxes"
+  ],
+  "environment": [
+    "Alps cover about two-thirds: Tyrol, Salzburg, Vorarlberg, Carinthia",
+    "Danube vineyards (Wachau) and flat plains east of Vienna with wind farms",
+    "Green meadows, spruce forest, snowy winters"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "cap",
+        "body": "w",
+        "accent": "k",
+        "reflector": "r",
+        "back": {
+          "style": "band",
+          "reflector": "gr"
+        },
+        "label": "Black top: red reflector front, grey on the back"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "A",
+      "redBars": true,
+      "text": "W-12345 A",
+      "label": "Red bars along the top and bottom edges"
+    }
+  },
+  "coverageNotes": [
+    "Old 2011 coverage was replaced by a big Gen 4 drive in the 2020s"
+  ],
+  "confusedWith": [
+    {
+      "code": "DE",
+      "how": "German bollards are white with a black band and white reflectors; German plates have no red bars"
+    },
+    {
+      "code": "CH",
+      "how": "Swiss plates are small with a canton code and no EU strip"
+    },
+    {
+      "code": "SI",
+      "how": "Slovenia has similar caps with red reflectors but Slovene text (č š ž)"
+    }
+  ],
+  "history": [
+    {
+      "year": 1278,
+      "event": "Habsburg rule begins"
+    },
+    {
+      "year": 1867,
+      "event": "Austro-Hungarian Empire"
+    },
+    {
+      "year": 1914,
+      "event": "Assassination in Sarajevo triggers WWI",
+      "tag": "War"
+    },
+    {
+      "year": 1918,
+      "event": "Republic of Austria"
+    },
+    {
+      "year": 1938,
+      "event": "Anschluss: annexed by Nazi Germany"
+    },
+    {
+      "year": 1955,
+      "event": "Independence restored; permanent neutrality"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Vienna",
+      "center": [
+        48.21,
+        16.37
+      ],
+      "clues": [
+        "Grand boulevards, trams and Baroque palaces",
+        "Flat east with vineyards on the city edge"
+      ]
+    },
+    {
+      "name": "Tyrol",
+      "center": [
+        47.26,
+        11.4
+      ],
+      "clues": [
+        "High Alps around Innsbruck, wooden chalets, onion domes",
+        "Ski resorts and steep valleys"
+      ]
+    },
+    {
+      "name": "Salzburg & Salzkammergut",
+      "center": [
+        47.75,
+        13.3
+      ],
+      "clues": [
+        "Lakes, mountain villages, flower balconies"
+      ]
+    },
+    {
+      "name": "Carinthia",
+      "center": [
+        46.7,
+        14
+      ],
+      "clues": [
+        "Warm lakes (Wörthersee); German/Slovene bilingual signs in the south"
+      ]
+    },
+    {
+      "name": "Styria",
+      "center": [
+        47.15,
+        15.3
+      ],
+      "clues": [
+        "Graz, green hills, vineyards and pumpkin fields in the south"
+      ]
+    },
+    {
+      "name": "Burgenland",
+      "center": [
+        47.6,
+        16.6
+      ],
+      "clues": [
+        "Flat Pannonian plain, Lake Neusiedl, wind farms",
+        "Croatian and Hungarian village names"
+      ]
+    }
+  ]
+}

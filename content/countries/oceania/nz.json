@@ -1,0 +1,153 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "NZ",
+  "name": "New Zealand",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; yellow lines mark no-passing",
+    "Green hills, sheep, ferns, volcanoes",
+    "Māori place names (wh, ng, many vowels)",
+    "Distinctive edge-marker posts (different front and back)",
+    "Concrete poles in towns, wooden in the country"
+  ],
+  "language": {
+    "summary": "English, Māori and NZ Sign Language.",
+    "sample": "Whakatāne · Ngāruawāhia · Dairy",
+    "letters": [
+      "wh",
+      "ng",
+      "ā",
+      "ē"
+    ],
+    "notes": [
+      "“Dairy” = corner shop"
+    ]
+  },
+  "people": [
+    "Weatherboard houses, marae (Māori meeting houses)"
+  ],
+  "environment": [
+    "Green pasture, Southern Alps, volcanic plateau"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "yyd",
+        "edge": "w",
+        "label": "No passing one way"
+      }
+    ],
+    "warningSign": "diamond-yellow"
+  },
+  "coverageNotes": [
+    "Gen 1 to Gen 4; blue car in Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "AU",
+      "how": "Australia: white lines, red-reflector bollards"
+    },
+    {
+      "code": "GB",
+      "how": "UK: hedges, red triangles"
+    }
+  ],
+  "history": [
+    {
+      "year": 1840,
+      "event": "Treaty of Waitangi"
+    },
+    {
+      "year": 1893,
+      "event": "First country to give women the vote"
+    },
+    {
+      "year": 1907,
+      "event": "Dominion status"
+    },
+    {
+      "year": 1953,
+      "event": "Hillary climbs Everest"
+    },
+    {
+      "year": 2011,
+      "event": "Christchurch earthquake"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Auckland",
+      "center": [
+        -36.85,
+        174.76
+      ],
+      "clues": [
+        "Volcanic cones, harbour"
+      ]
+    },
+    {
+      "name": "Northland",
+      "center": [
+        -35.4,
+        173.9
+      ],
+      "clues": [
+        "Subtropical, kauri"
+      ]
+    },
+    {
+      "name": "Rotorua & central plateau",
+      "center": [
+        -38.6,
+        176.1
+      ],
+      "clues": [
+        "Geothermal, pine forests"
+      ]
+    },
+    {
+      "name": "Wellington",
+      "center": [
+        -41.29,
+        174.78
+      ],
+      "clues": [
+        "Hilly capital"
+      ]
+    },
+    {
+      "name": "Canterbury",
+      "center": [
+        -43.53,
+        172.63
+      ],
+      "clues": [
+        "Flat plains, Christchurch"
+      ]
+    },
+    {
+      "name": "Queenstown & Otago",
+      "center": [
+        -45.03,
+        168.66
+      ],
+      "clues": [
+        "Mountains, lakes"
+      ]
+    },
+    {
+      "name": "West Coast",
+      "center": [
+        -42.45,
+        171.21
+      ],
+      "clues": [
+        "Rainforest, glaciers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "$schema": "../../schemas/continent.schema.json",
+  "id": "oceania",
+  "intro": "Australia and New Zealand hold most of the coverage, plus small US and Australian territories in the Pacific and Indian Ocean.",
+  "tabs": {
+    "overview": [
+      {
+        "type": "callout",
+        "title": "Oceania in five seconds",
+        "items": [
+          "**Left-hand traffic**: Australia, NZ, Christmas Island, Cocos, Fiji, Samoa, Tonga.",
+          "**Right-hand traffic** in the US territories: Guam, Northern Mariana Islands, American Samoa.",
+          "Yellow diamonds everywhere; Australia has white lines, NZ yellow centres (often).",
+          "Southern hemisphere: sun in the north (except Guam and the Northern Marianas)."
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Australia**: red outback, eucalyptus, wide roads, flat white bollards with red reflectors.",
+          "**New Zealand**: green hills, sheep, ferns, volcanoes, yellow centre lines, distinctive bollards.",
+          "**US Pacific territories**: American road signs, Chamorro/Samoan place names, tropical."
+        ]
+      }
+    ],
+    "language": [
+      {
+        "type": "list",
+        "items": [
+          "**English** everywhere; **Māori** place names in NZ (wh, ng, many vowels: Whanganui, Ngāruawāhia).",
+          "**Chamorro** in Guam and the Marianas; **Samoan** in American Samoa (lots of vowels, ‘ okina, “fale”).",
+          "**Malay** influence on Christmas and Cocos Islands."
+        ]
+      },
+      {
+        "type": "scriptSample",
+        "text": "Whakatāne · Hagåtña · Pago Pago",
+        "caption": "Māori (NZ), Chamorro (Guam), Samoan (American Samoa)"
+      }
+    ],
+    "people": [
+      {
+        "type": "list",
+        "items": [
+          "Australia: corrugated iron, verandas, utes, road trains, roadhouses; Aboriginal place names (“-up” in WA, “Wagga Wagga”).",
+          "New Zealand: weatherboard houses, sheep, Māori meeting houses (marae).",
+          "Pacific: open-sided fale (Samoa), churches, family graves in front yards."
+        ]
+      }
+    ],
+    "climate": [
+      {
+        "type": "list",
+        "items": [
+          "Australia: tropical north, red desert centre, Mediterranean south-west and Adelaide, temperate south-east, Tasmania’s cool forests.",
+          "New Zealand: temperate and green; Southern Alps; volcanic central North Island.",
+          "Pacific islands: tropical, coconut palms, volcanic or coral."
+        ]
+      },
+      {
+        "type": "figures",
+        "wide": true,
+        "items": [
+          {
+            "kind": "sky",
+            "spec": -33,
+            "title": "Sydney / Perth",
+            "caption": "Sun in the north"
+          },
+          {
+            "kind": "sky",
+            "spec": -41,
+            "title": "New Zealand",
+            "caption": "Sun lower in the north"
+          }
+        ]
+      }
+    ],
+    "roads": [
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "w"
+            },
+            "title": "AU"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yd",
+              "edge": "w"
+            },
+            "title": "NZ"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yy",
+              "edge": "w"
+            },
+            "title": "GU"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "Australia: white lines; flat white bollards with red reflectors; Stobie poles in South Australia.",
+          "New Zealand: solid yellow lines mark no-passing beside the white centre dashes; edge-marker posts look different front and back — see the NZ page."
+        ]
+      }
+    ],
+    "history": [
+      {
+        "type": "timeline",
+        "items": [
+          {
+            "year": 1770,
+            "event": "Cook charts Australia’s east coast"
+          },
+          {
+            "year": 1788,
+            "event": "First Fleet: British settlement at Sydney"
+          },
+          {
+            "year": 1840,
+            "event": "Treaty of Waitangi (NZ)"
+          },
+          {
+            "year": 1898,
+            "event": "US takes Guam"
+          },
+          {
+            "year": 1900,
+            "event": "American Samoa becomes US territory"
+          },
+          {
+            "year": 1901,
+            "event": "Federation of Australia"
+          },
+          {
+            "year": 1941,
+            "event": "WWII in the Pacific",
+            "tag": "War"
+          },
+          {
+            "year": 1956,
+            "event": "Melbourne Olympics"
+          },
+          {
+            "year": 1975,
+            "event": "Papua New Guinea independent"
+          },
+          {
+            "year": 2000,
+            "event": "Sydney Olympics"
+          }
+        ]
+      }
+    ]
+  },
+  "groups": [
+    {
+      "name": "Australia & territories",
+      "description": "Left driving, eucalyptus, red reflectors.",
+      "countries": [
+        "AU",
+        "CX"
+      ]
+    },
+    {
+      "name": "New Zealand",
+      "description": "Green, yellow centre lines, Māori names.",
+      "countries": [
+        "NZ"
+      ]
+    },
+    {
+      "name": "US Pacific territories",
+      "description": "US signs, right driving, tropical.",
+      "countries": [
+        "GU",
+        "MP",
+        "AS"
+      ]
+    }
+  ]
+}

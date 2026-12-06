@@ -1,0 +1,136 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "NG",
+  "name": "Nigeria",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **right**; English signs",
+    "Barred Google car, sometimes followed by a police car or Toyota SUV",
+    "Yellow danfo buses (Lagos), okada motorbikes",
+    "Plates: white with **green** text",
+    "Red dirt, palms, crowded markets"
+  ],
+  "language": {
+    "summary": "English; Hausa, Yoruba, Igbo and many others.",
+    "sample": "Lagos · Abuja · Mama Put",
+    "notes": [
+      "Hausa (north) uses “ƙ”, “ɗ”; Yoruba uses “ẹ”, “ọ”"
+    ]
+  },
+  "people": [
+    "Churches in the south, mosques in the north",
+    "Nollywood posters, generators"
+  ],
+  "environment": [
+    "Rainforest and swamps in the south; savanna and Sahel in the north"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "textColor": "g",
+      "text": "ABC 123 XY"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3; barred car, sometimes barless"
+  ],
+  "confusedWith": [
+    {
+      "code": "GH",
+      "how": "Ghana: black tape on the car"
+    },
+    {
+      "code": "SN",
+      "how": "Senegal: French"
+    }
+  ],
+  "history": [
+    {
+      "year": 1914,
+      "event": "Northern and Southern Nigeria merged"
+    },
+    {
+      "year": 1960,
+      "event": "Independence"
+    },
+    {
+      "year": 1967,
+      "event": "Biafran War (to 1970)",
+      "tag": "War"
+    },
+    {
+      "year": 1972,
+      "event": "Switches to driving on the right"
+    },
+    {
+      "year": 1991,
+      "event": "Capital moves to Abuja"
+    },
+    {
+      "year": 1999,
+      "event": "Return to civilian rule"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Lagos",
+      "center": [
+        6.52,
+        3.38
+      ],
+      "clues": [
+        "Megacity, traffic, yellow buses"
+      ]
+    },
+    {
+      "name": "Abuja",
+      "center": [
+        9.08,
+        7.4
+      ],
+      "clues": [
+        "Planned capital, wide roads"
+      ]
+    },
+    {
+      "name": "Ibadan",
+      "center": [
+        7.38,
+        3.94
+      ],
+      "clues": [
+        "Rusty roofs, Yoruba"
+      ]
+    },
+    {
+      "name": "Port Harcourt",
+      "center": [
+        4.82,
+        7.03
+      ],
+      "clues": [
+        "Oil city in the delta"
+      ]
+    },
+    {
+      "name": "Kano & north",
+      "center": [
+        12,
+        8.52
+      ],
+      "clues": [
+        "Sahel, mud architecture, mosques"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "SG",
+  "name": "Singapore",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "Drives on the **left**; spotless roads",
+    "English signs; plates black, or white front with yellow rear",
+    "Yellow edge lines; black-and-white kerbs",
+    "Numbered HDB tower blocks",
+    "Tropical trees lining every road"
+  ],
+  "language": {
+    "summary": "English, Malay, Mandarin and Tamil.",
+    "sample": "Orchard Road · Jalan · 新加坡"
+  },
+  "people": [
+    "Hawker centres, HDB estates"
+  ],
+  "environment": [
+    "Equatorial and green"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "plate": {
+      "front": "k",
+      "textColor": "w",
+      "text": "SBA 1234 A"
+    }
+  },
+  "coverageNotes": [
+    "Gen 2, 3 and 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "MY",
+      "how": "Malaysia: Malay signs, BERHENTI"
+    },
+    {
+      "code": "HK",
+      "how": "Hong Kong: Chinese and English, hills"
+    }
+  ],
+  "history": [
+    {
+      "year": 1819,
+      "event": "Raffles founds a British trading post"
+    },
+    {
+      "year": 1942,
+      "event": "Japanese occupation",
+      "tag": "War"
+    },
+    {
+      "year": 1963,
+      "event": "Joins Malaysia"
+    },
+    {
+      "year": 1965,
+      "event": "Independence"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Central",
+      "center": [
+        1.29,
+        103.85
+      ],
+      "span": 0.08,
+      "clues": [
+        "Marina Bay, shophouses"
+      ]
+    },
+    {
+      "name": "Jurong (west)",
+      "center": [
+        1.33,
+        103.74
+      ],
+      "span": 0.08,
+      "clues": [
+        "Industrial and housing"
+      ]
+    },
+    {
+      "name": "East (Changi)",
+      "center": [
+        1.36,
+        103.95
+      ],
+      "span": 0.08,
+      "clues": [
+        "Airport, beach"
+      ]
+    },
+    {
+      "name": "Woodlands (north)",
+      "center": [
+        1.44,
+        103.79
+      ],
+      "span": 0.08,
+      "clues": [
+        "Near Malaysia"
+      ]
+    }
+  ]
+}

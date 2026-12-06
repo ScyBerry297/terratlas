@@ -1,0 +1,192 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "PT",
+  "name": "Portugal",
+  "streetView": "official",
+  "tells": [
+    "Portuguese: **ã õ ç**, “Rua”",
+    "Concrete **ladder poles** that taper upwards",
+    "Plates: white with blue EU strip **P** (older ones add a yellow date strip on the right)",
+    "Eucalyptus and cork oaks; white houses with blue or yellow trim",
+    "Calçada: patterned stone pavements"
+  ],
+  "language": {
+    "summary": "Portuguese.",
+    "sample": "Rua da Liberdade · Farmácia · Pastelaria · Câmara Municipal",
+    "letters": [
+      "ã",
+      "õ",
+      "ç",
+      "â",
+      "ê"
+    ],
+    "notes": [
+      "“ão” endings everywhere",
+      "Mirandese in a corner of the north-east"
+    ]
+  },
+  "people": [
+    "Azulejo tiles on churches and houses",
+    "Pastelarias, Catholic chapels",
+    "Old Renaults and Peugeots"
+  ],
+  "environment": [
+    "Green granite north (Minho); dry Alentejo plains with cork oaks",
+    "Eucalyptus plantations, many burned areas",
+    "Algarve: beaches and almond trees"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "w",
+        "label": "Generic black and white"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "shape": "ladder",
+        "label": "Tapering ladder pole"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "P",
+      "text": "AA-00-AA"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4; Madeira and Azores covered"
+  ],
+  "confusedWith": [
+    {
+      "code": "ES",
+      "how": "Spanish: ñ, yellow bollard reflectors"
+    },
+    {
+      "code": "BR",
+      "how": "Brazilian Portuguese is far away: yellow centre lines, Mercosur plates"
+    }
+  ],
+  "history": [
+    {
+      "year": 1415,
+      "event": "Ceuta captured: the Age of Discovery begins"
+    },
+    {
+      "year": 1755,
+      "event": "Lisbon earthquake"
+    },
+    {
+      "year": 1910,
+      "event": "Republic"
+    },
+    {
+      "year": 1933,
+      "event": "Estado Novo dictatorship (Salazar)"
+    },
+    {
+      "year": 1974,
+      "event": "Carnation Revolution"
+    },
+    {
+      "year": 1975,
+      "event": "African colonies independent"
+    },
+    {
+      "year": 1999,
+      "event": "Macau handed to China"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Lisbon",
+      "center": [
+        38.72,
+        -9.14
+      ],
+      "clues": [
+        "Hills, trams, tiled façades"
+      ]
+    },
+    {
+      "name": "Porto & the north",
+      "center": [
+        41.15,
+        -8.61
+      ],
+      "clues": [
+        "Granite, vineyards on the Douro"
+      ]
+    },
+    {
+      "name": "Minho",
+      "center": [
+        41.7,
+        -8.3
+      ],
+      "clues": [
+        "Very green, vines on pergolas"
+      ]
+    },
+    {
+      "name": "Trás-os-Montes",
+      "center": [
+        41.6,
+        -7
+      ],
+      "clues": [
+        "Remote highlands, stone villages"
+      ]
+    },
+    {
+      "name": "Alentejo",
+      "center": [
+        38.5,
+        -7.9
+      ],
+      "clues": [
+        "Cork oaks, wheat, white villages"
+      ]
+    },
+    {
+      "name": "Algarve",
+      "center": [
+        37.1,
+        -8
+      ],
+      "clues": [
+        "Beaches, decorative chimneys"
+      ]
+    },
+    {
+      "name": "Madeira",
+      "center": [
+        32.75,
+        -16.95
+      ],
+      "clues": [
+        "Steep volcanic island, banana terraces"
+      ]
+    },
+    {
+      "name": "Azores",
+      "center": [
+        37.75,
+        -25.67
+      ],
+      "clues": [
+        "Green volcanic islands, hydrangeas"
+      ]
+    }
+  ]
+}

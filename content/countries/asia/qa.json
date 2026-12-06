@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "QA",
+  "name": "Qatar",
+  "streetView": "official",
+  "tells": [
+    "Arabic and English; flat desert",
+    "Big roads, roundabouts and glass towers (Doha)",
+    "Stop signs read STOP and قف",
+    "Dusty pale landscape, hardly any hills"
+  ],
+  "language": {
+    "summary": "Arabic; English everywhere.",
+    "sample": "الدوحة · Doha"
+  },
+  "people": [
+    "Modern mosques, malls, Land Cruisers"
+  ],
+  "environment": [
+    "Flat sand and gravel desert"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ],
+    "stopSign": "قف|STOP"
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "AE",
+      "how": "UAE: mountains in the north, yellow edges"
+    },
+    {
+      "code": "OM",
+      "how": "Oman: mountains"
+    }
+  ],
+  "history": [
+    {
+      "year": 1868,
+      "event": "Al Thani rule"
+    },
+    {
+      "year": 1916,
+      "event": "British protectorate"
+    },
+    {
+      "year": 1971,
+      "event": "Independence"
+    },
+    {
+      "year": 1996,
+      "event": "Al Jazeera founded"
+    },
+    {
+      "year": 2017,
+      "event": "Gulf blockade (to 2021)"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Doha",
+      "center": [
+        25.29,
+        51.53
+      ],
+      "span": 0.3,
+      "clues": [
+        "Glass towers and highways"
+      ]
+    },
+    {
+      "name": "Al Khor",
+      "center": [
+        25.68,
+        51.5
+      ],
+      "span": 0.3,
+      "clues": [
+        "Northern coast"
+      ]
+    },
+    {
+      "name": "Al Wakrah",
+      "center": [
+        25.17,
+        51.6
+      ],
+      "span": 0.3,
+      "clues": [
+        "South of Doha"
+      ]
+    }
+  ]
+}

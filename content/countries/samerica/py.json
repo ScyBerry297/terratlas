@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "PY",
+  "name": "Paraguay",
+  "streetView": "official",
+  "tells": [
+    "Spanish and Guaraní (ỹ, apostrophes)",
+    "Yellow centre lines, white edges",
+    "Flat red soil and cattle land; the dry Chaco in the west",
+    "Mercosur plates",
+    "New on Street View in late 2025"
+  ],
+  "language": {
+    "summary": "Spanish and Guaraní.",
+    "sample": "Asunción · Despensa · Mba’éichapa",
+    "letters": [
+      "ỹ",
+      "ñ",
+      "’"
+    ]
+  },
+  "people": [
+    "Tereré (cold mate), Mennonite colonies in the Chaco"
+  ],
+  "environment": [
+    "Red-soil east, swampy centre, dry thorny Chaco"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ],
+    "stopSign": "PARE",
+    "plate": {
+      "front": "w",
+      "text": "ABC 123",
+      "label": "Mercosur"
+    }
+  },
+  "coverageNotes": [
+    "Released in November 2025 (Gen 4 and smaller cameras)"
+  ],
+  "confusedWith": [
+    {
+      "code": "AR",
+      "how": "Argentina: A-frame poles"
+    },
+    {
+      "code": "BR",
+      "how": "Brazil: Portuguese"
+    }
+  ],
+  "history": [
+    {
+      "year": 1811,
+      "event": "Independence"
+    },
+    {
+      "year": 1864,
+      "event": "Paraguayan War (to 1870)",
+      "tag": "War"
+    },
+    {
+      "year": 1932,
+      "event": "Chaco War (to 1935)",
+      "tag": "War"
+    },
+    {
+      "year": 1954,
+      "event": "Stroessner dictatorship (to 1989)"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Asunción",
+      "center": [
+        -25.28,
+        -57.63
+      ],
+      "clues": [
+        "Capital on the river"
+      ]
+    },
+    {
+      "name": "Ciudad del Este",
+      "center": [
+        -25.51,
+        -54.61
+      ],
+      "clues": [
+        "Border market city"
+      ]
+    },
+    {
+      "name": "Encarnación",
+      "center": [
+        -27.33,
+        -55.87
+      ],
+      "clues": [
+        "South, Jesuit ruins"
+      ]
+    },
+    {
+      "name": "Chaco",
+      "center": [
+        -22,
+        -60
+      ],
+      "span": 3,
+      "clues": [
+        "Dry thorn forest, Mennonites"
+      ]
+    }
+  ]
+}

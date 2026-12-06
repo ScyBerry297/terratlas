@@ -1,0 +1,237 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "DE",
+  "name": "Germany",
+  "streetView": "official",
+  "tells": [
+    "German: **ß ä ö ü**, “Straße”, long compound words",
+    "Bollards: white with a **black band** and white reflector; **two dots** on the back",
+    "Direction signs: **yellow** on ordinary roads, **blue** on the Autobahn",
+    "Yellow town-name signs at village entrances",
+    "Plates: white, EU strip **D**, city code + two round stickers"
+  ],
+  "language": {
+    "summary": "German; Danish in the far north, Sorbian in Lusatia, Frisian on the coast.",
+    "sample": "Hauptstraße · Bäckerei · Apotheke · Ortsdurchfahrt",
+    "letters": [
+      "ß",
+      "ä",
+      "ö",
+      "ü"
+    ],
+    "notes": [
+      "Swiss German does not use ß — useful against Switzerland",
+      "Low German and Frisian names in the north",
+      "Sorbian bilingual signs around Bautzen and Cottbus"
+    ]
+  },
+  "people": [
+    "Red-roofed villages, half-timbered towns, Bavarian onion domes",
+    "Bakeries, beer gardens, allotment gardens",
+    "VW, BMW, Mercedes, Opel; many bicycles"
+  ],
+  "environment": [
+    "North German Plain: flat, wind turbines, brick villages",
+    "Forested uplands (Harz, Black Forest)",
+    "Alps in southern Bavaria; grey, green and temperate"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "w",
+        "reflectorShape": "wide",
+        "slantedTop": true,
+        "back": {
+          "style": "band",
+          "reflectorShape": "dots"
+        },
+        "label": "White reflector front, two dots behind"
+      }
+    ],
+    "directionSigns": [
+      {
+        "background": "y",
+        "foreground": "k",
+        "text": "München 45",
+        "label": "Ordinary roads: yellow"
+      },
+      {
+        "background": "b",
+        "foreground": "w",
+        "text": "A9 Nürnberg",
+        "label": "Autobahn: blue"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "D",
+      "text": "B AB 1234"
+    },
+    "notes": [
+      "Small roads are often unmarked",
+      "Poles vary: wooden, concrete and metal"
+    ]
+  },
+  "coverageNotes": [
+    "Germany was famously sparse (2008–09 imagery) until Google re-drove it from 2022; Gen 4 now covers most roads"
+  ],
+  "confusedWith": [
+    {
+      "code": "AT",
+      "how": "Austrian bollards have a black cap; Austrian plates have red bars"
+    },
+    {
+      "code": "CH",
+      "how": "Switzerland: green motorway signs, no ß"
+    },
+    {
+      "code": "NL",
+      "how": "Dutch plates are yellow"
+    },
+    {
+      "code": "DK",
+      "how": "Danish plates have a red border"
+    }
+  ],
+  "history": [
+    {
+      "year": 1871,
+      "event": "German Empire founded"
+    },
+    {
+      "year": 1914,
+      "event": "WWI",
+      "tag": "War"
+    },
+    {
+      "year": 1919,
+      "event": "Weimar Republic"
+    },
+    {
+      "year": 1933,
+      "event": "Nazi dictatorship"
+    },
+    {
+      "year": 1939,
+      "event": "WWII",
+      "tag": "War"
+    },
+    {
+      "year": 1949,
+      "event": "Split into West and East Germany"
+    },
+    {
+      "year": 1961,
+      "event": "Berlin Wall built"
+    },
+    {
+      "year": 1989,
+      "event": "Berlin Wall falls"
+    },
+    {
+      "year": 1990,
+      "event": "Reunification"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Berlin",
+      "center": [
+        52.52,
+        13.4
+      ],
+      "clues": [
+        "Wide streets, old East/West mix, trams in the east"
+      ]
+    },
+    {
+      "name": "Hamburg & North Sea",
+      "center": [
+        53.55,
+        9.99
+      ],
+      "clues": [
+        "Brick, flat land, dykes"
+      ]
+    },
+    {
+      "name": "Schleswig-Holstein",
+      "center": [
+        54.3,
+        9.8
+      ],
+      "clues": [
+        "Farmland, thatched roofs, Danish minority"
+      ]
+    },
+    {
+      "name": "Bavaria & Alps",
+      "center": [
+        47.7,
+        11.5
+      ],
+      "clues": [
+        "Onion domes, painted houses, mountains"
+      ]
+    },
+    {
+      "name": "Black Forest",
+      "center": [
+        48,
+        8.2
+      ],
+      "clues": [
+        "Dark spruce forest and farmhouses with big roofs"
+      ]
+    },
+    {
+      "name": "Rhine valley",
+      "center": [
+        50.3,
+        7.6
+      ],
+      "clues": [
+        "Vineyards and castles on steep slopes"
+      ]
+    },
+    {
+      "name": "Ruhr",
+      "center": [
+        51.45,
+        7
+      ],
+      "clues": [
+        "Dense industrial cities"
+      ]
+    },
+    {
+      "name": "Saxony (Dresden)",
+      "center": [
+        51.05,
+        13.74
+      ],
+      "clues": [
+        "Former GDR: prefab blocks, cobbles, renovated old towns"
+      ]
+    },
+    {
+      "name": "Mecklenburg",
+      "center": [
+        53.6,
+        12.4
+      ],
+      "clues": [
+        "Lakes and long tree-lined avenues"
+      ]
+    }
+  ]
+}

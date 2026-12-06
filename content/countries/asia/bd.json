@@ -1,0 +1,175 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "BD",
+  "name": "Bangladesh",
+  "streetView": "official",
+  "tells": [
+    "**Bengali script** everywhere, even on number plates",
+    "Drives on the **left**; green CNG auto-rickshaws and art-painted cycle rickshaws",
+    "Flat, waterlogged delta: rice paddies, ponds, banana trees",
+    "Bollards: red-and-white striped concrete or metal",
+    "Brick kilns with tall chimneys"
+  ],
+  "language": {
+    "summary": "Bengali (Bangla); English on some official signs.",
+    "sample": "ঢাকা · বাংলাদেশ · রোড · মসজিদ",
+    "letters": [
+      "অ",
+      "ক",
+      "ঢ",
+      "া",
+      "্"
+    ],
+    "notes": [
+      "Bengali hangs from a top bar like Devanagari, but letters have triangular shapes",
+      "West Bengal in India also writes Bengali — Indian plates are in Latin letters",
+      "Bengali digits ০১২৩৪৫৬৭৮৯ on plates and shops"
+    ]
+  },
+  "people": [
+    "Rickshaw art and decorated trucks",
+    "Mosques with green-and-white paint; crowded markets",
+    "Lungis and saris"
+  ],
+  "environment": [
+    "The Ganges–Brahmaputra delta: flat, rivers everywhere",
+    "Tea gardens on low hills around Sylhet; mangroves in the Sundarbans",
+    "Very humid, hazy skies; monsoon floods"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "stripes",
+        "body": "w",
+        "accent": "r",
+        "reflectorShape": "none",
+        "stripeCount": 6,
+        "label": "Red-and-white striped"
+      }
+    ],
+    "poles": [
+      {
+        "material": "wood",
+        "label": "Wooden and concrete poles, dense wiring"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "text": "ঢাকা মেট্রো ১২-৩৪৫৬",
+      "label": "Bengali script on plates"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4, mostly Dhaka and main highways"
+  ],
+  "confusedWith": [
+    {
+      "code": "IN",
+      "how": "West Bengal shares the script, but Indian plates are Latin"
+    },
+    {
+      "code": "NP",
+      "how": "Nepal: Devanagari, mountains, red plates"
+    },
+    {
+      "code": "LK",
+      "how": "Sri Lanka: Sinhala/Tamil, hills, tuk-tuks"
+    }
+  ],
+  "history": [
+    {
+      "year": 1757,
+      "event": "Battle of Plassey: East India Company rule begins"
+    },
+    {
+      "year": 1905,
+      "event": "First partition of Bengal"
+    },
+    {
+      "year": 1947,
+      "event": "Becomes East Pakistan at Partition"
+    },
+    {
+      "year": 1952,
+      "event": "Bengali Language Movement"
+    },
+    {
+      "year": 1971,
+      "event": "Liberation War: independence",
+      "tag": "War"
+    },
+    {
+      "year": 2024,
+      "event": "Student-led uprising topples the government"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Dhaka",
+      "center": [
+        23.81,
+        90.41
+      ],
+      "clues": [
+        "Megacity with rickshaw traffic jams",
+        "Bengali signs, mosques, brick buildings"
+      ]
+    },
+    {
+      "name": "Chittagong",
+      "center": [
+        22.36,
+        91.78
+      ],
+      "clues": [
+        "Port city with hills"
+      ]
+    },
+    {
+      "name": "Sylhet",
+      "center": [
+        24.9,
+        91.87
+      ],
+      "clues": [
+        "Tea gardens on hills in the north-east"
+      ]
+    },
+    {
+      "name": "Khulna & Sundarbans",
+      "center": [
+        22.82,
+        89.55
+      ],
+      "clues": [
+        "Mangrove forest and shrimp ponds"
+      ]
+    },
+    {
+      "name": "Rajshahi",
+      "center": [
+        24.37,
+        88.6
+      ],
+      "clues": [
+        "Drier north-west, mango orchards"
+      ]
+    },
+    {
+      "name": "Cox’s Bazar",
+      "center": [
+        21.43,
+        92
+      ],
+      "clues": [
+        "Very long beach in the far south-east"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "$schema": "../../schemas/continent.schema.json",
+  "id": "europe",
+  "intro": "The best-mapped continent in GeoGuessr. Almost every country has Street View, so you win Europe by learning **bollards, language accents, road lines and plates** country by country.",
+  "tabs": {
+    "overview": [
+      {
+        "type": "callout",
+        "title": "Europe in five seconds",
+        "items": [
+          "Right-hand traffic everywhere except the **UK, Ireland, Malta, Cyprus, Isle of Man and Jersey** (Gibraltar drives on the right).",
+          "White road lines almost everywhere; yellow centre lines mean **Norway** or **Finland**.",
+          "EU number plates (blue strip) in EU members; yellow rear plates in the UK & Crown dependencies; yellow both ends in the Netherlands and Luxembourg.",
+          "Bollards differ by country — learn them first."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Europe divides"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Nordics**: wooden poles, snow poles, red wooden houses (Sweden), yellow centre lines (Norway, Finland), moose signs, yellow-background warning signs.",
+          "**British Isles**: left driving, narrow lanes with hedges, stone walls, double yellow parking lines, Irish yellow-diamond signs and dashed yellow edge lines.",
+          "**Western Europe**: France, Benelux, Germany, Switzerland, Austria — orderly roads, distinct bollards, dense signage.",
+          "**Iberia**: dry plains and olive trees, white villages, Spanish/Portuguese/Catalan; Portugal’s ladder poles and cobbles.",
+          "**Italy & Malta**: terracotta, cypress, Vespas; Malta drives on the left with yellow limestone.",
+          "**Central Europe**: Poland, Czechia, Slovakia, Hungary — concrete poles with holes, accented Latin, red roofs.",
+          "**Baltics**: flat, birch and pine, Soviet-era blocks, Estonian/Latvian/Lithuanian accents.",
+          "**Balkans**: mountains, unfinished brick houses, Cyrillic in Serbia/North Macedonia, mosques in Albania/Bosnia, yellow warning signs.",
+          "**Eastern Europe**: Russia, Ukraine, Belarus — Cyrillic, white-painted pole bases and tree trunks, wide roads, Lada cars."
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Gibraltar drives on the right despite being British — a classic trick question."
+      }
+    ],
+    "language": [
+      {
+        "type": "paragraph",
+        "text": "Europe uses three scripts: **Latin** almost everywhere, **Cyrillic** in Russia, Ukraine, Belarus, Bulgaria, Serbia, North Macedonia (and partly Montenegro and Bosnia), and **Greek** in Greece and Cyprus."
+      },
+      {
+        "type": "scriptSample",
+        "text": "Ł ł · Ő ő · Ș ș · Å å · Ø ø · Þ þ · Ñ ñ · Ã ã",
+        "caption": "Letters that are almost a country name on their own",
+        "letters": [
+          "ł",
+          "ő",
+          "ș",
+          "å",
+          "ø",
+          "þ",
+          "ñ",
+          "ã",
+          "ė",
+          "ā",
+          "õ",
+          "ħ"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Language families"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Germanic**: English, German, Dutch, Luxembourgish, Swedish, Norwegian, Danish, Icelandic, Faroese.",
+          "**Romance**: French, Spanish, Portuguese, Italian, Romanian, Catalan.",
+          "**Slavic**: Russian, Ukrainian, Belarusian, Polish, Czech, Slovak, Slovene, Croatian, Serbian, Bosnian, Montenegrin, Macedonian, Bulgarian.",
+          "**Baltic**: Latvian, Lithuanian. **Finno-Ugric**: Finnish, Estonian, Hungarian (lots of double letters and long words).",
+          "**Celtic**: Irish, Welsh, Scottish Gaelic, Breton (bilingual signs in Ireland, Wales and Brittany).",
+          "**Others**: Greek, Albanian, Maltese (Semitic in Latin letters), Basque (lots of x, tx, tz, k)."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bilingual signs are clues too"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Finland: Finnish + Swedish on the coast. Belgium: Dutch in Flanders, French in Wallonia. Switzerland: German, French, Italian by region.",
+          "Spain: Catalan, Basque or Galician beside Spanish. Italy: German in South Tyrol, French in Aosta. Wales: Welsh first.",
+          "Romania/Serbia/Slovakia: Hungarian names near the Hungarian border."
+        ]
+      }
+    ],
+    "people": [
+      {
+        "type": "list",
+        "items": [
+          "**Architecture**: red-tiled roofs in the south and centre; dark slate in Wales, Brittany and Norway; painted wooden houses in Scandinavia; Soviet panel blocks in the east; unfinished brick houses with rebar in Albania and the Balkans.",
+          "**Churches**: onion domes (Orthodox: Russia, Ukraine, Serbia, Bulgaria, Romania), tall spires (Germany, Netherlands), bell towers on hilltops (Italy, Croatia), minarets (Albania, Bosnia, Kosovo).",
+          "**Cars**: Ladas and old Opels in the east, Dacias in Romania and France, Škodas in Czechia, Fiats in Italy, Volvos in Sweden.",
+          "**Daily life clues**: café terraces and baguettes (France), allotment gardens (Central Europe), wayside crosses and shrines (Poland, Austria, Slovakia), cycle lanes everywhere (Netherlands, Denmark)."
+        ]
+      }
+    ],
+    "climate": [
+      {
+        "type": "list",
+        "items": [
+          "**North**: low sun, long shadows, birch and spruce, lakes, snow poles; very bright summer evenings.",
+          "**West**: maritime, green and cloudy — the UK, Ireland and Brittany look almost identical in grey weather.",
+          "**South**: dry yellow grass in summer, olive groves, cypress, maquis scrub, white light.",
+          "**East**: wide flat fields, black soil in Ukraine and southern Russia, sunflowers and wheat.",
+          "**Mountains**: the Alps (Switzerland, Austria, Italy, France, Slovenia), Pyrenees (Andorra), Carpathians (Romania, Slovakia), Dinaric Alps (Balkans), Scandinavian fjords."
+        ]
+      },
+      {
+        "type": "figures",
+        "wide": true,
+        "items": [
+          {
+            "kind": "sky",
+            "spec": 60,
+            "title": "Norway / Finland",
+            "caption": "Sun very low in the south"
+          },
+          {
+            "kind": "sky",
+            "spec": 40,
+            "title": "Southern Europe",
+            "caption": "Sun high in the south"
+          }
+        ]
+      }
+    ],
+    "roads": [
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "w"
+            },
+            "title": "Most of Europe"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yd",
+              "edge": "wd"
+            },
+            "title": "NO"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "wld"
+            },
+            "title": "FR",
+            "caption": "Long edge dashes"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "wsd"
+            },
+            "title": "DK"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "yd"
+            },
+            "title": "IE",
+            "caption": "Dashed yellow edge"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wg",
+              "edge": "w"
+            },
+            "title": "NL"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "Bollards are country-specific — see each country’s Roads tab and the world **Bollards & poles** tab.",
+          "Warning triangles have a **yellow** background in Sweden, Finland, Norway, Iceland, Poland and the former Yugoslav states; elsewhere they are white.",
+          "Motorway direction signs are **green** in Italy, Switzerland, Czechia, Slovakia, Croatia, Slovenia and Greece, and **blue** in France, Germany, the Netherlands, Spain, Portugal, the UK and most others.",
+          "Speed limits are in km/h except the UK (mph)."
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Direction sign colours are a strong but fiddly clue — the country pages show the ones worth learning."
+      }
+    ],
+    "history": [
+      {
+        "type": "timeline",
+        "items": [
+          {
+            "year": 1453,
+            "event": "Fall of Constantinople; Ottomans spread into the Balkans"
+          },
+          {
+            "year": 1789,
+            "event": "French Revolution"
+          },
+          {
+            "year": 1815,
+            "event": "Congress of Vienna redraws Europe"
+          },
+          {
+            "year": 1871,
+            "event": "Unification of Germany (and Italy, 1861–71)"
+          },
+          {
+            "year": 1914,
+            "event": "World War I",
+            "tag": "War"
+          },
+          {
+            "year": 1918,
+            "event": "New states: Poland, Czechoslovakia, Yugoslavia, Baltic states, Finland"
+          },
+          {
+            "year": 1939,
+            "event": "World War II",
+            "tag": "War"
+          },
+          {
+            "year": 1945,
+            "event": "Iron Curtain divides east and west"
+          },
+          {
+            "year": 1957,
+            "event": "Treaty of Rome: European Economic Community"
+          },
+          {
+            "year": 1989,
+            "event": "Revolutions of 1989 end communist rule"
+          },
+          {
+            "year": 1991,
+            "event": "USSR and Yugoslavia break up",
+            "tag": "Borders"
+          },
+          {
+            "year": 1993,
+            "event": "Czech Republic and Slovakia separate"
+          },
+          {
+            "year": 2002,
+            "event": "Euro cash introduced"
+          },
+          {
+            "year": 2004,
+            "event": "EU enlargement to the east"
+          },
+          {
+            "year": 2008,
+            "event": "Kosovo declares independence"
+          },
+          {
+            "year": 2020,
+            "event": "UK leaves the EU"
+          },
+          {
+            "year": 2022,
+            "event": "Russia invades Ukraine",
+            "tag": "War"
+          }
+        ]
+      }
+    ]
+  },
+  "groups": [
+    {
+      "name": "Nordics",
+      "description": "Wooden poles, snow poles, yellow-background warning signs, lots of lakes and forest.",
+      "countries": [
+        "NO",
+        "SE",
+        "FI",
+        "DK",
+        "IS",
+        "FO"
+      ]
+    },
+    {
+      "name": "British Isles",
+      "description": "Left-hand traffic, hedgerows and stone walls, UK-style plates.",
+      "countries": [
+        "GB",
+        "IE",
+        "IM",
+        "JE"
+      ]
+    },
+    {
+      "name": "Benelux & Alpine",
+      "description": "Dense infrastructure, distinct bollards, multilingual signs.",
+      "countries": [
+        "NL",
+        "BE",
+        "LU",
+        "DE",
+        "AT",
+        "CH",
+        "LI"
+      ]
+    },
+    {
+      "name": "Iberia & France",
+      "description": "Romance languages, dry south, Mediterranean light.",
+      "countries": [
+        "FR",
+        "ES",
+        "PT",
+        "AD",
+        "MC",
+        "GI"
+      ]
+    },
+    {
+      "name": "Italy & Malta",
+      "description": "Terracotta, cypress, Italian or Maltese.",
+      "countries": [
+        "IT",
+        "SM",
+        "MT"
+      ]
+    },
+    {
+      "name": "Central Europe",
+      "description": "Concrete poles with holes, accented Latin, red roofs.",
+      "countries": [
+        "PL",
+        "CZ",
+        "SK",
+        "HU",
+        "SI"
+      ]
+    },
+    {
+      "name": "Baltics",
+      "description": "Flat forest and fields, Soviet traces, Baltic languages.",
+      "countries": [
+        "EE",
+        "LV",
+        "LT"
+      ]
+    },
+    {
+      "name": "Balkans",
+      "description": "Mountains, Cyrillic or Latin, mosques and Orthodox churches.",
+      "countries": [
+        "HR",
+        "BA",
+        "RS",
+        "ME",
+        "MK",
+        "AL",
+        "BG",
+        "RO",
+        "GR",
+        "CY"
+      ]
+    },
+    {
+      "name": "Eastern Europe",
+      "description": "Cyrillic, painted pole bases, wide roads.",
+      "countries": [
+        "UA",
+        "RU"
+      ]
+    }
+  ]
+}

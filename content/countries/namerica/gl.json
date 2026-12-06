@@ -1,0 +1,125 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "GL",
+  "name": "Greenland",
+  "streetView": "official",
+  "tells": [
+    "Colourful wooden houses on bare rock",
+    "No roads between towns: only town coverage (car, ATV, trekker, boat)",
+    "Greenlandic: very long words full of **q**",
+    "White road lines only"
+  ],
+  "language": {
+    "summary": "Greenlandic (Kalaallisut) and Danish.",
+    "sample": "Nuuk · Kommuneqarfik · Pilersuisoq",
+    "notes": [
+      "Long words with q, double consonants and -mi/-mut endings"
+    ]
+  },
+  "people": [
+    "Fishing boats, sled dogs"
+  ],
+  "environment": [
+    "Ice, bare rock, fjords; no trees"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3: trekker, ATV, car or boat depending on the town"
+  ],
+  "confusedWith": [
+    {
+      "code": "IS",
+      "how": "Iceland has a road network and yellow bollards"
+    },
+    {
+      "code": "FO",
+      "how": "Faroe Islands: grass-covered"
+    }
+  ],
+  "history": [
+    {
+      "year": 985,
+      "event": "Norse settlement"
+    },
+    {
+      "year": 1721,
+      "event": "Danish colonisation"
+    },
+    {
+      "year": 1953,
+      "event": "Becomes part of Denmark"
+    },
+    {
+      "year": 1979,
+      "event": "Home rule"
+    },
+    {
+      "year": 2009,
+      "event": "Self-government"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Nuuk",
+      "center": [
+        64.18,
+        -51.72
+      ],
+      "span": 0.5,
+      "clues": [
+        "Capital with apartment blocks"
+      ]
+    },
+    {
+      "name": "Ilulissat",
+      "center": [
+        69.22,
+        -51.1
+      ],
+      "span": 0.5,
+      "clues": [
+        "Icebergs"
+      ]
+    },
+    {
+      "name": "Sisimiut",
+      "center": [
+        66.94,
+        -53.67
+      ],
+      "span": 0.5,
+      "clues": [
+        "Second town"
+      ]
+    },
+    {
+      "name": "Qaqortoq",
+      "center": [
+        60.72,
+        -46.04
+      ],
+      "span": 0.5,
+      "clues": [
+        "South"
+      ]
+    },
+    {
+      "name": "Tasiilaq",
+      "center": [
+        65.61,
+        -37.64
+      ],
+      "span": 0.5,
+      "clues": [
+        "East coast"
+      ]
+    }
+  ]
+}

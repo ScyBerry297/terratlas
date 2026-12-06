@@ -1,0 +1,161 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "DK",
+  "name": "Denmark",
+  "streetView": "official",
+  "tells": [
+    "Very **short white edge dashes** on rural roads",
+    "Plates: white with a **red border**",
+    "Danish **æ ø å**; “vej”, “gade”",
+    "Flat farmland, red-brick houses and wind turbines",
+    "Danish flags on garden flagpoles"
+  ],
+  "language": {
+    "summary": "Danish; German in parts of Southern Jutland.",
+    "sample": "Hovedgaden · Vej · Købmand · Apotek",
+    "letters": [
+      "æ",
+      "ø",
+      "å"
+    ],
+    "notes": [
+      "Danish “vej” and “gade” vs Norwegian “vei/veg” and “gate”",
+      "Very long compound words"
+    ]
+  },
+  "people": [
+    "Red- or yellow-brick houses; thatched cottages in villages",
+    "Bikes everywhere; Netto, Rema 1000, Føtex",
+    "Dannebrog flags in gardens"
+  ],
+  "environment": [
+    "Very flat — the highest point is under 200 m",
+    "Fields, beech woods and the sea always close; windy and grey",
+    "Many islands joined by bridges"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "wsd"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "DK",
+      "border": "r",
+      "text": "AB 12 345",
+      "label": "Red border"
+    },
+    "notes": [
+      "The short-dashed edge line is the classic Danish tell",
+      "Bollards are not a strong clue here"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "NO",
+      "how": "Norway: yellow centre lines and mountains"
+    },
+    {
+      "code": "SE",
+      "how": "Sweden: forest, red wooden houses, black/white bollards"
+    },
+    {
+      "code": "NL",
+      "how": "Netherlands: yellow plates and red cycle paths"
+    }
+  ],
+  "history": [
+    {
+      "year": 1397,
+      "event": "Kalmar Union with Norway and Sweden"
+    },
+    {
+      "year": 1814,
+      "event": "Loses Norway"
+    },
+    {
+      "year": 1864,
+      "event": "Loses Schleswig to Prussia"
+    },
+    {
+      "year": 1917,
+      "event": "Sells the Danish West Indies to the USA"
+    },
+    {
+      "year": 1940,
+      "event": "German occupation",
+      "tag": "War"
+    },
+    {
+      "year": 2000,
+      "event": "Øresund Bridge to Sweden opens"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Copenhagen",
+      "center": [
+        55.68,
+        12.57
+      ],
+      "clues": [
+        "Capital, bike lanes, brick apartment blocks"
+      ]
+    },
+    {
+      "name": "Zealand",
+      "center": [
+        55.45,
+        11.8
+      ],
+      "clues": [
+        "Farmland and beech forest"
+      ]
+    },
+    {
+      "name": "Funen",
+      "center": [
+        55.3,
+        10.4
+      ],
+      "clues": [
+        "Rolling fields, half-timbered villages"
+      ]
+    },
+    {
+      "name": "West Jutland",
+      "center": [
+        56,
+        8.2
+      ],
+      "clues": [
+        "Dunes, heath and wind farms"
+      ]
+    },
+    {
+      "name": "North Jutland",
+      "center": [
+        57.2,
+        10
+      ],
+      "clues": [
+        "Flat, sandy, Skagen at the tip"
+      ]
+    },
+    {
+      "name": "Bornholm",
+      "center": [
+        55.1,
+        14.9
+      ],
+      "clues": [
+        "Rocky island far to the east, round churches"
+      ]
+    }
+  ]
+}

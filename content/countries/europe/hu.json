@@ -1,0 +1,175 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "HU",
+  "name": "Hungary",
+  "streetView": "official",
+  "tells": [
+    "Hungarian: **ő ű**, “utca”, letter pairs **sz, gy, zs**",
+    "Hollow concrete poles with **holes**",
+    "Bollards: black top, **red** reflector front, white back",
+    "Very flat Great Plain with long straight roads",
+    "Plates: white, EU strip **H**"
+  ],
+  "language": {
+    "summary": "Hungarian.",
+    "sample": "Kossuth Lajos utca · Bolt · Gyógyszertár · Élelmiszer",
+    "letters": [
+      "ő",
+      "ű",
+      "sz",
+      "gy",
+      "zs"
+    ],
+    "notes": [
+      "Unrelated to its neighbours — words look nothing like Slavic or German",
+      "Hungarian place names also appear in southern Slovakia, Transylvania and Vojvodina"
+    ]
+  },
+  "people": [
+    "Square “Kádár cube” houses with pyramid roofs",
+    "Paprika, thermal baths, Catholic and Calvinist churches"
+  ],
+  "environment": [
+    "Great Hungarian Plain: flat fields and puszta grassland",
+    "Lake Balaton; low hills in the north",
+    "Hot summers, cold winters"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "cap",
+        "body": "w",
+        "accent": "k",
+        "reflector": "r",
+        "back": {
+          "style": "band",
+          "reflector": "w"
+        },
+        "label": "Red front, white back"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "shape": "holes",
+        "label": "Hollow concrete with holes"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "H",
+      "text": "AA BB-123"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "RO",
+      "how": "Romanian poles also have holes; Romanian has ș ț ă"
+    },
+    {
+      "code": "SK",
+      "how": "Southern Slovakia has Hungarian names too — check the plates"
+    },
+    {
+      "code": "AT",
+      "how": "Austria is hillier, with German text"
+    }
+  ],
+  "history": [
+    {
+      "year": 1000,
+      "event": "Kingdom of Hungary founded"
+    },
+    {
+      "year": 1526,
+      "event": "Battle of Mohács; Ottoman rule in the centre"
+    },
+    {
+      "year": 1867,
+      "event": "Austro-Hungarian compromise"
+    },
+    {
+      "year": 1920,
+      "event": "Treaty of Trianon: loses two-thirds of its territory"
+    },
+    {
+      "year": 1956,
+      "event": "Uprising crushed by Soviet troops"
+    },
+    {
+      "year": 1989,
+      "event": "Opens its border with Austria"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Budapest",
+      "center": [
+        47.5,
+        19.04
+      ],
+      "clues": [
+        "Danube capital, grand 19th-century buildings, yellow trams"
+      ]
+    },
+    {
+      "name": "Lake Balaton",
+      "center": [
+        46.85,
+        17.75
+      ],
+      "clues": [
+        "Holiday towns, vineyards on the north shore"
+      ]
+    },
+    {
+      "name": "Great Plain",
+      "center": [
+        46.9,
+        20.2
+      ],
+      "clues": [
+        "Kecskemét and Szeged; flat fields and farmsteads"
+      ]
+    },
+    {
+      "name": "North Hungary",
+      "center": [
+        48.1,
+        20.4
+      ],
+      "clues": [
+        "Eger and wine hills"
+      ]
+    },
+    {
+      "name": "Western Transdanubia",
+      "center": [
+        47.5,
+        17
+      ],
+      "clues": [
+        "Győr and Sopron, near Austria"
+      ]
+    },
+    {
+      "name": "Pécs & the south",
+      "center": [
+        46.07,
+        18.23
+      ],
+      "clues": [
+        "Mecsek hills, Mediterranean feel"
+      ]
+    }
+  ]
+}

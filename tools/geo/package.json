@@ -1,0 +1,14 @@
+{
+  "name": "terratlas-geo-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rebuilds data/ (map shapes, country facts, flags, state borders). Kept apart from the main project because mapshaper is a large install that day-to-day work does not need.",
+  "type": "module",
+  "dependencies": {
+    "flag-icons": "7.6.0",
+    "mapshaper": "0.8.19",
+    "svgo": "3.3.5",
+    "world-atlas": "2.0.2",
+    "world-countries": "5.1.0"
+  }
+}

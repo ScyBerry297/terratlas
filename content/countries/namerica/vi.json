@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "VI",
+  "name": "United States Virgin Islands",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "Drives on the **left** with left-hand-drive American cars",
+    "US plates and signs; double yellow centre lines",
+    "Steep tropical hills; Danish colonial buildings",
+    "White or red Google trucks depending on the island"
+  ],
+  "language": {
+    "summary": "English.",
+    "sample": "Charlotte Amalie · Christiansted"
+  },
+  "people": [
+    "Danish-era names and architecture"
+  ],
+  "environment": [
+    "Steep green hills, beaches"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yy",
+        "edge": "w"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3"
+  ],
+  "confusedWith": [
+    {
+      "code": "PR",
+      "how": "Puerto Rico drives on the right"
+    },
+    {
+      "code": "BM",
+      "how": "Bermuda: stepped white roofs"
+    }
+  ],
+  "history": [
+    {
+      "year": 1672,
+      "event": "Danish colony"
+    },
+    {
+      "year": 1917,
+      "event": "Sold to the United States"
+    }
+  ],
+  "regions": [
+    {
+      "name": "St Thomas",
+      "center": [
+        18.34,
+        -64.93
+      ],
+      "span": 0.12,
+      "clues": [
+        "Charlotte Amalie, cruise port"
+      ]
+    },
+    {
+      "name": "St John",
+      "center": [
+        18.33,
+        -64.74
+      ],
+      "span": 0.12,
+      "clues": [
+        "National park"
+      ]
+    },
+    {
+      "name": "St Croix",
+      "center": [
+        17.73,
+        -64.75
+      ],
+      "span": 0.15,
+      "clues": [
+        "Flatter, Christiansted"
+      ]
+    }
+  ]
+}

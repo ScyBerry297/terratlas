@@ -1,0 +1,136 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "HK",
+  "name": "Hong Kong",
+  "streetView": "official",
+  "tells": [
+    "Traditional Chinese **and** English on every sign",
+    "Drives on the **left**; UK-style plates (white front, yellow rear)",
+    "Double-decker buses, red taxis, skyscrapers on steep hills",
+    "Yellow edge lines with white centre lines",
+    "Green country parks just outside the city"
+  ],
+  "language": {
+    "summary": "Cantonese (Traditional Chinese) and English.",
+    "sample": "香港 · 彌敦道 Nathan Road · 街",
+    "letters": [
+      "道",
+      "街",
+      "區"
+    ],
+    "notes": [
+      "Traditional characters, like Taiwan (mainland China uses Simplified)",
+      "Street names end in 道 (road) and 街 (street)"
+    ]
+  },
+  "people": [
+    "Neon signs, minibuses, trams",
+    "Temples between towers"
+  ],
+  "environment": [
+    "Subtropical: steep green hills and islands"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "rear": "y",
+      "text": "AB 1234"
+    }
+  },
+  "coverageNotes": [
+    "Gen 2, 3 and 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "MO",
+      "how": "Macau: Portuguese with Chinese, black plates"
+    },
+    {
+      "code": "TW",
+      "how": "Taiwan drives on the right, scooters everywhere"
+    },
+    {
+      "code": "SG",
+      "how": "Singapore: English signs only"
+    }
+  ],
+  "history": [
+    {
+      "year": 1842,
+      "event": "Hong Kong Island ceded to Britain"
+    },
+    {
+      "year": 1898,
+      "event": "New Territories leased for 99 years"
+    },
+    {
+      "year": 1941,
+      "event": "Japanese occupation (to 1945)",
+      "tag": "War"
+    },
+    {
+      "year": 1997,
+      "event": "Handover to China"
+    },
+    {
+      "year": 2019,
+      "event": "Mass protests"
+    },
+    {
+      "year": 2020,
+      "event": "National Security Law"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Hong Kong Island",
+      "center": [
+        22.28,
+        114.16
+      ],
+      "span": 0.15,
+      "clues": [
+        "Skyscrapers, trams, steep streets"
+      ]
+    },
+    {
+      "name": "Kowloon",
+      "center": [
+        22.32,
+        114.17
+      ],
+      "span": 0.15,
+      "clues": [
+        "Dense neon streets"
+      ]
+    },
+    {
+      "name": "New Territories",
+      "center": [
+        22.42,
+        114.1
+      ],
+      "span": 0.15,
+      "clues": [
+        "New towns, villages, hills"
+      ]
+    },
+    {
+      "name": "Lantau",
+      "center": [
+        22.26,
+        113.95
+      ],
+      "span": 0.15,
+      "clues": [
+        "Airport island, Big Buddha"
+      ]
+    }
+  ]
+}

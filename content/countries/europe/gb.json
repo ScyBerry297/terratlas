@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "GB",
+  "name": "United Kingdom",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; speeds in **mph**",
+    "Plates: white front, **yellow rear**",
+    "Red-bordered **triangle** warning signs (Ireland uses diamonds)",
+    "Wooden poles with **yellow lightning-bolt** signs",
+    "Hedgerows, stone walls, brick terraces; double yellow lines"
+  ],
+  "language": {
+    "summary": "English; Welsh, Scottish Gaelic and Irish on signs.",
+    "sample": "High Street · Ffordd · Rathad · Araf",
+    "letters": [
+      "ŵ",
+      "ŷ",
+      "ll",
+      "dd"
+    ],
+    "notes": [
+      "Wales: bilingual signs, often Welsh first (“Araf” = slow)",
+      "Scottish Highlands: Gaelic names on signs",
+      "Road signs use the Transport typeface"
+    ]
+  },
+  "people": [
+    "Terraced houses, pubs, red post and phone boxes",
+    "Tesco, Co-op, Greggs; black cabs in London"
+  ],
+  "environment": [
+    "Green rolling farmland, moors and Highlands",
+    "Cloudy and mild"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "wood",
+        "marker": "bolt",
+        "label": "Wooden, yellow lightning bolt"
+      }
+    ],
+    "warningSign": "triangle-white-red",
+    "speedSign": {
+      "value": 30,
+      "style": "ring",
+      "unit": "mph"
+    },
+    "directionSigns": [
+      {
+        "background": "g",
+        "foreground": "y",
+        "text": "A1 Leeds 23",
+        "label": "Primary: green with yellow numbers"
+      },
+      {
+        "background": "b",
+        "foreground": "w",
+        "text": "M6 Carlisle",
+        "label": "Motorways: blue"
+      },
+      {
+        "background": "w",
+        "foreground": "k",
+        "text": "Village 2",
+        "label": "Local: white"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "rear": "y",
+      "text": "AB12 CDE"
+    },
+    "notes": [
+      "Cat’s eyes between centre dashes",
+      "Double yellow lines mean no parking"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 1 to Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "IE",
+      "how": "Ireland: yellow diamonds, km/h, yellow edge lines"
+    },
+    {
+      "code": "IM",
+      "how": "Isle of Man: Manx plates"
+    },
+    {
+      "code": "JE",
+      "how": "Jersey: J plates, yellow edge lines"
+    }
+  ],
+  "history": [
+    {
+      "year": 1707,
+      "event": "Union of England and Scotland"
+    },
+    {
+      "year": 1801,
+      "event": "Union with Ireland"
+    },
+    {
+      "year": 1914,
+      "event": "WWI",
+      "tag": "War"
+    },
+    {
+      "year": 1939,
+      "event": "WWII",
+      "tag": "War"
+    },
+    {
+      "year": 1947,
+      "event": "Indian independence: the empire begins to shrink"
+    },
+    {
+      "year": 1971,
+      "event": "Decimal currency (pre-1971 prices in shillings)"
+    },
+    {
+      "year": 1997,
+      "event": "Hong Kong handover"
+    },
+    {
+      "year": 2022,
+      "event": "Death of Elizabeth II"
+    }
+  ],
+  "regions": [
+    {
+      "name": "London",
+      "center": [
+        51.51,
+        -0.13
+      ],
+      "clues": [
+        "Red buses, terraces, congestion signs"
+      ]
+    },
+    {
+      "name": "South-east England",
+      "center": [
+        51.2,
+        0.6
+      ],
+      "clues": [
+        "Commuter towns, oast houses"
+      ]
+    },
+    {
+      "name": "Cornwall & Devon",
+      "center": [
+        50.4,
+        -4.6
+      ],
+      "clues": [
+        "Narrow lanes between hedges"
+      ]
+    },
+    {
+      "name": "Midlands",
+      "center": [
+        52.5,
+        -1.9
+      ],
+      "clues": [
+        "Red brick, canals"
+      ]
+    },
+    {
+      "name": "Northern England",
+      "center": [
+        54.2,
+        -2.5
+      ],
+      "clues": [
+        "Stone walls, moors, Lake District"
+      ]
+    },
+    {
+      "name": "Wales",
+      "center": [
+        52.4,
+        -3.6
+      ],
+      "clues": [
+        "Welsh signs, slate, sheep"
+      ]
+    },
+    {
+      "name": "Scottish Lowlands",
+      "center": [
+        55.9,
+        -3.6
+      ],
+      "clues": [
+        "Edinburgh, Glasgow, stone houses"
+      ]
+    },
+    {
+      "name": "Scottish Highlands",
+      "center": [
+        57.3,
+        -4.9
+      ],
+      "clues": [
+        "Single-track roads with passing places"
+      ]
+    },
+    {
+      "name": "Northern Ireland",
+      "center": [
+        54.6,
+        -6.5
+      ],
+      "clues": [
+        "UK plates and mph next to the Irish border"
+      ]
+    },
+    {
+      "name": "Hebrides & islands",
+      "center": [
+        57.8,
+        -6.6
+      ],
+      "clues": [
+        "Treeless, Gaelic signs"
+      ]
+    }
+  ]
+}

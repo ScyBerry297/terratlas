@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "VE",
+  "name": "Venezuela",
+  "streetView": "none",
+  "tells": [
+    "No official coverage",
+    "Spanish; tepuis and Caribbean coast"
+  ],
+  "language": {
+    "summary": "Spanish.",
+    "sample": "Caracas · Avenida"
+  },
+  "history": [
+    {
+      "year": 1811,
+      "event": "Independence declared"
+    },
+    {
+      "year": 1922,
+      "event": "Oil boom begins"
+    },
+    {
+      "year": 1999,
+      "event": "Chávez takes office"
+    },
+    {
+      "year": 2014,
+      "event": "Economic crisis deepens"
+    }
+  ]
+}

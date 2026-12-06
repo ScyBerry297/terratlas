@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "BY",
+  "name": "Belarus",
+  "streetView": "limited",
+  "tells": [
+    "Russian and Belarusian Cyrillic: **ў** and **і**",
+    "Very limited coverage",
+    "Flat forests, clean Soviet-style towns"
+  ],
+  "language": {
+    "summary": "Belarusian and Russian.",
+    "sample": "Мінск · вуліца",
+    "letters": [
+      "ў",
+      "і"
+    ]
+  },
+  "environment": [
+    "Flat forests and marshes"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Limited (mostly trekker)"
+  ],
+  "history": [
+    {
+      "year": 1919,
+      "event": "Byelorussian SSR"
+    },
+    {
+      "year": 1986,
+      "event": "Chernobyl fallout"
+    },
+    {
+      "year": 1991,
+      "event": "Independence"
+    },
+    {
+      "year": 1994,
+      "event": "Lukashenko elected"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Minsk",
+      "center": [
+        53.9,
+        27.57
+      ],
+      "clues": [
+        "Wide Soviet avenues"
+      ]
+    }
+  ]
+}

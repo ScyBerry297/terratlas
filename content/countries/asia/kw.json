@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "KW",
+  "name": "Kuwait",
+  "streetView": "none",
+  "tells": [
+    "Google confirmed Street View coverage plans in 2025",
+    "Arabic and English; flat desert and modern highways"
+  ],
+  "language": {
+    "summary": "Arabic.",
+    "sample": "الكويت · Kuwait"
+  },
+  "environment": [
+    "Flat desert on the Gulf"
+  ],
+  "history": [
+    {
+      "year": 1899,
+      "event": "British protectorate"
+    },
+    {
+      "year": 1961,
+      "event": "Independence"
+    },
+    {
+      "year": 1990,
+      "event": "Invaded by Iraq",
+      "tag": "War"
+    },
+    {
+      "year": 1991,
+      "event": "Gulf War liberation",
+      "tag": "War"
+    }
+  ]
+}

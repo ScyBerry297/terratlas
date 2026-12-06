@@ -1,0 +1,205 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "ID",
+  "name": "Indonesia",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; scooters everywhere",
+    "Indonesian in Latin letters: **Jalan, Toko, Warung, Desa**",
+    "Plates: white with black letters since 2022 (black before), area letter first (B = Jakarta)",
+    "Volcanoes, rice terraces and palms; mosques in every village",
+    "Yellow diamond warning signs"
+  ],
+  "language": {
+    "summary": "Indonesian, plus Javanese, Sundanese, Balinese and hundreds more.",
+    "sample": "Jalan Sudirman · Toko · Warung · Apotek",
+    "notes": [
+      "Javanese, Sundanese and Balinese scripts appear under Latin on street signs in those regions",
+      "Malaysia uses “kedai”, “polis”; Indonesia uses “toko”, “polisi”"
+    ]
+  },
+  "people": [
+    "Mosques; Hindu temples in Bali; churches in Flores, Papua and North Sulawesi",
+    "Warung stalls, ojek motorbikes, angkot minibuses",
+    "Indomaret and Alfamart shops everywhere"
+  ],
+  "environment": [
+    "Rainforest, volcanoes, rice terraces",
+    "Java and Bali lie south of the equator (sun in the north)",
+    "Dry savanna in Nusa Tenggara (Sumba, Timor)"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "yd",
+        "edge": "w",
+        "label": "Newer roads"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "plate": {
+      "front": "w",
+      "text": "B 1234 ABC",
+      "label": "White since 2022, black before"
+    },
+    "notes": [
+      "Black-and-white kerbs",
+      "Concrete village roads"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4; Gen 4 cars are black or grey",
+    "Coverage keeps growing (Kalimantan, Alor and more in 2025)"
+  ],
+  "confusedWith": [
+    {
+      "code": "MY",
+      "how": "Malaysia: kedai/polis, BERHENTI stop signs, black plates"
+    },
+    {
+      "code": "PH",
+      "how": "The Philippines drive on the right"
+    },
+    {
+      "code": "TL",
+      "how": "East Timor shares Timor island"
+    }
+  ],
+  "history": [
+    {
+      "year": 1602,
+      "event": "Dutch East India Company arrives"
+    },
+    {
+      "year": 1942,
+      "event": "Japanese occupation",
+      "tag": "War"
+    },
+    {
+      "year": 1945,
+      "event": "Independence declared"
+    },
+    {
+      "year": 1949,
+      "event": "The Netherlands recognises independence"
+    },
+    {
+      "year": 1965,
+      "event": "Anti-communist purge; Suharto rises"
+    },
+    {
+      "year": 1998,
+      "event": "Suharto falls"
+    },
+    {
+      "year": 2004,
+      "event": "Tsunami devastates Aceh"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Jakarta",
+      "center": [
+        -6.2,
+        106.85
+      ],
+      "clues": [
+        "Megacity, flyovers, kampung alleys"
+      ]
+    },
+    {
+      "name": "West Java (Bandung)",
+      "center": [
+        -6.9,
+        107.6
+      ],
+      "clues": [
+        "Sundanese signs, tea hills, volcanoes"
+      ]
+    },
+    {
+      "name": "Central & East Java",
+      "center": [
+        -7.5,
+        110.5
+      ],
+      "clues": [
+        "Javanese script, rice, temples (Borobudur)"
+      ]
+    },
+    {
+      "name": "Bali",
+      "center": [
+        -8.4,
+        115.2
+      ],
+      "clues": [
+        "Hindu split gates, temples, offerings"
+      ]
+    },
+    {
+      "name": "Sumatra (Medan)",
+      "center": [
+        3.6,
+        98.67
+      ],
+      "clues": [
+        "North of the equator, palm oil, Batak churches"
+      ]
+    },
+    {
+      "name": "Kalimantan",
+      "center": [
+        -0.5,
+        116.5
+      ],
+      "clues": [
+        "Borneo rainforest, rivers, Dayak villages"
+      ]
+    },
+    {
+      "name": "Sulawesi",
+      "center": [
+        -3,
+        120
+      ],
+      "clues": [
+        "Toraja houses with boat-shaped roofs"
+      ]
+    },
+    {
+      "name": "Lombok",
+      "center": [
+        -8.6,
+        116.3
+      ],
+      "clues": [
+        "Mosques, Rinjani volcano"
+      ]
+    },
+    {
+      "name": "Nusa Tenggara",
+      "center": [
+        -8.6,
+        120.5
+      ],
+      "clues": [
+        "Dry savanna, churches in the east"
+      ]
+    },
+    {
+      "name": "Papua",
+      "center": [
+        -4,
+        138
+      ],
+      "clues": [
+        "Highlands, churches"
+      ]
+    }
+  ]
+}

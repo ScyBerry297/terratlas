@@ -1,0 +1,32 @@
+/*
+ * Design notes
+ * VOICE: an expedition field guide — confident, precise, written for someone who wants to read a roadside in five seconds.
+ * IDEA: a road atlas crossed with a naturalist's specimen book: the world is an asphalt map, every clue is a labelled specimen plate.
+ * PICTURE: the live map on asphalt, countries painted like road markings; specimen drawings of bollards, lines, signs, plates, poles.
+ * COLOUR and TYPE: asphalt charcoal, marking yellow, sign red and motorway blue; Barlow (cut from highway signs and plates).
+ * LAYOUT: header strip, map left (sticky) with lenses, guide panel right with tabs; stacks map-over-panel below 900px. 
+ */
+
+/* Colour tokens: light and dark versions via light-dark(). The host page may set data-theme. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #121416);
+  --ink: light-dark(#16191c, #eceee9);
+  --mut: light-dark(#5b636b, #a3aab1);
+  --line: light-dark(#e2e4e1, #2b3034);
+  --plate: light-dark(#f1f2ee, #1b1f22);
+  --chip: light-dark(#eef0ec, #22272b);
+  --tabon: light-dark(#24282c, #3d444a);
+  --blue: light-dark(#0a5aa6, #5ea3ec);
+  --asph: #24282c; /* asphalt: header, map ground */
+  --asph2: #2f3439;
+  --yel: #ffc414; /* road-marking yellow: accents */
+  --red: #d52b1e; /* sign red */
+  --green: #00704a; /* direction-sign green */
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}

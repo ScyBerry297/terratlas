@@ -1,0 +1,123 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "UG",
+  "name": "Uganda",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; red dirt roads",
+    "Boda-boda motorbikes, matatus",
+    "Google car often with a black bull bar, or no car visible",
+    "Green hills, banana plants (matooke) carried on bicycles, tea estates"
+  ],
+  "language": {
+    "summary": "English and Swahili; Luganda widely spoken.",
+    "sample": "Kampala · Wasuze otya · Duuka"
+  },
+  "people": [
+    "Churches, markets, boda-bodas"
+  ],
+  "environment": [
+    "Lush, hilly; Lake Victoria; the equator crosses it"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "wood",
+        "label": "Wooden, double poles near main roads"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3; carless coverage is possible"
+  ],
+  "confusedWith": [
+    {
+      "code": "KE",
+      "how": "Kenya: snorkel car, yellow lines"
+    },
+    {
+      "code": "RW",
+      "how": "Rwanda drives on the right"
+    }
+  ],
+  "history": [
+    {
+      "year": 1894,
+      "event": "British protectorate"
+    },
+    {
+      "year": 1962,
+      "event": "Independence"
+    },
+    {
+      "year": 1971,
+      "event": "Idi Amin’s dictatorship (to 1979)"
+    },
+    {
+      "year": 1986,
+      "event": "Museveni takes power"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Kampala",
+      "center": [
+        0.35,
+        32.58
+      ],
+      "clues": [
+        "Hills, red dust, boda-bodas"
+      ]
+    },
+    {
+      "name": "Entebbe",
+      "center": [
+        0.05,
+        32.46
+      ],
+      "clues": [
+        "Lake Victoria, airport"
+      ]
+    },
+    {
+      "name": "Jinja",
+      "center": [
+        0.43,
+        33.2
+      ],
+      "clues": [
+        "Source of the Nile"
+      ]
+    },
+    {
+      "name": "West (Mbarara)",
+      "center": [
+        -0.6,
+        30.65
+      ],
+      "clues": [
+        "Cattle, hills"
+      ]
+    },
+    {
+      "name": "North (Gulu)",
+      "center": [
+        2.77,
+        32.3
+      ],
+      "clues": [
+        "Savanna, round huts"
+      ]
+    }
+  ]
+}

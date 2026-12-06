@@ -1,0 +1,160 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "KR",
+  "name": "South Korea",
+  "streetView": "official",
+  "tells": [
+    "**Hangul**: circles, lines and boxes",
+    "**Yellow centre lines**, white edges",
+    "Poles with **yellow-black** diagonal stripes",
+    "Apartment towers with big numbers on the side",
+    "Warning triangles: yellow with a red border"
+  ],
+  "language": {
+    "summary": "Korean (Hangul); English on road signs.",
+    "sample": "서울특별시 · 정지 · 길",
+    "letters": [
+      "ㅇ",
+      "ㅎ",
+      "ㄱ",
+      "ㅂ"
+    ],
+    "notes": [
+      "Circles (ㅇ) are the giveaway",
+      "Street names end in -ro and -gil"
+    ]
+  },
+  "people": [
+    "Neon church crosses, apartment complexes",
+    "Hyundai and Kia cars"
+  ],
+  "environment": [
+    "Mountainous; rice paddies in valleys",
+    "Cold winters, hot humid summers"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yy",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "y",
+        "reflectorShape": "dot",
+        "label": "Black stripe with a yellow dot"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "marker": "stripe",
+        "label": "Yellow-black striped guard"
+      }
+    ],
+    "warningSign": "triangle-yellow-red",
+    "stopSign": "정지|STOP"
+  },
+  "coverageNotes": [
+    "Gen 3 (some Gen 2); the car is mostly black without an antenna"
+  ],
+  "confusedWith": [
+    {
+      "code": "JP",
+      "how": "Japan: kana and kanji, left-hand traffic"
+    },
+    {
+      "code": "TW",
+      "how": "Taiwan: Chinese characters, scooters"
+    }
+  ],
+  "history": [
+    {
+      "year": 1910,
+      "event": "Annexed by Japan"
+    },
+    {
+      "year": 1945,
+      "event": "Liberation and division"
+    },
+    {
+      "year": 1950,
+      "event": "Korean War",
+      "tag": "War"
+    },
+    {
+      "year": 1987,
+      "event": "Democracy"
+    },
+    {
+      "year": 1997,
+      "event": "Asian financial crisis"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Seoul",
+      "center": [
+        37.57,
+        126.98
+      ],
+      "clues": [
+        "Megacity, apartment towers"
+      ]
+    },
+    {
+      "name": "Busan",
+      "center": [
+        35.18,
+        129.08
+      ],
+      "clues": [
+        "Port city on hills"
+      ]
+    },
+    {
+      "name": "Jeju",
+      "center": [
+        33.4,
+        126.55
+      ],
+      "clues": [
+        "Volcanic island, stone walls, tangerines"
+      ]
+    },
+    {
+      "name": "Gangwon",
+      "center": [
+        37.75,
+        128.2
+      ],
+      "clues": [
+        "Mountains and ski resorts"
+      ]
+    },
+    {
+      "name": "Jeolla",
+      "center": [
+        35.15,
+        126.9
+      ],
+      "clues": [
+        "Rice plains in the south-west"
+      ]
+    },
+    {
+      "name": "Gyeongju",
+      "center": [
+        35.84,
+        129.21
+      ],
+      "clues": [
+        "Historic tombs and temples"
+      ]
+    }
+  ]
+}

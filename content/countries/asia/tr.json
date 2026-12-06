@@ -1,0 +1,196 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "TR",
+  "name": "Türkiye",
+  "streetView": "official",
+  "tells": [
+    "Turkish: **ı ğ ş ç ö ü**; “Cadde”, “Sokak”",
+    "Bollards: white with a **red** rectangle, nothing on the back",
+    "Plates: white, blue strip **TR**, province number first (34 = Istanbul)",
+    "Mosques with pencil minarets in every town",
+    "Dry Anatolian plateau with poplars"
+  ],
+  "language": {
+    "summary": "Turkish; Kurdish in the south-east.",
+    "sample": "Atatürk Caddesi · Eczane · Bakkal · Sokak",
+    "letters": [
+      "ı",
+      "İ",
+      "ğ",
+      "ş",
+      "ç",
+      "ö",
+      "ü"
+    ],
+    "notes": [
+      "Dotless ı is unique to Turkish (and Azerbaijani)",
+      "“Eczane” (pharmacy) with a red E sign"
+    ]
+  },
+  "people": [
+    "Çay gardens, bakeries, Atatürk portraits",
+    "Fiat Doblos, Renault Toros, dolmuş minibuses"
+  ],
+  "environment": [
+    "Mediterranean and Aegean coasts with olives and pines",
+    "Central Anatolia: dry steppe",
+    "Green, rainy Black Sea coast with tea plantations",
+    "High, cold east"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "r",
+        "label": "Red rectangle, plain back"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "TR",
+      "text": "34 ABC 123"
+    },
+    "notes": [
+      "Yellow edge lines in snowy areas",
+      "Kilometre stones with yellow tops"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "AZ",
+      "how": "Azerbaijan adds ə"
+    },
+    {
+      "code": "GR",
+      "how": "Greek script just across the Aegean"
+    },
+    {
+      "code": "CY",
+      "how": "Northern Cyprus also writes Turkish but drives on the left"
+    }
+  ],
+  "history": [
+    {
+      "year": 1453,
+      "event": "Ottomans take Constantinople"
+    },
+    {
+      "year": 1915,
+      "event": "Gallipoli; Armenian genocide",
+      "tag": "War"
+    },
+    {
+      "year": 1923,
+      "event": "Republic founded by Atatürk"
+    },
+    {
+      "year": 1928,
+      "event": "Switches from Arabic to Latin letters"
+    },
+    {
+      "year": 1974,
+      "event": "Intervention in Cyprus"
+    },
+    {
+      "year": 1999,
+      "event": "İzmit earthquake"
+    },
+    {
+      "year": 2023,
+      "event": "Kahramanmaraş earthquakes"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Istanbul",
+      "center": [
+        41.01,
+        28.98
+      ],
+      "clues": [
+        "Bosphorus, mosques, ferries"
+      ]
+    },
+    {
+      "name": "Aegean (İzmir)",
+      "center": [
+        38.42,
+        27.14
+      ],
+      "clues": [
+        "Olive groves, ancient ruins"
+      ]
+    },
+    {
+      "name": "Mediterranean (Antalya)",
+      "center": [
+        36.9,
+        30.7
+      ],
+      "clues": [
+        "Resorts, greenhouses, pines"
+      ]
+    },
+    {
+      "name": "Central Anatolia",
+      "center": [
+        39.5,
+        32.5
+      ],
+      "clues": [
+        "Ankara and Konya, dry steppe"
+      ]
+    },
+    {
+      "name": "Cappadocia",
+      "center": [
+        38.65,
+        34.85
+      ],
+      "clues": [
+        "Fairy chimneys, cave houses"
+      ]
+    },
+    {
+      "name": "Black Sea coast",
+      "center": [
+        41,
+        39.7
+      ],
+      "clues": [
+        "Green tea hills, rain"
+      ]
+    },
+    {
+      "name": "South-east",
+      "center": [
+        37.9,
+        40.2
+      ],
+      "clues": [
+        "Kurdish areas, stone towns, heat"
+      ]
+    },
+    {
+      "name": "East (Erzurum, Van)",
+      "center": [
+        39.9,
+        41.3
+      ],
+      "clues": [
+        "High, cold plateau"
+      ]
+    }
+  ]
+}

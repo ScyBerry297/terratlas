@@ -1,0 +1,146 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "SI",
+  "name": "Slovenia",
+  "streetView": "official",
+  "tells": [
+    "Slovene: **č š ž** (no ć or đ)",
+    "Bollards: **black cap** on a white post, **red** front reflector, white back",
+    "Alpine villages with hayracks (kozolec)",
+    "Green motorway signs",
+    "Plates: white, EU strip **SLO**"
+  ],
+  "language": {
+    "summary": "Slovene; Italian and Hungarian in small areas.",
+    "sample": "Trg Republike · Trgovina · Lekarna",
+    "letters": [
+      "č",
+      "š",
+      "ž"
+    ],
+    "notes": [
+      "No ć or đ, unlike Croatian"
+    ]
+  },
+  "people": [
+    "Hilltop churches, beehives with painted panels",
+    "Very tidy villages"
+  ],
+  "environment": [
+    "Julian Alps, karst plateau, forests cover over half the country",
+    "Short Adriatic coast"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "cap",
+        "body": "w",
+        "accent": "k",
+        "reflector": "r",
+        "back": {
+          "style": "band",
+          "reflector": "w"
+        },
+        "label": "Red front, white back"
+      }
+    ],
+    "directionSigns": [
+      {
+        "background": "g",
+        "foreground": "w",
+        "text": "Ljubljana 30",
+        "label": "Motorways: green"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "SLO",
+      "text": "LJ AB-123"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "HR",
+      "how": "Croatian has ć and đ"
+    },
+    {
+      "code": "AT",
+      "how": "Austria: German text, red-bar plates"
+    }
+  ],
+  "history": [
+    {
+      "year": 1918,
+      "event": "Kingdom of Serbs, Croats and Slovenes"
+    },
+    {
+      "year": 1945,
+      "event": "Republic within Yugoslavia"
+    },
+    {
+      "year": 1991,
+      "event": "Ten-Day War; independence"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Ljubljana",
+      "center": [
+        46.05,
+        14.51
+      ],
+      "clues": [
+        "Small capital, river, dragons"
+      ]
+    },
+    {
+      "name": "Julian Alps & Bled",
+      "center": [
+        46.37,
+        14.1
+      ],
+      "clues": [
+        "Lake Bled, alpine villages"
+      ]
+    },
+    {
+      "name": "Karst & coast",
+      "center": [
+        45.6,
+        13.8
+      ],
+      "clues": [
+        "Stone villages, Italian bilingual Koper"
+      ]
+    },
+    {
+      "name": "Maribor & Styria",
+      "center": [
+        46.55,
+        15.65
+      ],
+      "clues": [
+        "Vineyard hills"
+      ]
+    },
+    {
+      "name": "Prekmurje",
+      "center": [
+        46.66,
+        16.17
+      ],
+      "clues": [
+        "Flat, Hungarian names"
+      ]
+    }
+  ]
+}

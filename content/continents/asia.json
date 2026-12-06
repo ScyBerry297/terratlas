@@ -1,0 +1,335 @@
+{
+  "$schema": "../../schemas/continent.schema.json",
+  "id": "asia",
+  "intro": "The most varied continent: scripts do most of the work. Learn the script families first, then road lines (yellow vs white) and driving side.",
+  "tabs": {
+    "overview": [
+      {
+        "type": "callout",
+        "title": "Asia in five seconds",
+        "items": [
+          "**Left-hand traffic**: Japan, India, Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka, Thailand, Malaysia, Singapore, Indonesia, Hong Kong, Macau, Brunei, East Timor.",
+          "**Right-hand traffic**: China, Taiwan, South Korea, the Philippines, Vietnam, Cambodia, Laos, Mongolia, Central Asia, the Middle East.",
+          "**Yellow centre lines**: South Korea, Taiwan, Thailand, Cambodia, Vietnam (often), Philippines (sometimes).",
+          "**Script** narrows you to one or two countries almost every time."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Asia divides"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**East Asia**: Japan, South Korea, Taiwan, Hong Kong, Macau, Mongolia — dense signage, characters or Hangul, clean roads.",
+          "**Mainland Southeast Asia**: Thailand, Laos, Cambodia, Vietnam — loopy scripts (Vietnam is Latin), tropical, scooters, spaghetti wiring.",
+          "**Maritime Southeast Asia**: Malaysia, Singapore, Indonesia, Philippines, Christmas Island — Latin script, palms, volcanoes, mosques or churches.",
+          "**South Asia**: India, Bangladesh, Sri Lanka, Nepal, Bhutan, Pakistan — left-hand traffic, Brahmic scripts, auto-rickshaws, crowded roadsides.",
+          "**Middle East**: Israel, Palestine, Jordan, Lebanon, the Gulf — Arabic or Hebrew, desert or Mediterranean, yellow edge lines.",
+          "**Central Asia & Caucasus**: Kazakhstan, Kyrgyzstan, Georgia, Turkey — Cyrillic or Georgian or Turkish, steppe and mountains."
+        ]
+      }
+    ],
+    "language": [
+      {
+        "type": "scriptSample",
+        "text": "東京 · 서울 · 臺北 · กรุงเทพ · ວຽງຈັນ · ភ្នំពេញ · नई दिल्ली · ঢাকা · කොළඹ",
+        "caption": "Each script points to one or a handful of countries"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Chinese characters only** → Taiwan, Hong Kong, Macau (Traditional) or China (Simplified).",
+          "**Characters plus kana** (ひらがな curls, カタカナ angles) → Japan.",
+          "**Circles and boxes** → Korean Hangul (South Korea).",
+          "**Thai vs Lao**: Thai letters have small loops and “heads”; Lao letters are rounder and simpler. Khmer is taller and more ornate.",
+          "**Latin with stacked accents** → Vietnam. **Latin without accents** → Malaysia, Indonesia, Philippines, Singapore.",
+          "**Devanagari** → India (Hindi belt) or Nepal; **Bengali** → Bangladesh or West Bengal; **Sinhala/Tamil** → Sri Lanka; **Tibetan script** → Bhutan.",
+          "**Arabic** → the Middle East (Jordan, UAE, Qatar, Oman, Lebanon, Palestine); **Hebrew** → Israel; **Georgian** → Georgia; **Cyrillic** → Russia, Kazakhstan, Kyrgyzstan, Mongolia."
+        ]
+      }
+    ],
+    "people": [
+      {
+        "type": "list",
+        "items": [
+          "**Religion on the roadside**: Buddhist temples with curved roofs (Thailand, Laos, Cambodia, Sri Lanka, Bhutan), spirit houses (Thailand), Hindu shrines (India, Bali, Nepal), mosques with domes (Malaysia, Indonesia, Bangladesh, Middle East), churches (Philippines, South Korea’s neon crosses, Georgia).",
+          "**Vehicles**: kei cars and tiny trucks (Japan), scooters everywhere (Vietnam, Taiwan, Indonesia), tuk-tuks (Thailand, Cambodia, Sri Lanka), jeepneys and tricycles (Philippines), auto-rickshaws (India, Bangladesh), Ladas and old Toyotas (Central Asia).",
+          "**Buildings**: shophouses (Malaysia, Singapore, Vietnam “tube houses”), concrete boxes with rebar (South Asia), apartment towers (Korea, Hong Kong), yurts (Mongolia, Kyrgyzstan)."
+        ]
+      }
+    ],
+    "climate": [
+      {
+        "type": "list",
+        "items": [
+          "**Monsoon Asia**: lush green, rice paddies, palms, heavy clouds; dry-season brown in Cambodia, Laos and India.",
+          "**Arid west**: desert in the Gulf, Jordan and southern Israel; olive groves and stone villages in Lebanon, Palestine and northern Israel.",
+          "**Highlands**: Himalaya (Nepal, Bhutan, northern India), Tian Shan (Kyrgyzstan), Japanese and Taiwanese mountains with cedar forests.",
+          "**Cold north**: Siberia, Mongolia, northern Kazakhstan, Hokkaido — snow and taiga."
+        ]
+      },
+      {
+        "type": "figures",
+        "wide": true,
+        "items": [
+          {
+            "kind": "sky",
+            "spec": 36,
+            "title": "Japan, Korea",
+            "caption": "Sun in the south"
+          },
+          {
+            "kind": "sky",
+            "spec": 10,
+            "title": "Southeast Asia",
+            "caption": "Sun high"
+          },
+          {
+            "kind": "sky",
+            "spec": -7,
+            "title": "Java, Bali",
+            "caption": "Southern hemisphere: sun mostly north"
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "text": "Indonesia straddles the equator: Java, Bali and Lombok are in the southern hemisphere."
+      }
+    ],
+    "roads": [
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yy",
+              "edge": "w"
+            },
+            "title": "KR"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yd",
+              "edge": "w"
+            },
+            "title": "TH"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "w"
+            },
+            "title": "JP",
+            "caption": "White (yellow = no passing)"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "y"
+            },
+            "title": "IL",
+            "caption": "Yellow edges"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "w"
+            },
+            "title": "IN"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yd",
+              "edge": "w"
+            },
+            "title": "TW"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "Yellow diamonds (Japan, Thailand, Malaysia, Indonesia) vs red-bordered triangles (India, Taiwan, Middle East) vs yellow triangles (South Korea, Vietnam, China).",
+          "Japan’s inverted triangle 止まれ stop sign is unique.",
+          "Black-and-white striped kerbs: Malaysia, Singapore, Thailand, Indonesia, Laos."
+        ]
+      }
+    ],
+    "history": [
+      {
+        "type": "timeline",
+        "items": [
+          {
+            "year": 1868,
+            "event": "Meiji Restoration modernises Japan"
+          },
+          {
+            "year": 1895,
+            "event": "Japan takes Taiwan (to 1945)"
+          },
+          {
+            "year": 1910,
+            "event": "Japan annexes Korea (to 1945)"
+          },
+          {
+            "year": 1945,
+            "event": "End of WWII; Korea divided"
+          },
+          {
+            "year": 1947,
+            "event": "Partition of India and Pakistan",
+            "tag": "Decolonisation"
+          },
+          {
+            "year": 1948,
+            "event": "Israel founded; Sri Lanka and Myanmar independent"
+          },
+          {
+            "year": 1949,
+            "event": "People’s Republic of China; Indonesia independent"
+          },
+          {
+            "year": 1950,
+            "event": "Korean War (to 1953)",
+            "tag": "War"
+          },
+          {
+            "year": 1953,
+            "event": "Cambodia and Laos independent from France"
+          },
+          {
+            "year": 1957,
+            "event": "Malaya independent"
+          },
+          {
+            "year": 1965,
+            "event": "Singapore independent"
+          },
+          {
+            "year": 1971,
+            "event": "Bangladesh independent",
+            "tag": "War"
+          },
+          {
+            "year": 1975,
+            "event": "Fall of Saigon; Khmer Rouge in Cambodia",
+            "tag": "War"
+          },
+          {
+            "year": 1979,
+            "event": "Iranian Revolution"
+          },
+          {
+            "year": 1988,
+            "event": "Seoul Olympics"
+          },
+          {
+            "year": 1991,
+            "event": "Central Asian republics independent"
+          },
+          {
+            "year": 1997,
+            "event": "Hong Kong handover"
+          },
+          {
+            "year": 1999,
+            "event": "Macau handover"
+          },
+          {
+            "year": 2002,
+            "event": "East Timor independent"
+          },
+          {
+            "year": 2004,
+            "event": "Indian Ocean tsunami"
+          },
+          {
+            "year": 2008,
+            "event": "Beijing Olympics; Bhutan becomes a constitutional monarchy"
+          },
+          {
+            "year": 2011,
+            "event": "Tōhoku earthquake and tsunami (Japan)"
+          }
+        ]
+      }
+    ]
+  },
+  "groups": [
+    {
+      "name": "East Asia",
+      "description": "Characters or Hangul, dense signs, very clean roads.",
+      "countries": [
+        "JP",
+        "KR",
+        "TW",
+        "HK",
+        "MO",
+        "MN"
+      ]
+    },
+    {
+      "name": "Mainland Southeast Asia",
+      "description": "Loopy scripts, scooters, tropical.",
+      "countries": [
+        "TH",
+        "LA",
+        "KH",
+        "VN"
+      ]
+    },
+    {
+      "name": "Maritime Southeast Asia",
+      "description": "Latin script, palms, volcanoes.",
+      "countries": [
+        "MY",
+        "SG",
+        "ID",
+        "PH"
+      ]
+    },
+    {
+      "name": "South Asia",
+      "description": "Left-hand traffic, Brahmic scripts, busy roadsides.",
+      "countries": [
+        "IN",
+        "BD",
+        "LK",
+        "NP",
+        "BT",
+        "PK"
+      ]
+    },
+    {
+      "name": "Middle East",
+      "description": "Arabic or Hebrew, yellow edge lines, desert.",
+      "countries": [
+        "IL",
+        "PS",
+        "JO",
+        "LB",
+        "AE",
+        "QA",
+        "OM",
+        "TR"
+      ]
+    },
+    {
+      "name": "Central Asia & Caucasus",
+      "description": "Cyrillic or Georgian, steppe, mountains.",
+      "countries": [
+        "KZ",
+        "KG",
+        "GE"
+      ]
+    }
+  ]
+}

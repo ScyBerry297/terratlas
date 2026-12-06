@@ -1,0 +1,175 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "CH",
+  "name": "Switzerland",
+  "streetView": "official",
+  "tells": [
+    "Four languages by region: German, French, Italian, Romansh",
+    "Plates: white, **no EU strip**, canton code + shield (ZH, BE, GE…)",
+    "Motorway signs **green**, main roads **blue**",
+    "Black-and-white bollards in several shapes",
+    "Spotless villages, chalets and cows"
+  ],
+  "language": {
+    "summary": "German (north and centre), French (west), Italian (Ticino), Romansh (Graubünden).",
+    "sample": "Bahnhofstrasse · Rue du Marché · Via Cantonale",
+    "letters": [
+      "ä",
+      "ö",
+      "ü",
+      "é"
+    ],
+    "notes": [
+      "Swiss German writes “ss”, never ß",
+      "Romansh: “Via”, “Plazza”, “staziun”"
+    ]
+  },
+  "people": [
+    "Chalets with flower boxes, cog railways",
+    "Coop and Migros supermarkets"
+  ],
+  "environment": [
+    "Alps, lakes, Jura hills, Swiss plateau farmland"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "directionSigns": [
+      {
+        "background": "g",
+        "foreground": "w",
+        "text": "Bern 45",
+        "label": "Motorways: green"
+      },
+      {
+        "background": "b",
+        "foreground": "w",
+        "text": "Thun 12",
+        "label": "Main roads: blue"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "text": "ZH 123456"
+    },
+    "notes": [
+      "Yellow markings for crossings and bus stops",
+      "Bollards: black and white, many shapes"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 2, 3 and 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "AT",
+      "how": "Austria: EU plates with red bars, blue motorway signs"
+    },
+    {
+      "code": "IT",
+      "how": "Italy also has green motorway signs — check the plates"
+    },
+    {
+      "code": "DE",
+      "how": "Germany: ß, yellow direction signs"
+    }
+  ],
+  "history": [
+    {
+      "year": 1291,
+      "event": "Federal Charter (traditional founding)"
+    },
+    {
+      "year": 1815,
+      "event": "Neutrality recognised"
+    },
+    {
+      "year": 1848,
+      "event": "Federal state"
+    },
+    {
+      "year": 1971,
+      "event": "Women get the federal vote"
+    },
+    {
+      "year": 2002,
+      "event": "Joins the UN"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Zurich",
+      "center": [
+        47.37,
+        8.54
+      ],
+      "clues": [
+        "Largest city, lake"
+      ]
+    },
+    {
+      "name": "Bern",
+      "center": [
+        46.95,
+        7.45
+      ],
+      "clues": [
+        "Capital, arcades"
+      ]
+    },
+    {
+      "name": "Geneva & Lake Geneva",
+      "center": [
+        46.25,
+        6.4
+      ],
+      "clues": [
+        "French-speaking, vineyards"
+      ]
+    },
+    {
+      "name": "Ticino",
+      "center": [
+        46.2,
+        8.95
+      ],
+      "clues": [
+        "Italian-speaking, palms, stone villages"
+      ]
+    },
+    {
+      "name": "Graubünden",
+      "center": [
+        46.7,
+        9.6
+      ],
+      "clues": [
+        "Romansh, high Alps"
+      ]
+    },
+    {
+      "name": "Valais",
+      "center": [
+        46.2,
+        7.4
+      ],
+      "clues": [
+        "Bilingual valley, Matterhorn"
+      ]
+    },
+    {
+      "name": "Basel",
+      "center": [
+        47.56,
+        7.59
+      ],
+      "clues": [
+        "Rhine city on the French/German border"
+      ]
+    }
+  ]
+}

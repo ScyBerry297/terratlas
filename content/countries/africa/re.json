@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "RE",
+  "name": "Réunion",
+  "streetView": "official",
+  "tells": [
+    "French department: French plates, signs and bollards",
+    "Volcanic mountains and sugar cane",
+    "Creole houses with gardens",
+    "Drives on the **right**"
+  ],
+  "language": {
+    "summary": "French and Réunion Creole.",
+    "sample": "Saint-Denis · Rue · Boulangerie"
+  },
+  "people": [
+    "Creole, Indian, Chinese and French cultures; Hindu temples"
+  ],
+  "environment": [
+    "Volcanic island with steep cirques; tropical"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "wd"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "#ff5a1f",
+        "label": "French-style"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3; tape on the rear passenger roof bar"
+  ],
+  "confusedWith": [
+    {
+      "code": "FR",
+      "how": "Mainland France: no tropical plants"
+    },
+    {
+      "code": "MG",
+      "how": "Madagascar: Malagasy text"
+    }
+  ],
+  "history": [
+    {
+      "year": 1665,
+      "event": "French settlement"
+    },
+    {
+      "year": 1848,
+      "event": "Slavery abolished"
+    },
+    {
+      "year": 1946,
+      "event": "Becomes an overseas department"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Saint-Denis",
+      "center": [
+        -20.88,
+        55.45
+      ],
+      "span": 0.3,
+      "clues": [
+        "Capital on the north coast"
+      ]
+    },
+    {
+      "name": "Saint-Pierre",
+      "center": [
+        -21.34,
+        55.48
+      ],
+      "span": 0.3,
+      "clues": [
+        "South coast"
+      ]
+    },
+    {
+      "name": "The cirques",
+      "center": [
+        -21.1,
+        55.48
+      ],
+      "span": 0.3,
+      "clues": [
+        "Mountain amphitheatres"
+      ]
+    },
+    {
+      "name": "Piton de la Fournaise",
+      "center": [
+        -21.24,
+        55.71
+      ],
+      "span": 0.3,
+      "clues": [
+        "Active volcano"
+      ]
+    }
+  ]
+}

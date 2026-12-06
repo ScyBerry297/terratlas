@@ -1,0 +1,29 @@
+{
+  "name": "terratlas",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Terratlas: Travel to Unravel. An interactive world atlas of clues for GeoGuessr and TimeGuessr players.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "start": "node tools/serve.mjs",
+    "validate": "node tools/validate.mjs",
+    "build": "node tools/validate.mjs && node tools/build.mjs",
+    "preview": "node tools/serve.mjs dist",
+    "new-country": "node tools/new-country.mjs",
+    "credits": "node tools/credits.mjs",
+    "data:geo": "npm --prefix tools/geo install --no-audit --no-fund && node tools/geo/build-geo.mjs",
+    "format": "prettier --write \"src/**/*.js\" \"tools/**/*.mjs\" \"styles/**/*.css\"",
+    "format:check": "prettier --check \"src/**/*.js\" \"tools/**/*.mjs\" \"styles/**/*.css\"",
+    "test": "node tools/validate.mjs"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "esbuild": "0.28.2",
+    "prettier": "3.10.2"
+  }
+}

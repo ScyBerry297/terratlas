@@ -1,0 +1,142 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "GH",
+  "name": "Ghana",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **right**; English signs",
+    "Google car with **black tape** on one front roof bar",
+    "Red soil, palms, walls painted with MTN yellow adverts",
+    "Trotro minibuses; hand-painted shop signs with religious names (“God is Great Enterprise”)"
+  ],
+  "language": {
+    "summary": "English; Twi, Ewe, Ga, Dagbani and others.",
+    "sample": "Akwaaba · Chop Bar · Enterprise",
+    "notes": [
+      "Shop names often praise God (“Gye Nyame”, “Blessed Hands”)"
+    ]
+  },
+  "people": [
+    "Churches everywhere in the south, mosques in the north",
+    "Kente cloth, funerals with big posters"
+  ],
+  "environment": [
+    "Coastal savanna and rainforest in the south; dry savanna in the north",
+    "Harmattan haze from December to February"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "n",
+        "edge": "n",
+        "label": "Many roads unmarked"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "stripes",
+        "body": "w",
+        "accent": "r",
+        "reflectorShape": "none",
+        "stripeCount": 8,
+        "label": "Red-and-white striped poles"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3; black tape on the front-right roof bar"
+  ],
+  "confusedWith": [
+    {
+      "code": "NG",
+      "how": "Nigeria: barred car, police follow car, green plates"
+    },
+    {
+      "code": "SN",
+      "how": "Senegal: French, Sahel"
+    }
+  ],
+  "history": [
+    {
+      "year": 1482,
+      "event": "Portuguese build Elmina Castle"
+    },
+    {
+      "year": 1874,
+      "event": "British Gold Coast colony"
+    },
+    {
+      "year": 1957,
+      "event": "First sub-Saharan colony to win independence",
+      "tag": "Decolonisation"
+    },
+    {
+      "year": 1966,
+      "event": "Nkrumah overthrown"
+    },
+    {
+      "year": 1974,
+      "event": "Switches to driving on the right"
+    },
+    {
+      "year": 1992,
+      "event": "Return to democracy"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Accra",
+      "center": [
+        5.6,
+        -0.19
+      ],
+      "clues": [
+        "Capital, busy markets"
+      ]
+    },
+    {
+      "name": "Kumasi",
+      "center": [
+        6.69,
+        -1.62
+      ],
+      "clues": [
+        "Ashanti heartland, forest"
+      ]
+    },
+    {
+      "name": "Cape Coast",
+      "center": [
+        5.1,
+        -1.25
+      ],
+      "clues": [
+        "Castles and fishing boats"
+      ]
+    },
+    {
+      "name": "Tamale & north",
+      "center": [
+        9.4,
+        -0.84
+      ],
+      "clues": [
+        "Savanna, mosques, round huts"
+      ]
+    },
+    {
+      "name": "Volta",
+      "center": [
+        6.6,
+        0.47
+      ],
+      "clues": [
+        "Hills, lake, Ewe culture"
+      ]
+    }
+  ]
+}

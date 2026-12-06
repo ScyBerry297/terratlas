@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "BM",
+  "name": "Bermuda",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "Drives on the **left**",
+    "Pastel houses with white stepped roofs (rain catchers)",
+    "Narrow roads, stone walls, yellow centre lines",
+    "Small cars and scooters; 35 km/h limit"
+  ],
+  "language": {
+    "summary": "English.",
+    "sample": "Front Street · Middle Road"
+  },
+  "people": [
+    "Bermuda shorts, cricket"
+  ],
+  "environment": [
+    "Subtropical limestone islands"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "y",
+        "edge": "n"
+      }
+    ],
+    "poles": [
+      {
+        "material": "wood",
+        "label": "Decorated wooden poles"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3; black truck"
+  ],
+  "confusedWith": [
+    {
+      "code": "VI",
+      "how": "USVI: US plates"
+    }
+  ],
+  "history": [
+    {
+      "year": 1609,
+      "event": "Colony begins after a shipwreck"
+    },
+    {
+      "year": 1834,
+      "event": "Slavery abolished"
+    },
+    {
+      "year": 1968,
+      "event": "Constitution"
+    },
+    {
+      "year": 1995,
+      "event": "Independence rejected in a referendum"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Hamilton",
+      "center": [
+        32.29,
+        -64.78
+      ],
+      "span": 0.06,
+      "clues": [
+        "Capital, pastel shops"
+      ]
+    },
+    {
+      "name": "St George’s",
+      "center": [
+        32.38,
+        -64.68
+      ],
+      "span": 0.06,
+      "clues": [
+        "Old town"
+      ]
+    },
+    {
+      "name": "Southampton",
+      "center": [
+        32.25,
+        -64.82
+      ],
+      "span": 0.06,
+      "clues": [
+        "Beaches"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "MG",
+  "name": "Madagascar",
+  "streetView": "official",
+  "tells": [
+    "Malagasy & French; very long place names (Antananarivo, Ambohimanga)",
+    "Drives on the **right**; old Renault 4 and Citroën 2CV taxis",
+    "Red laterite hills, rice terraces, zebu carts",
+    "Mix of trekker, car and even ox-cart imagery"
+  ],
+  "language": {
+    "summary": "Malagasy and French.",
+    "sample": "Antananarivo · Fianarantsoa · Hotely",
+    "notes": [
+      "Malagasy words are long with lots of a, o, y endings"
+    ]
+  },
+  "people": [
+    "Rice farming, brick houses with steep roofs in the highlands",
+    "Zebu cattle"
+  ],
+  "environment": [
+    "Highlands: red soil, rice; west: dry with baobabs; east: rainforest"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3: trekker, boats, a few cars, and an ox cart on RN8"
+  ],
+  "confusedWith": [
+    {
+      "code": "RE",
+      "how": "Réunion is French: euro, French plates"
+    },
+    {
+      "code": "MZ",
+      "how": "Mozambique is Portuguese-speaking"
+    }
+  ],
+  "history": [
+    {
+      "year": 1817,
+      "event": "Merina kingdom unites much of the island"
+    },
+    {
+      "year": 1896,
+      "event": "French colony"
+    },
+    {
+      "year": 1947,
+      "event": "Uprising crushed"
+    },
+    {
+      "year": 1960,
+      "event": "Independence"
+    },
+    {
+      "year": 2009,
+      "event": "Political crisis"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Antananarivo",
+      "center": [
+        -18.91,
+        47.52
+      ],
+      "clues": [
+        "Hill capital, red brick"
+      ]
+    },
+    {
+      "name": "Highlands (Antsirabe)",
+      "center": [
+        -19.86,
+        47.03
+      ],
+      "clues": [
+        "Rice terraces, rickshaws"
+      ]
+    },
+    {
+      "name": "Toliara & south-west",
+      "center": [
+        -23.35,
+        43.67
+      ],
+      "clues": [
+        "Spiny forest, dry"
+      ]
+    },
+    {
+      "name": "Morondava",
+      "center": [
+        -20.29,
+        44.28
+      ],
+      "clues": [
+        "Avenue of the Baobabs"
+      ]
+    },
+    {
+      "name": "East coast (Toamasina)",
+      "center": [
+        -18.15,
+        49.4
+      ],
+      "clues": [
+        "Rainforest, port"
+      ]
+    }
+  ]
+}

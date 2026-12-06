@@ -1,0 +1,156 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "BG",
+  "name": "Bulgaria",
+  "streetView": "official",
+  "tells": [
+    "Bulgarian Cyrillic: **ъ** inside words (България) and **щ**; no ы or э",
+    "Plates: white with EU strip **BG**",
+    "Soviet-style blocks, old Ladas, Orthodox churches",
+    "Lots of billboards along roads; some roads have no lines",
+    "Euro replaced the lev on 1 January 2026"
+  ],
+  "language": {
+    "summary": "Bulgarian (Cyrillic). Turkish in the north-east and the Rhodopes.",
+    "sample": "улица · България · Аптека · Магазин",
+    "letters": [
+      "ъ",
+      "щ",
+      "ю",
+      "я"
+    ],
+    "notes": [
+      "ъ appears inside words all the time — in Russian it is rare",
+      "Road signs add Latin transliteration under place names",
+      "Turkish-speaking villages with mosques around Kardzhali"
+    ]
+  },
+  "people": [
+    "Orthodox churches and monasteries (Rila)",
+    "Rose fields in the Kazanlak valley",
+    "Communist monuments (Buzludzha)"
+  ],
+  "environment": [
+    "Balkan Mountains through the middle; Rila and Pirin in the south-west",
+    "Danube plain: flat wheat and sunflower fields",
+    "Black Sea beaches; hot summers, cold winters"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "n"
+      },
+      {
+        "centre": "w",
+        "edge": "wd"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "BG",
+      "text": "CA 1234 AB"
+    },
+    "notes": [
+      "Bollards are uncommon; guardrail reflectors more so",
+      "Thin outer dashes on some roads",
+      "Poles with hook-shaped insulators"
+    ]
+  },
+  "coverageNotes": [
+    "Country-wide coverage, mainly Gen 3 with Gen 4 updates"
+  ],
+  "confusedWith": [
+    {
+      "code": "RU",
+      "how": "Russian uses ы and э; Russian plates have a region box"
+    },
+    {
+      "code": "MK",
+      "how": "Macedonian uses ѓ ќ ѕ ј"
+    },
+    {
+      "code": "RS",
+      "how": "Serbian uses ђ ћ џ ј"
+    },
+    {
+      "code": "RO",
+      "how": "Romanian is Latin script (ș ț ă)"
+    }
+  ],
+  "history": [
+    {
+      "year": 1878,
+      "event": "Liberated from the Ottomans after the Russo-Turkish War"
+    },
+    {
+      "year": 1908,
+      "event": "Full independence"
+    },
+    {
+      "year": 1946,
+      "event": "Communist People’s Republic"
+    },
+    {
+      "year": 1989,
+      "event": "Fall of Todor Zhivkov"
+    },
+    {
+      "year": 2004,
+      "event": "Joins NATO"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Sofia",
+      "center": [
+        42.7,
+        23.32
+      ],
+      "clues": [
+        "Capital beneath Vitosha mountain",
+        "Trams, blocks, yellow cobbles in the centre"
+      ]
+    },
+    {
+      "name": "Plovdiv & Thracian plain",
+      "center": [
+        42.15,
+        24.75
+      ],
+      "clues": [
+        "Flat farmland, Roman old town"
+      ]
+    },
+    {
+      "name": "Black Sea coast",
+      "center": [
+        42.5,
+        27.47
+      ],
+      "clues": [
+        "Burgas and Varna resorts; sunflowers inland"
+      ]
+    },
+    {
+      "name": "Danube plain",
+      "center": [
+        43.6,
+        25.5
+      ],
+      "clues": [
+        "Flat wheat fields and small towns"
+      ]
+    },
+    {
+      "name": "Rhodopes",
+      "center": [
+        41.6,
+        24.7
+      ],
+      "clues": [
+        "Mountain villages; Turkish-speaking Muslims and mosques"
+      ]
+    }
+  ]
+}

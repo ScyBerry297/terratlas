@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "EG",
+  "name": "Egypt",
+  "streetView": "limited",
+  "tells": [
+    "Arabic script; Eastern Arabic numerals (٠١٢٣)",
+    "Trekker coverage of historic sites only"
+  ],
+  "language": {
+    "summary": "Arabic.",
+    "sample": "القاهرة · Cairo"
+  },
+  "people": [
+    "Pharaonic monuments, mosques"
+  ],
+  "environment": [
+    "Desert and the green Nile valley"
+  ],
+  "coverageNotes": [
+    "Gen 3 trekker only"
+  ],
+  "history": [
+    {
+      "year": 1869,
+      "event": "Suez Canal opens"
+    },
+    {
+      "year": 1922,
+      "event": "Independence from Britain"
+    },
+    {
+      "year": 1952,
+      "event": "Revolution"
+    },
+    {
+      "year": 1956,
+      "event": "Suez Crisis"
+    },
+    {
+      "year": 2011,
+      "event": "Revolution"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Cairo & Giza",
+      "center": [
+        30.04,
+        31.24
+      ],
+      "clues": [
+        "Pyramids, megacity"
+      ]
+    },
+    {
+      "name": "Luxor",
+      "center": [
+        25.69,
+        32.64
+      ],
+      "clues": [
+        "Temples on the Nile"
+      ]
+    }
+  ]
+}

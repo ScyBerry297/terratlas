@@ -1,0 +1,168 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "VN",
+  "name": "Vietnam",
+  "streetView": "official",
+  "tells": [
+    "Latin script with stacked accents: **ư ơ đ ạ ế**",
+    "Drives on the **right**; seas of scooters",
+    "**Yellow** centre lines (often)",
+    "Tall narrow “tube houses” with colourful fronts",
+    "Red flags with a yellow star; propaganda posters"
+  ],
+  "language": {
+    "summary": "Vietnamese.",
+    "sample": "Đường Lê Lợi · Phở · Cà phê · Nhà thuốc",
+    "letters": [
+      "ư",
+      "ơ",
+      "đ",
+      "ạ",
+      "ế",
+      "ộ"
+    ]
+  },
+  "people": [
+    "Street food on plastic stools",
+    "Pagodas and Catholic churches"
+  ],
+  "environment": [
+    "Rice paddies, karst, highlands with coffee",
+    "Tropical south, cooler north"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      },
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "top",
+        "body": "w",
+        "accent": "r",
+        "reflectorShape": "none",
+        "label": "White concrete with a red top"
+      }
+    ],
+    "warningSign": "triangle-yellow-red"
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "LA",
+      "how": "Laos: Lao script"
+    },
+    {
+      "code": "KH",
+      "how": "Cambodia: Khmer script"
+    }
+  ],
+  "history": [
+    {
+      "year": 1858,
+      "event": "French conquest begins"
+    },
+    {
+      "year": 1945,
+      "event": "Independence declared"
+    },
+    {
+      "year": 1954,
+      "event": "Dien Bien Phu; country divided",
+      "tag": "War"
+    },
+    {
+      "year": 1965,
+      "event": "US combat troops arrive (to 1973)",
+      "tag": "War"
+    },
+    {
+      "year": 1975,
+      "event": "Fall of Saigon"
+    },
+    {
+      "year": 1986,
+      "event": "Đổi Mới reforms"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Hanoi",
+      "center": [
+        21.03,
+        105.85
+      ],
+      "clues": [
+        "Old quarter, lakes, scooters"
+      ]
+    },
+    {
+      "name": "Ho Chi Minh City",
+      "center": [
+        10.78,
+        106.7
+      ],
+      "clues": [
+        "Huge southern city"
+      ]
+    },
+    {
+      "name": "Hue & central coast",
+      "center": [
+        16.46,
+        107.6
+      ],
+      "clues": [
+        "Imperial city"
+      ]
+    },
+    {
+      "name": "Da Nang & Hoi An",
+      "center": [
+        16.05,
+        108.2
+      ],
+      "clues": [
+        "Beaches, lantern town"
+      ]
+    },
+    {
+      "name": "Mekong Delta",
+      "center": [
+        10,
+        105.8
+      ],
+      "clues": [
+        "Rivers, rice, boats"
+      ]
+    },
+    {
+      "name": "Sa Pa",
+      "center": [
+        22.34,
+        103.84
+      ],
+      "clues": [
+        "Rice terraces, hill tribes"
+      ]
+    },
+    {
+      "name": "Da Lat",
+      "center": [
+        11.94,
+        108.44
+      ],
+      "clues": [
+        "Cool highland town, pines"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "PK",
+  "name": "Pakistan",
+  "streetView": "limited",
+  "tells": [
+    "Urdu in Arabic script (with ٹ ڈ ڑ ے) plus English",
+    "Drives on the **left**; spectacularly decorated trucks",
+    "Coverage is mostly trekker in the north"
+  ],
+  "language": {
+    "summary": "Urdu and English; Punjabi, Sindhi, Pashto regionally.",
+    "sample": "سڑک · لاہور · Lahore",
+    "letters": [
+      "ٹ",
+      "ڈ",
+      "ڑ",
+      "ے"
+    ]
+  },
+  "people": [
+    "Truck art, mosques"
+  ],
+  "environment": [
+    "Karakoram mountains; Punjab plains; deserts"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Trekker coverage only"
+  ],
+  "history": [
+    {
+      "year": 1947,
+      "event": "Independence at Partition"
+    },
+    {
+      "year": 1956,
+      "event": "Islamic Republic"
+    },
+    {
+      "year": 1971,
+      "event": "East Pakistan becomes Bangladesh",
+      "tag": "War"
+    },
+    {
+      "year": 1998,
+      "event": "Nuclear tests"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Islamabad",
+      "center": [
+        33.69,
+        73.05
+      ],
+      "clues": [
+        "Planned capital"
+      ]
+    },
+    {
+      "name": "Lahore",
+      "center": [
+        31.55,
+        74.34
+      ],
+      "clues": [
+        "Mughal city"
+      ]
+    },
+    {
+      "name": "Hunza",
+      "center": [
+        36.32,
+        74.65
+      ],
+      "clues": [
+        "Karakoram valleys"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "SN",
+  "name": "Senegal",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **right**; French signs, Wolof names",
+    "Sahel: sand, baobabs, acacia",
+    "Blue-and-yellow “car rapide” buses; horse carts",
+    "Mosques and mausoleums (Touba)"
+  ],
+  "language": {
+    "summary": "French and Wolof.",
+    "sample": "Teranga · Boutique · Dakar",
+    "notes": [
+      "Wolof “Jërëjëf” (thank you)"
+    ]
+  },
+  "people": [
+    "Sufi brotherhoods, colourful boubous"
+  ],
+  "environment": [
+    "Dry Sahel in the north, greener Casamance in the south"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "wd"
+      },
+      {
+        "centre": "ww",
+        "edge": "wd"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4; plain roof-rack car"
+  ],
+  "confusedWith": [
+    {
+      "code": "ML",
+      "how": "Mali: further inland, more mud architecture"
+    },
+    {
+      "code": "GH",
+      "how": "Ghana: English"
+    }
+  ],
+  "history": [
+    {
+      "year": 1659,
+      "event": "French found Saint-Louis"
+    },
+    {
+      "year": 1960,
+      "event": "Independence"
+    },
+    {
+      "year": 2000,
+      "event": "First peaceful transfer of power"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Dakar",
+      "center": [
+        14.72,
+        -17.47
+      ],
+      "clues": [
+        "Peninsula capital"
+      ]
+    },
+    {
+      "name": "Saint-Louis",
+      "center": [
+        16.03,
+        -16.5
+      ],
+      "clues": [
+        "Colonial island town"
+      ]
+    },
+    {
+      "name": "Touba",
+      "center": [
+        14.85,
+        -15.88
+      ],
+      "clues": [
+        "Holy city with giant mosque"
+      ]
+    },
+    {
+      "name": "Casamance",
+      "center": [
+        12.57,
+        -16.27
+      ],
+      "clues": [
+        "Lush south"
+      ]
+    },
+    {
+      "name": "Thiès",
+      "center": [
+        14.79,
+        -16.93
+      ],
+      "clues": [
+        "Inland hub"
+      ]
+    }
+  ]
+}

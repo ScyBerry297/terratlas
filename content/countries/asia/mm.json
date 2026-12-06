@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "MM",
+  "name": "Myanmar",
+  "streetView": "none",
+  "tells": [
+    "Burmese script: round, circle-based letters",
+    "Drives on the right but many cars are right-hand drive",
+    "Golden pagodas everywhere"
+  ],
+  "language": {
+    "summary": "Burmese.",
+    "sample": "ရန်ကုန် · မြန်မာ",
+    "letters": [
+      "ရ",
+      "န",
+      "က",
+      "မ"
+    ]
+  },
+  "environment": [
+    "Tropical, Irrawaddy delta, dry central zone"
+  ],
+  "history": [
+    {
+      "year": 1948,
+      "event": "Independence from Britain"
+    },
+    {
+      "year": 1962,
+      "event": "Military coup"
+    },
+    {
+      "year": 1970,
+      "event": "Switches from left- to right-hand traffic"
+    },
+    {
+      "year": 1989,
+      "event": "Renamed Myanmar"
+    },
+    {
+      "year": 2021,
+      "event": "Military coup"
+    }
+  ]
+}

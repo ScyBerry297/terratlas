@@ -1,0 +1,129 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "PS",
+  "name": "Palestine",
+  "streetView": "official",
+  "tells": [
+    "Arabic with English",
+    "Yellow edge lines, white centre (like Israel)",
+    "Palestinian plates: white with **green** text",
+    "Stone hilltop towns, olive groves, minarets",
+    "Israeli yellow plates mixed in"
+  ],
+  "language": {
+    "summary": "Arabic.",
+    "sample": "رام الله · Ramallah"
+  },
+  "people": [
+    "Mosques and churches; olive harvest"
+  ],
+  "environment": [
+    "Rocky hills, olive terraces, Jordan Valley"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "textColor": "g",
+      "text": "P 1234-56"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 in the West Bank"
+  ],
+  "confusedWith": [
+    {
+      "code": "IL",
+      "how": "Israel: yellow plates, Hebrew"
+    },
+    {
+      "code": "JO",
+      "how": "Jordan: across the river"
+    }
+  ],
+  "history": [
+    {
+      "year": 1948,
+      "event": "Nakba; West Bank under Jordan, Gaza under Egypt"
+    },
+    {
+      "year": 1967,
+      "event": "Occupied by Israel",
+      "tag": "War"
+    },
+    {
+      "year": 1987,
+      "event": "First Intifada"
+    },
+    {
+      "year": 1994,
+      "event": "Palestinian Authority created"
+    },
+    {
+      "year": 2007,
+      "event": "Hamas takes Gaza"
+    },
+    {
+      "year": 2023,
+      "event": "War in Gaza",
+      "tag": "War"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Ramallah",
+      "center": [
+        31.9,
+        35.2
+      ],
+      "clues": [
+        "Administrative centre"
+      ]
+    },
+    {
+      "name": "Bethlehem",
+      "center": [
+        31.7,
+        35.2
+      ],
+      "clues": [
+        "Churches, separation wall"
+      ]
+    },
+    {
+      "name": "Nablus",
+      "center": [
+        32.22,
+        35.26
+      ],
+      "clues": [
+        "Valley city, soap factories"
+      ]
+    },
+    {
+      "name": "Hebron",
+      "center": [
+        31.53,
+        35.1
+      ],
+      "clues": [
+        "Stone old city"
+      ]
+    },
+    {
+      "name": "Jericho",
+      "center": [
+        31.86,
+        35.46
+      ],
+      "clues": [
+        "Oasis below sea level"
+      ]
+    }
+  ]
+}

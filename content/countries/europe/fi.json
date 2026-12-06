@@ -1,0 +1,186 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "FI",
+  "name": "Finland",
+  "streetView": "official",
+  "tells": [
+    "Finnish: lots of **double letters** (kk, tt, aa) and **ä ö**; Swedish too on the coast",
+    "Warning and speed signs with **yellow backgrounds**",
+    "Endless pine, spruce and birch forest with lakes",
+    "Yellow centre lines on older two-way roads",
+    "Bollards: black band with a white rectangle"
+  ],
+  "language": {
+    "summary": "Finnish and Swedish; Sámi in Lapland.",
+    "sample": "Kauppa · Apteekki · Helsinginkatu · Kylä",
+    "letters": [
+      "ä",
+      "ö",
+      "kk",
+      "aa"
+    ],
+    "notes": [
+      "Bilingual signs: the majority language goes first",
+      "“katu” = street, “tie” = road, “järvi” = lake",
+      "Sámi place names in the far north"
+    ]
+  },
+  "people": [
+    "Red and yellow wooden houses; saunas by lakes",
+    "K-Market, S-Market, Alepa",
+    "Reindeer on roads in Lapland"
+  ],
+  "environment": [
+    "Taiga forest and about 180,000 lakes",
+    "Flat to gently rolling; fells in Lapland",
+    "Long winters, midnight sun in summer"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w",
+        "label": "Older two-way roads"
+      },
+      {
+        "centre": "wd",
+        "edge": "w",
+        "label": "Newer markings"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "w",
+        "back": {
+          "style": "band",
+          "reflectorShape": "dots"
+        },
+        "label": "Black band with a white rectangle"
+      }
+    ],
+    "poles": [
+      {
+        "material": "wood",
+        "label": "Wooden poles, often braced"
+      }
+    ],
+    "warningSign": "triangle-yellow-red",
+    "speedSign": {
+      "value": 80,
+      "style": "ring-yellow"
+    },
+    "plate": {
+      "front": "w",
+      "euStrip": "FIN",
+      "text": "ABC-123"
+    },
+    "notes": [
+      "Snow poles along northern roads"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4; some newer imagery is noticeably lower quality (players call it “Gen 5”)"
+  ],
+  "confusedWith": [
+    {
+      "code": "SE",
+      "how": "Swedish has å; Swedish centre lines are white; plates show S"
+    },
+    {
+      "code": "EE",
+      "how": "Estonian has õ; warning signs are white"
+    },
+    {
+      "code": "NO",
+      "how": "Norway is steeper, with æ ø"
+    }
+  ],
+  "history": [
+    {
+      "year": 1809,
+      "event": "Becomes a Russian Grand Duchy"
+    },
+    {
+      "year": 1917,
+      "event": "Independence"
+    },
+    {
+      "year": 1918,
+      "event": "Civil war"
+    },
+    {
+      "year": 1939,
+      "event": "Winter War with the USSR",
+      "tag": "War"
+    },
+    {
+      "year": 2023,
+      "event": "Joins NATO"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Helsinki",
+      "center": [
+        60.17,
+        24.94
+      ],
+      "clues": [
+        "Capital; bilingual street signs, trams, granite"
+      ]
+    },
+    {
+      "name": "Turku & archipelago",
+      "center": [
+        60.45,
+        22.27
+      ],
+      "clues": [
+        "Swedish-speaking coast and islands"
+      ]
+    },
+    {
+      "name": "Lakeland",
+      "center": [
+        62,
+        27.5
+      ],
+      "clues": [
+        "Forests and lakes around Kuopio and Savonlinna"
+      ]
+    },
+    {
+      "name": "Ostrobothnia",
+      "center": [
+        63.1,
+        21.6
+      ],
+      "clues": [
+        "Flat farmland, Swedish-speaking coast at Vaasa"
+      ]
+    },
+    {
+      "name": "Lapland",
+      "center": [
+        67.5,
+        26
+      ],
+      "clues": [
+        "Reindeer, fells, snow poles; Rovaniemi"
+      ]
+    },
+    {
+      "name": "Åland",
+      "center": [
+        60.1,
+        19.95
+      ],
+      "clues": [
+        "Swedish-only islands with red-tinted asphalt"
+      ]
+    }
+  ]
+}

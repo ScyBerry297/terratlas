@@ -1,0 +1,131 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "AD",
+  "name": "Andorra",
+  "streetView": "official",
+  "tells": [
+    "Steep Pyrenean valley with stone-and-slate buildings and duty-free shops",
+    "Catalan: **carrer**, **avinguda**, **l·l**",
+    "Green-and-white ringed bollards",
+    "Square concrete poles with a few holes near the top",
+    "Andorran plates have no EU strip"
+  ],
+  "language": {
+    "summary": "Catalan (the only official language); Spanish, French and Portuguese widely spoken.",
+    "sample": "Avinguda Meritxell · Carretera · Parròquia",
+    "letters": [
+      "l·l",
+      "ç",
+      "à",
+      "ò"
+    ],
+    "notes": [
+      "Andorra is the only country where Catalan alone is official",
+      "Shop signs in Catalan, Spanish and French side by side"
+    ]
+  },
+  "people": [
+    "Ski resorts (Grandvalira) and duty-free shopping streets",
+    "Many Spanish, Portuguese and French residents",
+    "Small Romanesque stone churches"
+  ],
+  "environment": [
+    "High mountains (about 1,000–2,900 m), pine forest, snow for half the year",
+    "The whole country follows the Valira river valleys"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "rings",
+        "body": "w",
+        "accent": "g",
+        "reflectorShape": "none",
+        "rounded": true,
+        "ringPositions": [
+          28,
+          48,
+          68
+        ],
+        "ringHeight": 8,
+        "label": "Green-and-white rings"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "shape": "square",
+        "label": "Square concrete pole with holes near the top"
+      }
+    ],
+    "notes": [
+      "Coloured snow poles near ski areas",
+      "Some yellow/orange or blue markings in towns"
+    ]
+  },
+  "coverageNotes": [
+    "Small and fully covered; CG-2 runs to France and CG-1 to Spain"
+  ],
+  "confusedWith": [
+    {
+      "code": "ES",
+      "how": "Catalonia looks similar, but Spanish bollards are white with a black band and yellow reflector"
+    },
+    {
+      "code": "FR",
+      "how": "The French side has French text, French bollards and French plates"
+    }
+  ],
+  "history": [
+    {
+      "year": 1278,
+      "event": "Co-principality created (Bishop of Urgell and Count of Foix, later the French head of state)"
+    },
+    {
+      "year": 1993,
+      "event": "First constitution; joins the UN"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Andorra la Vella",
+      "center": [
+        42.507,
+        1.522
+      ],
+      "span": 0.12,
+      "clues": [
+        "Capital and shopping streets along the river",
+        "Dense apartment blocks on steep slopes"
+      ]
+    },
+    {
+      "name": "Pas de la Casa",
+      "center": [
+        42.543,
+        1.733
+      ],
+      "span": 0.12,
+      "clues": [
+        "High border town with France and ski resort",
+        "French widely heard"
+      ]
+    },
+    {
+      "name": "Ordino & La Massana",
+      "center": [
+        42.56,
+        1.53
+      ],
+      "span": 0.12,
+      "clues": [
+        "Quieter northern valleys with stone villages"
+      ]
+    }
+  ]
+}

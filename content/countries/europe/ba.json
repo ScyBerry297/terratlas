@@ -1,0 +1,150 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "BA",
+  "name": "Bosnia and Herzegovina",
+  "streetView": "official",
+  "tells": [
+    "Both **Latin** (č ć đ š ž) and **Cyrillic**, depending on the area",
+    "Minarets beside Orthodox and Catholic churches",
+    "Steep green valleys, rivers and Ottoman bridges",
+    "Plates: white with blue strip **BIH**, using only letters that look the same in both scripts (A E J K M O T)",
+    "War-scarred and unfinished brick houses"
+  ],
+  "language": {
+    "summary": "Bosnian, Croatian and Serbian (mutually intelligible). Latin script in the Federation, Cyrillic in Republika Srpska.",
+    "sample": "Ulica Maršala Tita · Улица · Džamija · Pekara",
+    "letters": [
+      "č",
+      "ć",
+      "đ",
+      "š",
+      "ž"
+    ],
+    "notes": [
+      "Cyrillic dominates in Republika Srpska (north and east, Banja Luka)",
+      "Latin with ć and đ in Sarajevo and Mostar"
+    ]
+  },
+  "people": [
+    "White Muslim gravestones in hillside cemeteries",
+    "Ćevapi grills, Turkish-style coffee",
+    "Golf Mk2s and Mercedes"
+  ],
+  "environment": [
+    "Dinaric Alps with deep canyons (Neretva, Drina, Una)",
+    "Herzegovina: dry Mediterranean karst and vineyards",
+    "Forested, green north"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "warningSign": "triangle-yellow-red",
+    "plate": {
+      "front": "w",
+      "euStrip": "BIH",
+      "text": "A12-E-345",
+      "label": "Only letters shared by Latin and Cyrillic"
+    }
+  },
+  "coverageNotes": [
+    "New country on Street View: Google announced it in early 2025 alongside Liechtenstein and Namibia"
+  ],
+  "confusedWith": [
+    {
+      "code": "HR",
+      "how": "Croatia is all Latin; Croatian plates have the chequerboard crest"
+    },
+    {
+      "code": "RS",
+      "how": "Serbian plates show a two-headed eagle"
+    },
+    {
+      "code": "ME",
+      "how": "Montenegro has MNE plates and a coast"
+    }
+  ],
+  "history": [
+    {
+      "year": 1463,
+      "event": "Ottoman conquest"
+    },
+    {
+      "year": 1878,
+      "event": "Austro-Hungarian occupation"
+    },
+    {
+      "year": 1914,
+      "event": "Archduke Franz Ferdinand shot in Sarajevo",
+      "tag": "War"
+    },
+    {
+      "year": 1945,
+      "event": "Part of socialist Yugoslavia"
+    },
+    {
+      "year": 1992,
+      "event": "Independence; Bosnian War to 1995",
+      "tag": "War"
+    },
+    {
+      "year": 1995,
+      "event": "Dayton Agreement creates two entities"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Sarajevo",
+      "center": [
+        43.86,
+        18.41
+      ],
+      "clues": [
+        "Capital in a narrow valley; Ottoman old town, trams, minarets"
+      ]
+    },
+    {
+      "name": "Mostar & Herzegovina",
+      "center": [
+        43.34,
+        17.81
+      ],
+      "clues": [
+        "Hot dry karst, Old Bridge, Catholic and Muslim areas"
+      ]
+    },
+    {
+      "name": "Banja Luka (Republika Srpska)",
+      "center": [
+        44.77,
+        17.19
+      ],
+      "clues": [
+        "Cyrillic signs and Orthodox churches"
+      ]
+    },
+    {
+      "name": "Tuzla & north-east",
+      "center": [
+        44.54,
+        18.67
+      ],
+      "clues": [
+        "Flatter, industrial, towards the Sava"
+      ]
+    },
+    {
+      "name": "Bihać & Una valley",
+      "center": [
+        44.81,
+        15.87
+      ],
+      "clues": [
+        "Green north-west with waterfalls"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "PA",
+  "name": "Panama",
+  "streetView": "official",
+  "tells": [
+    "Spanish; yellow centre lines",
+    "Panama Canal and a skyscraper skyline",
+    "Kilometre markers on rural roads",
+    "Tropical forest, cattle pastures"
+  ],
+  "language": {
+    "summary": "Spanish.",
+    "sample": "Calle 50 · Tienda · Panamá"
+  },
+  "people": [
+    "Diablo rojo buses (older), Chinese corner shops"
+  ],
+  "environment": [
+    "Tropical rainforest and pastures"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 4; truck with an antenna near the front"
+  ],
+  "confusedWith": [
+    {
+      "code": "CR",
+      "how": "Costa Rica: trekker only"
+    },
+    {
+      "code": "CO",
+      "how": "Colombia: mountains, PARE"
+    }
+  ],
+  "history": [
+    {
+      "year": 1903,
+      "event": "Independence from Colombia"
+    },
+    {
+      "year": 1914,
+      "event": "Panama Canal opens"
+    },
+    {
+      "year": 1989,
+      "event": "US invasion"
+    },
+    {
+      "year": 1999,
+      "event": "Canal handed to Panama"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Panama City",
+      "center": [
+        8.98,
+        -79.52
+      ],
+      "clues": [
+        "Skyline, canal"
+      ]
+    },
+    {
+      "name": "Colón",
+      "center": [
+        9.36,
+        -79.9
+      ],
+      "clues": [
+        "Caribbean end of the canal"
+      ]
+    },
+    {
+      "name": "Azuero",
+      "center": [
+        7.8,
+        -80.5
+      ],
+      "clues": [
+        "Rural peninsula"
+      ]
+    },
+    {
+      "name": "Chiriquí",
+      "center": [
+        8.43,
+        -82.43
+      ],
+      "clues": [
+        "Highlands, coffee"
+      ]
+    },
+    {
+      "name": "Bocas del Toro",
+      "center": [
+        9.34,
+        -82.24
+      ],
+      "clues": [
+        "Caribbean islands"
+      ]
+    }
+  ]
+}

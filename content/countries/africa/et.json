@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "ET",
+  "name": "Ethiopia",
+  "streetView": "none",
+  "tells": [
+    "Ethiopic (Ge’ez) script",
+    "Highland plateau, eucalyptus, teff fields",
+    "Never colonised (briefly occupied by Italy 1936–41)"
+  ],
+  "language": {
+    "summary": "Amharic, Oromo, Tigrinya and others.",
+    "sample": "አዲስ አበባ · ኢትዮጵያ",
+    "letters": [
+      "ሀ",
+      "ለ",
+      "መ",
+      "ሰ"
+    ]
+  },
+  "environment": [
+    "High plateau, Rift Valley lakes, lowland deserts"
+  ],
+  "history": [
+    {
+      "year": 1896,
+      "event": "Victory over Italy at Adwa"
+    },
+    {
+      "year": 1936,
+      "event": "Italian occupation (to 1941)",
+      "tag": "War"
+    },
+    {
+      "year": 1974,
+      "event": "Emperor Haile Selassie overthrown"
+    },
+    {
+      "year": 1993,
+      "event": "Eritrea independent"
+    },
+    {
+      "year": 2020,
+      "event": "Tigray war (to 2022)",
+      "tag": "War"
+    }
+  ]
+}

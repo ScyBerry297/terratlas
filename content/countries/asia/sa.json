@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "SA",
+  "name": "Saudi Arabia",
+  "streetView": "none",
+  "tells": [
+    "No official coverage",
+    "Arabic; giant highways and desert",
+    "Hosts the 2034 World Cup (planned)"
+  ],
+  "language": {
+    "summary": "Arabic.",
+    "sample": "الرياض · Riyadh"
+  },
+  "environment": [
+    "Desert, Hejaz mountains in the west"
+  ],
+  "history": [
+    {
+      "year": 1932,
+      "event": "Kingdom of Saudi Arabia founded"
+    },
+    {
+      "year": 1938,
+      "event": "Oil discovered"
+    },
+    {
+      "year": 2018,
+      "event": "Women allowed to drive"
+    }
+  ]
+}

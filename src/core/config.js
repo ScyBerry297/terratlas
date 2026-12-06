@@ -1,0 +1,252 @@
+/**
+ * Static reference data used by the map lenses, country pages and auto-generated timelines.
+ * Extend these lists to change behaviour everywhere at once.
+ */
+
+/** Countries and territories that drive on the left (ISO 3166-1 alpha-2). */
+export const LEFT_HAND_TRAFFIC = new Set(
+  'AG AI AU BB BD BM BN BS BT BW CC CK CX CY DM FJ FK GB GD GG GY HK ID IE IM IN JE JM JP KE KI KN KY LC LK LS MO MS MT MU MV MW MY MZ NA NF NP NR NU NZ PG PK PN SB SC SG SH SR SZ TC TH TK TL TO TT TV TZ UG VC VG VI WS ZA ZM ZW'.split(
+    ' ',
+  ),
+);
+
+/** Script families shown by the "Script" lens: id -> [label, map colour]. */
+export const SCRIPT_FAMILIES = {
+  lat: ['Latin', '#dfe3e8'],
+  cyr: ['Cyrillic', '#6d9cf2'],
+  grk: ['Greek', '#9fd6ff'],
+  arb: ['Arabic script', '#35b874'],
+  heb: ['Hebrew', '#a6e3cf'],
+  cau: ['Georgian / Armenian', '#b58ae0'],
+  ind: ['South Asian (Brahmic)', '#f39446'],
+  sea: ['Mainland SE Asian', '#ee6688'],
+  han: ['Chinese characters', '#e04848'],
+  jpn: ['Japanese', '#ffb3c1'],
+  kor: ['Korean Hangul', '#3f8fb0'],
+  eth: ['Ethiopic', '#d1b04f'],
+  oth: ['Other', '#9a9a9a'],
+};
+
+/** Which script family each non-Latin country uses (everything else is Latin). */
+export const SCRIPT_BY_COUNTRY = Object.fromEntries(
+  Object.entries({
+    cyr: 'RU UA BY BG RS MK KZ KG TJ MN',
+    grk: 'GR CY',
+    arb: 'MA DZ TN LY EG SD SA YE OM AE QA BH KW IQ SY JO LB PS IR AF PK MR EH',
+    heb: 'IL',
+    cau: 'GE AM',
+    ind: 'IN NP BD LK BT',
+    sea: 'TH LA KH MM',
+    han: 'CN TW HK MO',
+    jpn: 'JP',
+    kor: 'KR KP',
+    eth: 'ET ER',
+    oth: 'MV',
+  }).flatMap(([family, codes]) => codes.split(' ').map((c) => [c, family])),
+);
+
+/** Continents: id -> display name, map colour, zoom box [west, south, east, north], URL slug. */
+export const CONTINENTS = {
+  europe: { name: 'Europe', color: '#5b8fd9', box: [-25, 34, 45, 71.5], slug: 'europe' },
+  asia: { name: 'Asia', color: '#e0a83a', box: [25, -11, 150, 56], slug: 'asia' },
+  africa: { name: 'Africa', color: '#cf7448', box: [-20, -36, 55, 38], slug: 'africa' },
+  namerica: { name: 'North & Central America', color: '#52ab72', box: [-170, 7, -50, 72], slug: 'north-america' },
+  samerica: { name: 'South America', color: '#a9c94a', box: [-82, -56, -34, 13], slug: 'south-america' },
+  oceania: { name: 'Oceania', color: '#36b8c4', box: [110, -48, 180, 2], slug: 'oceania' },
+};
+
+/**
+ * Custom zoom boxes for countries whose full extent is awkward
+ * (overseas territories, antimeridian, far-flung islands): [west, south, east, north].
+ */
+export const ZOOM_BOXES = {
+  US: [-125, 24, -66, 50],
+  RU: [20, 41, 180, 75],
+  NZ: [166, -47.5, 179, -34],
+  FJ: [176.5, -19.3, 180, -16],
+  FR: [-5.2, 41.3, 9.6, 51.2],
+  NO: [4, 57.8, 31.5, 71.3],
+  NL: [3.2, 50.7, 7.3, 53.6],
+  ES: [-18.3, 27.5, 4.4, 43.9],
+  PT: [-9.6, 36.9, -6.1, 42.2],
+  EC: [-81.2, -5.1, -75.1, 1.6],
+  CL: [-76, -56, -66, -17.4],
+  AU: [112, -44, 154, -10],
+  DK: [8, 54.5, 15.3, 57.8],
+  GB: [-8.3, 49.8, 1.9, 60.9],
+  KI: [-160, -12, -150, 4],
+  CA: [-141, 41.5, -52, 72],
+  GR: [19.3, 34.8, 28.3, 41.8],
+  IT: [6.6, 36.6, 18.6, 47.1],
+  JP: [128.5, 30.5, 146, 45.6],
+  IN: [68, 6.5, 97.5, 35.6],
+  CN: [73, 18, 135, 53.6],
+  MY: [99.6, 0.8, 119.3, 7.4],
+  ID: [95, -11, 141, 6],
+  PH: [116.5, 4.6, 126.7, 21],
+  BR: [-74, -34, -34.7, 5.3],
+  AR: [-73.6, -55.1, -53.6, -21.8],
+  MX: [-117.2, 14.5, -86.7, 32.8],
+  ZA: [16.4, -34.9, 32.9, -22.1],
+};
+
+/** Street View coverage labels used in content files. */
+export const COVERAGE = {
+  official: { label: 'Official Street View', color: '#4aa3ff', badge: 'b' },
+  limited: { label: 'Limited / partial coverage', color: '#a9cdf5', badge: '' },
+  none: { label: 'No official coverage', color: '#4f565c', badge: '' },
+};
+
+/** Olympic Games: [year, 'S'|'W', city, host ISO-2]. Added to host timelines automatically. */
+export const OLYMPICS = [
+  [1896, 'S', 'Athens', 'GR'],
+  [1900, 'S', 'Paris', 'FR'],
+  [1904, 'S', 'St. Louis', 'US'],
+  [1908, 'S', 'London', 'GB'],
+  [1912, 'S', 'Stockholm', 'SE'],
+  [1920, 'S', 'Antwerp', 'BE'],
+  [1924, 'S', 'Paris', 'FR'],
+  [1924, 'W', 'Chamonix', 'FR'],
+  [1928, 'S', 'Amsterdam', 'NL'],
+  [1928, 'W', 'St. Moritz', 'CH'],
+  [1932, 'S', 'Los Angeles', 'US'],
+  [1932, 'W', 'Lake Placid', 'US'],
+  [1936, 'S', 'Berlin', 'DE'],
+  [1936, 'W', 'Garmisch-Partenkirchen', 'DE'],
+  [1948, 'S', 'London', 'GB'],
+  [1948, 'W', 'St. Moritz', 'CH'],
+  [1952, 'S', 'Helsinki', 'FI'],
+  [1952, 'W', 'Oslo', 'NO'],
+  [1956, 'S', 'Melbourne', 'AU'],
+  [1956, 'W', "Cortina d'Ampezzo", 'IT'],
+  [1960, 'S', 'Rome', 'IT'],
+  [1960, 'W', 'Squaw Valley', 'US'],
+  [1964, 'S', 'Tokyo', 'JP'],
+  [1964, 'W', 'Innsbruck', 'AT'],
+  [1968, 'S', 'Mexico City', 'MX'],
+  [1968, 'W', 'Grenoble', 'FR'],
+  [1972, 'S', 'Munich', 'DE'],
+  [1972, 'W', 'Sapporo', 'JP'],
+  [1976, 'S', 'Montreal', 'CA'],
+  [1976, 'W', 'Innsbruck', 'AT'],
+  [1980, 'S', 'Moscow', 'RU'],
+  [1980, 'W', 'Lake Placid', 'US'],
+  [1984, 'S', 'Los Angeles', 'US'],
+  [1984, 'W', 'Sarajevo', 'BA'],
+  [1988, 'S', 'Seoul', 'KR'],
+  [1988, 'W', 'Calgary', 'CA'],
+  [1992, 'S', 'Barcelona', 'ES'],
+  [1992, 'W', 'Albertville', 'FR'],
+  [1994, 'W', 'Lillehammer', 'NO'],
+  [1996, 'S', 'Atlanta', 'US'],
+  [1998, 'W', 'Nagano', 'JP'],
+  [2000, 'S', 'Sydney', 'AU'],
+  [2002, 'W', 'Salt Lake City', 'US'],
+  [2004, 'S', 'Athens', 'GR'],
+  [2006, 'W', 'Turin', 'IT'],
+  [2008, 'S', 'Beijing', 'CN'],
+  [2010, 'W', 'Vancouver', 'CA'],
+  [2012, 'S', 'London', 'GB'],
+  [2014, 'W', 'Sochi', 'RU'],
+  [2016, 'S', 'Rio de Janeiro', 'BR'],
+  [2018, 'W', 'PyeongChang', 'KR'],
+  [2021, 'S', 'Tokyo (the 2020 Games)', 'JP'],
+  [2022, 'W', 'Beijing', 'CN'],
+  [2024, 'S', 'Paris', 'FR'],
+  [2026, 'W', 'Milan–Cortina', 'IT'],
+  [2028, 'S', 'Los Angeles (planned)', 'US'],
+  [2030, 'W', 'French Alps (planned)', 'FR'],
+  [2032, 'S', 'Brisbane (planned)', 'AU'],
+  [2034, 'W', 'Salt Lake City (planned)', 'US'],
+];
+
+/** FIFA World Cup hosts: [year, host codes (space separated), optional note]. */
+export const WORLD_CUPS = [
+  [1930, 'UY'],
+  [1934, 'IT'],
+  [1938, 'FR'],
+  [1950, 'BR'],
+  [1954, 'CH'],
+  [1958, 'SE'],
+  [1962, 'CL'],
+  [1966, 'GB'],
+  [1970, 'MX'],
+  [1974, 'DE'],
+  [1978, 'AR'],
+  [1982, 'ES'],
+  [1986, 'MX'],
+  [1990, 'IT'],
+  [1994, 'US'],
+  [1998, 'FR'],
+  [2002, 'KR JP'],
+  [2006, 'DE'],
+  [2010, 'ZA'],
+  [2014, 'BR'],
+  [2018, 'RU'],
+  [2022, 'QA'],
+  [2026, 'US CA MX'],
+  [2030, 'ES PT MA', 'opening games in UY AR PY'],
+  [2034, 'SA'],
+];
+
+/** Year each country joined the European Communities / EU. */
+export const EU_ACCESSION = {
+  BE: 1958,
+  DE: 1958,
+  FR: 1958,
+  IT: 1958,
+  LU: 1958,
+  NL: 1958,
+  DK: 1973,
+  IE: 1973,
+  GB: 1973,
+  GR: 1981,
+  PT: 1986,
+  ES: 1986,
+  AT: 1995,
+  FI: 1995,
+  SE: 1995,
+  CY: 2004,
+  CZ: 2004,
+  EE: 2004,
+  HU: 2004,
+  LV: 2004,
+  LT: 2004,
+  MT: 2004,
+  PL: 2004,
+  SK: 2004,
+  SI: 2004,
+  BG: 2007,
+  RO: 2007,
+  HR: 2013,
+};
+
+/** Year euro notes and coins replaced the local currency. */
+export const EURO_ADOPTION = {
+  AT: 2002,
+  BE: 2002,
+  FI: 2002,
+  FR: 2002,
+  DE: 2002,
+  IE: 2002,
+  IT: 2002,
+  LU: 2002,
+  NL: 2002,
+  PT: 2002,
+  ES: 2002,
+  GR: 2002,
+  SI: 2007,
+  CY: 2008,
+  MT: 2008,
+  SK: 2009,
+  EE: 2011,
+  LV: 2014,
+  LT: 2015,
+  HR: 2023,
+  BG: 2026,
+  MC: 2002,
+  SM: 2002,
+  AD: 2002,
+  ME: 2002,
+  XK: 2002,
+};

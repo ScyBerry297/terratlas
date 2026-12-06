@@ -1,0 +1,155 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "IL",
+  "name": "Israel",
+  "streetView": "official",
+  "tells": [
+    "Hebrew, Arabic and English on road signs",
+    "**Yellow edge lines**, white centre lines",
+    "Plates: **yellow** with black numbers and a blue IL strip",
+    "Kerbs painted red-white (no stopping) or blue-white (paid parking)",
+    "Dry hills, pines, stone-clad buildings"
+  ],
+  "language": {
+    "summary": "Hebrew and Arabic; English everywhere on signs.",
+    "sample": "רחוב הרצל · ירושלים · Jerusalem",
+    "letters": [
+      "א",
+      "ש",
+      "ר",
+      "ם"
+    ],
+    "notes": [
+      "Square letters that do not join, written right to left",
+      "Trilingual signs: Hebrew, Arabic, English"
+    ]
+  },
+  "people": [
+    "Synagogues, Orthodox Jewish dress",
+    "Solar water heaters on every roof",
+    "Jerusalem stone façades"
+  ],
+  "environment": [
+    "Mediterranean north, Negev desert in the south",
+    "The Dead Sea depression"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "plate": {
+      "front": "y",
+      "euStrip": "IL",
+      "text": "123-45-678"
+    },
+    "notes": [
+      "Painted kerbs: red-white and blue-white"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3; the car has a long antenna and black rear"
+  ],
+  "confusedWith": [
+    {
+      "code": "PS",
+      "how": "Palestinian plates are white with green numbers"
+    },
+    {
+      "code": "JO",
+      "how": "Jordan: Arabic only, white plates"
+    },
+    {
+      "code": "LB",
+      "how": "Lebanon: Arabic and French"
+    }
+  ],
+  "history": [
+    {
+      "year": 1917,
+      "event": "Balfour Declaration"
+    },
+    {
+      "year": 1948,
+      "event": "State of Israel founded; war",
+      "tag": "War"
+    },
+    {
+      "year": 1967,
+      "event": "Six-Day War",
+      "tag": "War"
+    },
+    {
+      "year": 1973,
+      "event": "Yom Kippur War",
+      "tag": "War"
+    },
+    {
+      "year": 1979,
+      "event": "Peace treaty with Egypt"
+    },
+    {
+      "year": 1993,
+      "event": "Oslo Accords"
+    },
+    {
+      "year": 2023,
+      "event": "Hamas attack and war in Gaza",
+      "tag": "War"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Jerusalem",
+      "center": [
+        31.77,
+        35.21
+      ],
+      "clues": [
+        "Limestone buildings, Old City"
+      ]
+    },
+    {
+      "name": "Tel Aviv",
+      "center": [
+        32.08,
+        34.78
+      ],
+      "clues": [
+        "White Bauhaus blocks, beaches"
+      ]
+    },
+    {
+      "name": "Haifa & Galilee",
+      "center": [
+        32.8,
+        35
+      ],
+      "clues": [
+        "Green hills, Arab towns"
+      ]
+    },
+    {
+      "name": "Negev & Eilat",
+      "center": [
+        30.6,
+        34.8
+      ],
+      "clues": [
+        "Desert, kibbutzim"
+      ]
+    },
+    {
+      "name": "Dead Sea",
+      "center": [
+        31.5,
+        35.4
+      ],
+      "clues": [
+        "Lowest point on Earth, salt flats"
+      ]
+    }
+  ]
+}

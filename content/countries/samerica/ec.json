@@ -1,0 +1,142 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "EC",
+  "name": "Ecuador",
+  "streetView": "official",
+  "tells": [
+    "Spanish; yellow centre lines",
+    "Small round bollards with two red rings",
+    "Concrete roads and **double guardrails**",
+    "Andes, volcanoes, coastal banana plantations",
+    "On the equator: the sun is nearly overhead"
+  ],
+  "language": {
+    "summary": "Spanish; Kichwa.",
+    "sample": "Quito · Tienda · Avenida · PARE"
+  },
+  "people": [
+    "Indigenous markets (Otavalo), bananas, cacao"
+  ],
+  "environment": [
+    "Andes with volcanoes, coastal lowlands, Amazon"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "rings",
+        "body": "w",
+        "accent": "r",
+        "reflectorShape": "none",
+        "rounded": true,
+        "ringPositions": [
+          40,
+          60
+        ],
+        "ringHeight": 8,
+        "label": "Two red rings"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "stopSign": "PARE"
+  },
+  "coverageNotes": [
+    "Gen 3: one white car with a stubby antenna; some lower-quality newer imagery"
+  ],
+  "confusedWith": [
+    {
+      "code": "CO",
+      "how": "Colombia: yellow plates"
+    },
+    {
+      "code": "PE",
+      "how": "Peru: coastal desert"
+    }
+  ],
+  "history": [
+    {
+      "year": 1822,
+      "event": "Independence (Gran Colombia)"
+    },
+    {
+      "year": 1830,
+      "event": "Ecuador separates"
+    },
+    {
+      "year": 1941,
+      "event": "War with Peru",
+      "tag": "War"
+    },
+    {
+      "year": 2000,
+      "event": "Adopts the US dollar"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Quito",
+      "center": [
+        -0.18,
+        -78.47
+      ],
+      "clues": [
+        "Long Andean capital"
+      ]
+    },
+    {
+      "name": "Guayaquil",
+      "center": [
+        -2.19,
+        -79.89
+      ],
+      "clues": [
+        "Hot port city"
+      ]
+    },
+    {
+      "name": "Cuenca",
+      "center": [
+        -2.9,
+        -79
+      ],
+      "clues": [
+        "Colonial highland town"
+      ]
+    },
+    {
+      "name": "Coast (Manabí)",
+      "center": [
+        -1,
+        -80.5
+      ],
+      "clues": [
+        "Bananas, beaches"
+      ]
+    },
+    {
+      "name": "Amazon (Tena)",
+      "center": [
+        -1,
+        -77.8
+      ],
+      "clues": [
+        "Rainforest"
+      ]
+    },
+    {
+      "name": "Galápagos",
+      "center": [
+        -0.74,
+        -90.31
+      ],
+      "clues": [
+        "Trekker coverage"
+      ]
+    }
+  ]
+}

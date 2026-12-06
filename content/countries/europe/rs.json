@@ -1,0 +1,166 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "RS",
+  "name": "Serbia",
+  "streetView": "official",
+  "tells": [
+    "Serbian **Cyrillic** (ђ ћ џ ј) and Latin (č ć đ)",
+    "Bollards: red reflector strip set **off-centre**, closest to the road",
+    "Yellow-background warning signs",
+    "Plates: white with blue strip **SRB** and a two-headed eagle",
+    "Flat Vojvodina plains in the north, hills in the south"
+  ],
+  "language": {
+    "summary": "Serbian (both scripts); Hungarian and others in Vojvodina.",
+    "sample": "Улица Краља Петра · Продавница · Апотека",
+    "letters": [
+      "ђ",
+      "ћ",
+      "џ",
+      "ј",
+      "љ",
+      "њ"
+    ],
+    "notes": [
+      "Cyrillic on official signs, Latin common in shops",
+      "Hungarian names in northern Vojvodina"
+    ]
+  },
+  "people": [
+    "Orthodox churches and monasteries",
+    "Kafanas, grills; old Yugos and Zastavas"
+  ],
+  "environment": [
+    "Pannonian plain in the north; Šumadija hills; mountains in the south-west"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "cap",
+        "body": "w",
+        "accent": "k",
+        "reflector": "r",
+        "reflectorShape": "side",
+        "label": "Off-centre red strip"
+      }
+    ],
+    "warningSign": "triangle-yellow-red",
+    "plate": {
+      "front": "w",
+      "euStrip": "SRB",
+      "text": "BG 123-AB"
+    }
+  },
+  "coverageNotes": [
+    "Big refresh together with Albania, Montenegro and North Macedonia"
+  ],
+  "confusedWith": [
+    {
+      "code": "BG",
+      "how": "Bulgarian has ъ"
+    },
+    {
+      "code": "MK",
+      "how": "Macedonian has ѓ ќ"
+    },
+    {
+      "code": "HR",
+      "how": "Croatia: Latin only"
+    }
+  ],
+  "history": [
+    {
+      "year": 1389,
+      "event": "Battle of Kosovo"
+    },
+    {
+      "year": 1878,
+      "event": "Independence"
+    },
+    {
+      "year": 1914,
+      "event": "Austria-Hungary attacks: WWI begins",
+      "tag": "War"
+    },
+    {
+      "year": 1918,
+      "event": "Kingdom of Serbs, Croats and Slovenes"
+    },
+    {
+      "year": 1999,
+      "event": "NATO bombing"
+    },
+    {
+      "year": 2006,
+      "event": "Montenegro separates"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Belgrade",
+      "center": [
+        44.82,
+        20.46
+      ],
+      "clues": [
+        "Capital at the Danube–Sava confluence"
+      ]
+    },
+    {
+      "name": "Novi Sad & Vojvodina",
+      "center": [
+        45.25,
+        19.84
+      ],
+      "clues": [
+        "Flat fields, Hungarian names"
+      ]
+    },
+    {
+      "name": "Niš & south",
+      "center": [
+        43.32,
+        21.9
+      ],
+      "clues": [
+        "Hills and orchards"
+      ]
+    },
+    {
+      "name": "Šumadija",
+      "center": [
+        44,
+        20.9
+      ],
+      "clues": [
+        "Rolling farmland"
+      ]
+    },
+    {
+      "name": "Zlatibor & west",
+      "center": [
+        43.73,
+        19.7
+      ],
+      "clues": [
+        "Mountains, wooden cabins"
+      ]
+    },
+    {
+      "name": "Eastern Serbia",
+      "center": [
+        44,
+        22.3
+      ],
+      "clues": [
+        "Danube gorges, villages"
+      ]
+    }
+  ]
+}

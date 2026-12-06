@@ -1,0 +1,172 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "KE",
+  "name": "Kenya",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; **yellow centre lines** on main roads",
+    "Google car with a **snorkel** (newer) — often a Toyota follow car",
+    "Swahili and English; matatus with graffiti; Safaricom green and M-Pesa signs",
+    "Red soil and acacia savanna; tea and eucalyptus in the highlands",
+    "Plates: white front, **yellow rear** (K…)"
+  ],
+  "language": {
+    "summary": "Swahili and English.",
+    "sample": "Karibu · Duka · Hoteli · Barabara",
+    "notes": [
+      "“Hoteli” = small restaurant",
+      "Swahili “wa”, “ya”, “ku-”"
+    ]
+  },
+  "people": [
+    "Churches and mosques; Maasai red shukas",
+    "Boda-boda motorbikes, matatus"
+  ],
+  "environment": [
+    "Highlands (cool, green), Rift Valley, dry north, coastal palms",
+    "The equator crosses the country"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      },
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "stripes",
+        "body": "w",
+        "accent": "k",
+        "reflectorShape": "none",
+        "stripeCount": 8,
+        "label": "Black-and-white striped (cities)"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "rear": "y",
+      "text": "KDA 123A"
+    },
+    "notes": [
+      "Kilometre markers",
+      "Speed bumps before every town"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4: newer snorkel car, older mirror car; Toyota follow car in most areas"
+  ],
+  "confusedWith": [
+    {
+      "code": "UG",
+      "how": "Uganda: carless or bull-bar car, few lines"
+    },
+    {
+      "code": "TZ",
+      "how": "Tanzania: little coverage"
+    },
+    {
+      "code": "ZA",
+      "how": "South Africa: yellow edge lines instead"
+    }
+  ],
+  "history": [
+    {
+      "year": 1895,
+      "event": "British East Africa Protectorate"
+    },
+    {
+      "year": 1952,
+      "event": "Mau Mau uprising (to 1960)",
+      "tag": "War"
+    },
+    {
+      "year": 1963,
+      "event": "Independence"
+    },
+    {
+      "year": 2007,
+      "event": "Post-election violence"
+    },
+    {
+      "year": 2010,
+      "event": "New constitution"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Nairobi",
+      "center": [
+        -1.29,
+        36.82
+      ],
+      "clues": [
+        "Capital, matatus, skyscrapers"
+      ]
+    },
+    {
+      "name": "Central highlands",
+      "center": [
+        -0.42,
+        36.95
+      ],
+      "clues": [
+        "Mount Kenya, tea, coffee"
+      ]
+    },
+    {
+      "name": "Rift Valley",
+      "center": [
+        -0.3,
+        36.07
+      ],
+      "clues": [
+        "Nakuru, lakes, escarpments"
+      ]
+    },
+    {
+      "name": "Western (Kisumu)",
+      "center": [
+        -0.1,
+        34.75
+      ],
+      "clues": [
+        "Lake Victoria, sugar cane"
+      ]
+    },
+    {
+      "name": "Coast (Mombasa)",
+      "center": [
+        -4.04,
+        39.67
+      ],
+      "clues": [
+        "Palms, Swahili architecture, mosques"
+      ]
+    },
+    {
+      "name": "North (Isiolo)",
+      "center": [
+        0.35,
+        37.58
+      ],
+      "clues": [
+        "Dry, nomadic pastoralists"
+      ]
+    },
+    {
+      "name": "Tsavo",
+      "center": [
+        -3,
+        38.5
+      ],
+      "clues": [
+        "Red dust, Mombasa road"
+      ]
+    }
+  ]
+}

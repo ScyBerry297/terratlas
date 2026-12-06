@@ -1,0 +1,189 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "AR",
+  "name": "Argentina",
+  "streetView": "official",
+  "tells": [
+    "Spanish; **PARE** stop signs",
+    "Lines: white dashes where passing is allowed, **yellow** where it is not",
+    "Concrete **A-frame** poles (two legs joined at the top)",
+    "Mercosur plates (white with blue band) since 2016",
+    "Black Google car across the country"
+  ],
+  "language": {
+    "summary": "Spanish (rioplatense).",
+    "sample": "Avenida Corrientes · Ruta Nacional 3 · Kiosco · PARE",
+    "notes": [
+      "“Ruta Nacional” and provincial route shields",
+      "“Kiosco”, “Gomería” (tyre shop), “Despensa”"
+    ]
+  },
+  "people": [
+    "Gauchos, asado grills, mate gourds",
+    "Peugeot, Fiat, Renault cars; Ford Falcons in old photos"
+  ],
+  "environment": [
+    "Pampas grassland, Patagonian steppe, Andes, subtropical north-east"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w",
+        "label": "Passing allowed"
+      },
+      {
+        "centre": "yyd",
+        "edge": "w",
+        "label": "One side may pass"
+      },
+      {
+        "centre": "yy",
+        "edge": "w",
+        "label": "No passing"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "shape": "A",
+        "label": "A-frame concrete"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "stopSign": "PARE",
+    "plate": {
+      "front": "w",
+      "text": "AB 123 CD",
+      "label": "Mercosur"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "UY",
+      "how": "Uruguay: white-painted poles, yellow-framed centre"
+    },
+    {
+      "code": "CL",
+      "how": "Chile: white centre lines"
+    },
+    {
+      "code": "BR",
+      "how": "Brazil: Portuguese"
+    }
+  ],
+  "history": [
+    {
+      "year": 1816,
+      "event": "Independence"
+    },
+    {
+      "year": 1880,
+      "event": "Mass European immigration begins"
+    },
+    {
+      "year": 1946,
+      "event": "Perón elected"
+    },
+    {
+      "year": 1976,
+      "event": "Military dictatorship (to 1983)"
+    },
+    {
+      "year": 1982,
+      "event": "Falklands War",
+      "tag": "War"
+    },
+    {
+      "year": 2001,
+      "event": "Economic collapse"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Buenos Aires",
+      "center": [
+        -34.6,
+        -58.38
+      ],
+      "clues": [
+        "European-style avenues"
+      ]
+    },
+    {
+      "name": "Pampas",
+      "center": [
+        -35.5,
+        -61
+      ],
+      "span": 4,
+      "clues": [
+        "Flat farmland, eucalyptus windbreaks"
+      ]
+    },
+    {
+      "name": "Córdoba",
+      "center": [
+        -31.42,
+        -64.18
+      ],
+      "clues": [
+        "Low sierras"
+      ]
+    },
+    {
+      "name": "Mendoza",
+      "center": [
+        -32.89,
+        -68.84
+      ],
+      "clues": [
+        "Vineyards under the Andes"
+      ]
+    },
+    {
+      "name": "North-west (Salta, Jujuy)",
+      "center": [
+        -24.8,
+        -65.4
+      ],
+      "clues": [
+        "Colourful mountains, adobe"
+      ]
+    },
+    {
+      "name": "Misiones",
+      "center": [
+        -27.4,
+        -55
+      ],
+      "clues": [
+        "Red soil, Iguazú"
+      ]
+    },
+    {
+      "name": "Patagonia",
+      "center": [
+        -45,
+        -69
+      ],
+      "span": 5,
+      "clues": [
+        "Windswept steppe, sheep"
+      ]
+    },
+    {
+      "name": "Tierra del Fuego",
+      "center": [
+        -54.8,
+        -68.3
+      ],
+      "clues": [
+        "Ushuaia, mountains"
+      ]
+    }
+  ]
+}

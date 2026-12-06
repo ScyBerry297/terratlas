@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Terratlas</title>
+  <meta name="description" content="Terratlas — Travel to Unravel. An interactive atlas for learning to recognise any country from the roadside: scripts, road lines, bollards, poles, signs, plates, climate, culture and history.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Barlow for the interface; Noto families render every script in the guides. -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Barlow+Semi+Condensed:wght@600;700&family=Noto+Sans:wght@500&family=Noto+Sans+Arabic:wght@500&family=Noto+Sans+Hebrew:wght@500&family=Noto+Sans+Thai:wght@500&family=Noto+Sans+Lao:wght@500&family=Noto+Sans+Khmer:wght@500&family=Noto+Sans+Myanmar:wght@500&family=Noto+Sans+Devanagari:wght@500&family=Noto+Sans+Bengali:wght@500&family=Noto+Sans+Gurmukhi:wght@500&family=Noto+Sans+Gujarati:wght@500&family=Noto+Sans+Tamil:wght@500&family=Noto+Sans+Telugu:wght@500&family=Noto+Sans+Kannada:wght@500&family=Noto+Sans+Malayalam:wght@500&family=Noto+Sans+Oriya:wght@500&family=Noto+Sans+Sinhala:wght@500&family=Noto+Sans+Georgian:wght@500&family=Noto+Sans+Armenian:wght@500&family=Noto+Sans+Ethiopic:wght@500&family=Noto+Sans+Thaana:wght@500&family=Noto+Serif+Tibetan:wght@500&family=Noto+Sans+JP:wght@500&family=Noto+Sans+KR:wght@500&family=Noto+Sans+SC:wght@500&family=Noto+Sans+TC:wght@500&family=Noto+Sans+Mongolian&display=swap">
+  <!-- build:css -->
+  <link rel="stylesheet" href="styles/index.css">
+  <!-- /build:css -->
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img class="logo" src="assets/logo.png" width="46" height="46" alt="Terratlas logo">
+      <div><h1>Terratlas</h1><small>Travel to Unravel</small></div>
+    </div>
+    <div class="srch">
+      <input id="q" type="search" placeholder="Jump to a country…" autocomplete="off" aria-label="Search countries">
+      <div class="sugg" id="sugg" role="listbox"></div>
+    </div>
+  </header>
+
+  <main class="app">
+    <section class="mapcol" aria-label="World map">
+      <svg id="map" role="img" aria-label="Interactive world map"></svg>
+      <div class="loading" id="loading">Loading map…</div>
+      <div class="lens" id="lens"></div>
+      <div class="legend" id="legend" tabindex="0"></div>
+      <div class="zbtn">
+        <button id="zin" aria-label="Zoom in">+</button>
+        <button id="zout" aria-label="Zoom out">−</button>
+        <button id="zreset" aria-label="Reset the view" style="font-size:15px">⤢</button>
+      </div>
+      <div class="tip" id="tip"></div>
+    </section>
+
+    <section class="panel" id="panel" aria-live="polite">
+      <div class="crumbs"><span>World</span></div>
+      <h2 style="font-size:40px">Terratlas</h2>
+      <p class="lead">Loading the field guide…</p>
+      <noscript><p>Terratlas needs JavaScript to draw the map and guides.</p></noscript>
+    </section>
+  </main>
+
+  <!-- Libraries (global d3 and topojson), then the app. npm run build swaps the marked blocks for bundled files. -->
+  <script src="vendor/d3.min.js"></script>
+  <script src="vendor/topojson-client.min.js"></script>
+  <!-- build:app -->
+  <script type="module" src="src/main.js"></script>
+  <!-- /build:app -->
+</body>
+</html>

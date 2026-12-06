@@ -1,0 +1,14 @@
+/*
+ * Terratlas styles. Each file covers one part of the interface.
+ * In development the browser follows these imports; `npm run build` bundles them into one file.
+ */
+@import url('tokens.css');
+@import url('base.css');
+@import url('header.css');
+@import url('map.css');
+@import url('panel.css');
+@import url('components.css');
+@import url('figures.css');
+@import url('photos.css');
+@import url('quiz.css');
+@import url('responsive.css');

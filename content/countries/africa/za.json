@@ -1,0 +1,184 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "ZA",
+  "name": "South Africa",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; **yellow edge lines**",
+    "English and Afrikaans signs (“Straat”, “Weg”), plus Zulu and Xhosa names",
+    "Minibus taxis, township shacks, razor wire and electric fences",
+    "Plates vary by province (white or yellow)",
+    "Wooden poles; Cape Dutch gables in the Western Cape"
+  ],
+  "language": {
+    "summary": "Eleven official languages, including English, Afrikaans, isiZulu, isiXhosa and Sesotho.",
+    "sample": "Hoofstraat · Kerk Straat · Sawubona",
+    "notes": [
+      "Afrikaans: “straat”, “weg”, “winkel”, “kerk”",
+      "Zulu and Xhosa: “hl”, “kw”, “-ini”"
+    ]
+  },
+  "people": [
+    "Spaza shops, braais, rugby and cricket"
+  ],
+  "environment": [
+    "Highveld grassland, Karoo semi-desert, Mediterranean Cape, subtropical KwaZulu-Natal"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      },
+      {
+        "centre": "ww",
+        "edge": "y"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "text": "CA 123-456",
+      "label": "Western Cape example"
+    }
+  },
+  "coverageNotes": [
+    "Gen 2, 3 and 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "BW",
+      "how": "Botswana: Setswana, flatter"
+    },
+    {
+      "code": "NA",
+      "how": "Namibia: emptier"
+    },
+    {
+      "code": "LS",
+      "how": "Lesotho: mountains"
+    }
+  ],
+  "history": [
+    {
+      "year": 1652,
+      "event": "Dutch at the Cape"
+    },
+    {
+      "year": 1899,
+      "event": "Anglo-Boer War (to 1902)",
+      "tag": "War"
+    },
+    {
+      "year": 1910,
+      "event": "Union of South Africa"
+    },
+    {
+      "year": 1948,
+      "event": "Apartheid"
+    },
+    {
+      "year": 1990,
+      "event": "Mandela freed"
+    },
+    {
+      "year": 1994,
+      "event": "First democratic election"
+    },
+    {
+      "year": 1995,
+      "event": "Rugby World Cup"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Johannesburg & Gauteng",
+      "center": [
+        -26.2,
+        28.04
+      ],
+      "clues": [
+        "Mine dumps, highways, townships"
+      ]
+    },
+    {
+      "name": "Cape Town",
+      "center": [
+        -33.92,
+        18.42
+      ],
+      "clues": [
+        "Table Mountain"
+      ]
+    },
+    {
+      "name": "Winelands",
+      "center": [
+        -33.9,
+        19
+      ],
+      "clues": [
+        "Cape Dutch farms, vineyards"
+      ]
+    },
+    {
+      "name": "Garden Route",
+      "center": [
+        -34,
+        22.5
+      ],
+      "clues": [
+        "Coastal forest"
+      ]
+    },
+    {
+      "name": "KwaZulu-Natal",
+      "center": [
+        -29.86,
+        31.03
+      ],
+      "clues": [
+        "Durban, sugar cane, Zulu"
+      ]
+    },
+    {
+      "name": "Eastern Cape",
+      "center": [
+        -32.5,
+        27.5
+      ],
+      "clues": [
+        "Rondavels on green hills"
+      ]
+    },
+    {
+      "name": "Limpopo & Kruger",
+      "center": [
+        -23.9,
+        30
+      ],
+      "clues": [
+        "Bushveld"
+      ]
+    },
+    {
+      "name": "Karoo",
+      "center": [
+        -32.3,
+        22.6
+      ],
+      "clues": [
+        "Semi-desert, windmills"
+      ]
+    },
+    {
+      "name": "Northern Cape",
+      "center": [
+        -28.7,
+        24
+      ],
+      "clues": [
+        "Kimberley, very dry"
+      ]
+    }
+  ]
+}

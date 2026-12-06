@@ -1,0 +1,125 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "LU",
+  "name": "Luxembourg",
+  "streetView": "official",
+  "tells": [
+    "**Yellow plates** with EU strip **L**",
+    "French road signs, Luxembourgish and German names",
+    "Black-and-white bollard with a white rectangle; two dots on the back",
+    "Rolling green hills, forests, castles"
+  ],
+  "language": {
+    "summary": "Luxembourgish, French and German.",
+    "sample": "Rue de la Gare · Stroossen · Apdikt",
+    "letters": [
+      "ë",
+      "é"
+    ],
+    "notes": [
+      "Road signs are in French; Luxembourgish appears with ë"
+    ]
+  },
+  "people": [
+    "Banks and glass offices in the capital; many cross-border workers"
+  ],
+  "environment": [
+    "Ardennes forest in the north, Moselle vineyards in the east"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "w",
+        "back": {
+          "style": "band",
+          "reflectorShape": "dots"
+        },
+        "label": "White rectangle, two dots behind"
+      }
+    ],
+    "plate": {
+      "front": "y",
+      "euStrip": "L",
+      "text": "AB 1234"
+    }
+  },
+  "coverageNotes": [
+    "Fully covered"
+  ],
+  "confusedWith": [
+    {
+      "code": "NL",
+      "how": "Dutch plates are also yellow — but Dutch land is flat, with red cycle paths"
+    },
+    {
+      "code": "BE",
+      "how": "Belgian plates have red text"
+    }
+  ],
+  "history": [
+    {
+      "year": 1839,
+      "event": "Independence, losing land to Belgium"
+    },
+    {
+      "year": 1867,
+      "event": "Declared neutral"
+    },
+    {
+      "year": 1940,
+      "event": "German occupation",
+      "tag": "War"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Luxembourg City",
+      "center": [
+        49.61,
+        6.13
+      ],
+      "clues": [
+        "Gorges, fortress, EU buildings"
+      ]
+    },
+    {
+      "name": "Ösling (north)",
+      "center": [
+        50,
+        6
+      ],
+      "clues": [
+        "Ardennes forest and hills"
+      ]
+    },
+    {
+      "name": "Moselle",
+      "center": [
+        49.55,
+        6.37
+      ],
+      "clues": [
+        "Vineyards on the German border"
+      ]
+    },
+    {
+      "name": "Minett (south)",
+      "center": [
+        49.5,
+        5.98
+      ],
+      "clues": [
+        "Old iron-mining towns, red earth"
+      ]
+    }
+  ]
+}

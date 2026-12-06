@@ -1,0 +1,218 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "ES",
+  "name": "Spain",
+  "streetView": "official",
+  "tells": [
+    "Spanish **ñ**; Catalan, Basque or Galician co-official on signs",
+    "Bollards: white with a **slanted black band** and a **yellow** reflector",
+    "Plates: white, EU strip **E**, format 1234 BCD",
+    "Dry plains, olive groves, white villages, red earth",
+    "Blue motorway signs; Osborne bull silhouettes on hills"
+  ],
+  "language": {
+    "summary": "Spanish; Catalan, Basque and Galician regionally.",
+    "sample": "Calle Mayor · Farmacia · Ayuntamiento · Carrer",
+    "letters": [
+      "ñ",
+      "á",
+      "é",
+      "í",
+      "ó",
+      "ú"
+    ],
+    "notes": [
+      "Catalan: “carrer”, l·l (Catalonia, Valencia, Balearics)",
+      "Basque: lots of x, tx, tz, k (“kalea”)",
+      "Galician: “rúa”, looks like Portuguese"
+    ]
+  },
+  "people": [
+    "Plaza mayor, churches, bars with tapas",
+    "White villages in Andalusia; hórreos (granaries) in Galicia and Asturias"
+  ],
+  "environment": [
+    "Meseta plateau: wheat and dry plains",
+    "Green Atlantic north; Mediterranean east coast with oranges",
+    "Canary Islands: volcanic"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "y",
+        "diagonalBand": true,
+        "label": "Slanted black band, yellow reflector"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "E",
+      "text": "1234 BCD"
+    }
+  },
+  "coverageNotes": [
+    "Gen 2, 3 and 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "PT",
+      "how": "Portugal: ã õ, ladder poles"
+    },
+    {
+      "code": "FR",
+      "how": "France: red-orange reflectors, AB-123-CD plates"
+    },
+    {
+      "code": "CL",
+      "how": "Chile has Spanish-style bollards too — but is in the southern hemisphere"
+    }
+  ],
+  "history": [
+    {
+      "year": 1492,
+      "event": "Reconquista ends; Columbus sails"
+    },
+    {
+      "year": 1898,
+      "event": "Loses Cuba, Puerto Rico and the Philippines"
+    },
+    {
+      "year": 1936,
+      "event": "Civil War (to 1939)",
+      "tag": "War"
+    },
+    {
+      "year": 1939,
+      "event": "Franco dictatorship"
+    },
+    {
+      "year": 1975,
+      "event": "Franco dies; democracy restored"
+    },
+    {
+      "year": 1992,
+      "event": "Seville Expo"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Madrid",
+      "center": [
+        40.42,
+        -3.7
+      ],
+      "clues": [
+        "Capital on the dry plateau"
+      ]
+    },
+    {
+      "name": "Catalonia",
+      "center": [
+        41.6,
+        1.8
+      ],
+      "clues": [
+        "Catalan signs, Barcelona, Pyrenees"
+      ]
+    },
+    {
+      "name": "Basque Country",
+      "center": [
+        43.1,
+        -2.6
+      ],
+      "clues": [
+        "Green hills, Basque names"
+      ]
+    },
+    {
+      "name": "Galicia",
+      "center": [
+        42.8,
+        -8
+      ],
+      "clues": [
+        "Granite, eucalyptus, rain, hórreos"
+      ]
+    },
+    {
+      "name": "Andalusia",
+      "center": [
+        37.4,
+        -5
+      ],
+      "clues": [
+        "White villages, olives, heat"
+      ]
+    },
+    {
+      "name": "Castile",
+      "center": [
+        41.6,
+        -4.7
+      ],
+      "clues": [
+        "Vast wheat plains, castles"
+      ]
+    },
+    {
+      "name": "Valencia",
+      "center": [
+        39.47,
+        -0.38
+      ],
+      "clues": [
+        "Orange groves, Valencian signs"
+      ]
+    },
+    {
+      "name": "Asturias & Cantabria",
+      "center": [
+        43.3,
+        -5.5
+      ],
+      "clues": [
+        "Mountains meeting the sea"
+      ]
+    },
+    {
+      "name": "Extremadura",
+      "center": [
+        39.2,
+        -6.3
+      ],
+      "clues": [
+        "Dehesa oak pasture"
+      ]
+    },
+    {
+      "name": "Balearics",
+      "center": [
+        39.6,
+        2.9
+      ],
+      "clues": [
+        "Mallorca and Ibiza, Catalan"
+      ]
+    },
+    {
+      "name": "Canary Islands",
+      "center": [
+        28.3,
+        -16.5
+      ],
+      "clues": [
+        "Volcanic islands off Africa"
+      ]
+    }
+  ]
+}

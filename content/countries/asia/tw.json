@@ -1,0 +1,161 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "TW",
+  "name": "Taiwan",
+  "streetView": "official",
+  "tells": [
+    "Traditional Chinese characters, often with pinyin",
+    "Drives on the **right**; scooters everywhere",
+    "**Yellow centre lines**; red kerb lines mean no parking",
+    "Poles with **yellow-black** stripes",
+    "Bollards: thin posts with round reflectors on top"
+  ],
+  "language": {
+    "summary": "Mandarin (Traditional Chinese); Taiwanese Hokkien.",
+    "sample": "臺北市 · 中山路 · 便利商店",
+    "letters": [
+      "臺",
+      "灣",
+      "路",
+      "街"
+    ]
+  },
+  "people": [
+    "Temples with dragons; 7-Eleven and FamilyMart",
+    "Night markets"
+  ],
+  "environment": [
+    "Steep central mountains; flat west coast plains"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      },
+      {
+        "centre": "yy",
+        "edge": "r",
+        "label": "No-parking red edge"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "disc",
+        "body": "w",
+        "accent": "w",
+        "reflector": "o",
+        "label": "Round reflector on a slim pole"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "marker": "stripe",
+        "label": "Yellow-black striped guard"
+      }
+    ],
+    "stopSign": "停"
+  },
+  "coverageNotes": [
+    "Gen 2, 3 and 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "HK",
+      "how": "Hong Kong drives on the left"
+    },
+    {
+      "code": "KR",
+      "how": "Korea: Hangul"
+    },
+    {
+      "code": "JP",
+      "how": "Japan: kana mixed in"
+    }
+  ],
+  "history": [
+    {
+      "year": 1683,
+      "event": "Qing rule"
+    },
+    {
+      "year": 1895,
+      "event": "Japanese rule (to 1945)"
+    },
+    {
+      "year": 1949,
+      "event": "ROC government retreats to Taiwan"
+    },
+    {
+      "year": 1987,
+      "event": "Martial law lifted"
+    },
+    {
+      "year": 1996,
+      "event": "First direct presidential election"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Taipei",
+      "center": [
+        25.03,
+        121.56
+      ],
+      "clues": [
+        "Dense city, scooters, Taipei 101"
+      ]
+    },
+    {
+      "name": "Taichung",
+      "center": [
+        24.15,
+        120.67
+      ],
+      "clues": [
+        "Central west plains"
+      ]
+    },
+    {
+      "name": "Tainan",
+      "center": [
+        22.99,
+        120.21
+      ],
+      "clues": [
+        "Old capital, temples"
+      ]
+    },
+    {
+      "name": "Kaohsiung",
+      "center": [
+        22.63,
+        120.3
+      ],
+      "clues": [
+        "Southern port"
+      ]
+    },
+    {
+      "name": "Hualien & east coast",
+      "center": [
+        23.98,
+        121.6
+      ],
+      "clues": [
+        "Mountains meet the sea"
+      ]
+    },
+    {
+      "name": "Central mountains",
+      "center": [
+        23.8,
+        121
+      ],
+      "clues": [
+        "Alpine roads, tea"
+      ]
+    }
+  ]
+}

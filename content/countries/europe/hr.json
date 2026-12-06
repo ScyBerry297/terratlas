@@ -1,0 +1,189 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "HR",
+  "name": "Croatia",
+  "streetView": "official",
+  "tells": [
+    "Plates: white with the **red-and-white chequerboard** crest in the middle",
+    "Latin with **č ć đ š ž**; “ulica”, “trgovina”, “pekara”",
+    "Bollards: white, black band, **red** reflector front, white back",
+    "Limestone coast, pines and islands; tourist “sobe/apartmani” signs",
+    "Motorway signs are **green**"
+  ],
+  "language": {
+    "summary": "Croatian; Italian is co-official in parts of Istria.",
+    "sample": "Ulica · Trgovina · Pekara · Ljekarna",
+    "letters": [
+      "č",
+      "ć",
+      "đ",
+      "š",
+      "ž",
+      "lj",
+      "nj"
+    ],
+    "notes": [
+      "ć and đ separate Croatian from Slovene",
+      "Croatian uses “ije” where Serbian uses “e” (mlijeko / mleko)",
+      "Italian bilingual signs in Istria"
+    ]
+  },
+  "people": [
+    "Catholic churches with tall bell towers",
+    "Stone houses with terracotta roofs on the coast",
+    "Konzum and Tommy supermarkets"
+  ],
+  "environment": [
+    "Dalmatian coast: bare limestone, pines, olives, dry summers",
+    "Flat Slavonian farmland in the east; mountain forests in Gorski kotar",
+    "Plitvice lakes"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "r",
+        "back": {
+          "style": "band",
+          "reflector": "w"
+        },
+        "label": "Red reflector front, white back"
+      }
+    ],
+    "warningSign": "triangle-yellow-red",
+    "directionSigns": [
+      {
+        "background": "g",
+        "foreground": "w",
+        "text": "Zagreb 45",
+        "label": "Motorways: green"
+      },
+      {
+        "background": "b",
+        "foreground": "w",
+        "text": "Split 120",
+        "label": "Other roads: blue"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "HR",
+      "text": "ZG 123-AB"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4, including many islands"
+  ],
+  "confusedWith": [
+    {
+      "code": "SI",
+      "how": "Slovene has no ć or đ"
+    },
+    {
+      "code": "RS",
+      "how": "Serbian often uses Cyrillic; Serbian plates show an eagle"
+    },
+    {
+      "code": "BA",
+      "how": "Bosnian plates use BIH and mixed scripts"
+    }
+  ],
+  "history": [
+    {
+      "year": 1102,
+      "event": "Personal union with Hungary"
+    },
+    {
+      "year": 1918,
+      "event": "Kingdom of Serbs, Croats and Slovenes"
+    },
+    {
+      "year": 1941,
+      "event": "Axis puppet state",
+      "tag": "War"
+    },
+    {
+      "year": 1945,
+      "event": "Socialist Yugoslavia"
+    },
+    {
+      "year": 1991,
+      "event": "Independence; war to 1995",
+      "tag": "War"
+    },
+    {
+      "year": 2023,
+      "event": "Joins Schengen"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Zagreb",
+      "center": [
+        45.81,
+        15.98
+      ],
+      "clues": [
+        "Capital with Austro-Hungarian buildings and blue trams"
+      ]
+    },
+    {
+      "name": "Istria",
+      "center": [
+        45.24,
+        13.94
+      ],
+      "clues": [
+        "Italian bilingual signs, hill towns, red soil"
+      ]
+    },
+    {
+      "name": "Dalmatia (Split)",
+      "center": [
+        43.51,
+        16.44
+      ],
+      "clues": [
+        "Limestone coast, islands, pines"
+      ]
+    },
+    {
+      "name": "Dubrovnik",
+      "center": [
+        42.65,
+        18.09
+      ],
+      "clues": [
+        "Southern tip and walled city"
+      ]
+    },
+    {
+      "name": "Slavonia",
+      "center": [
+        45.55,
+        18.69
+      ],
+      "clues": [
+        "Flat fields along the Danube; Osijek"
+      ]
+    },
+    {
+      "name": "Lika & Gorski kotar",
+      "center": [
+        44.85,
+        15.5
+      ],
+      "clues": [
+        "Highland forest, Plitvice lakes"
+      ]
+    }
+  ]
+}

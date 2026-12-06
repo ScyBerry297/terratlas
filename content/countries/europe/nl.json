@@ -1,0 +1,196 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "NL",
+  "name": "Netherlands",
+  "streetView": "official",
+  "tells": [
+    "**Yellow plates** with EU strip **NL**",
+    "Red cycle paths and flat land with canals and dykes",
+    "Double centre line filled with **green** on 100 km/h roads",
+    "Bollards: white with a red reflector",
+    "Small green hectometre signs every 100 m"
+  ],
+  "language": {
+    "summary": "Dutch; Frisian in Friesland.",
+    "sample": "Dorpsstraat · Gemeente · Apotheek · Fietspad",
+    "letters": [
+      "ij",
+      "aa",
+      "oo",
+      "ee"
+    ],
+    "notes": [
+      "Lots of double vowels and “ij”",
+      "Frisian bilingual signs (Ljouwert = Leeuwarden)"
+    ]
+  },
+  "people": [
+    "Brick terraced houses with big windows, windmills",
+    "Bicycles, Albert Heijn and Jumbo supermarkets"
+  ],
+  "environment": [
+    "Flat polders below sea level, canals, cows, greenhouses",
+    "Grey maritime sky"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wg",
+        "edge": "w",
+        "label": "100 km/h roads"
+      },
+      {
+        "centre": "ww",
+        "edge": "w",
+        "label": "80 km/h roads"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "solid",
+        "body": "w",
+        "reflector": "r",
+        "label": "White with a red reflector"
+      }
+    ],
+    "plate": {
+      "front": "y",
+      "euStrip": "NL",
+      "text": "12-ABC-3"
+    },
+    "notes": [
+      "No centre line with dashed edges = 60 km/h country road",
+      "Red asphalt cycle lanes"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "BE",
+      "how": "Belgium: red-text plates, concrete roads"
+    },
+    {
+      "code": "LU",
+      "how": "Luxembourg also has yellow plates but is hilly"
+    },
+    {
+      "code": "DK",
+      "how": "Denmark: red-border plates"
+    }
+  ],
+  "history": [
+    {
+      "year": 1581,
+      "event": "Dutch Republic breaks from Spain"
+    },
+    {
+      "year": 1602,
+      "event": "Dutch East India Company founded"
+    },
+    {
+      "year": 1815,
+      "event": "Kingdom of the Netherlands"
+    },
+    {
+      "year": 1940,
+      "event": "German occupation",
+      "tag": "War"
+    },
+    {
+      "year": 1949,
+      "event": "Indonesia independent"
+    },
+    {
+      "year": 1953,
+      "event": "North Sea flood; Delta Works begin"
+    },
+    {
+      "year": 1975,
+      "event": "Suriname independent"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Amsterdam",
+      "center": [
+        52.37,
+        4.9
+      ],
+      "clues": [
+        "Canals, narrow gabled houses, trams"
+      ]
+    },
+    {
+      "name": "Rotterdam & South Holland",
+      "center": [
+        51.92,
+        4.48
+      ],
+      "clues": [
+        "Port, modern skyline, greenhouses"
+      ]
+    },
+    {
+      "name": "Utrecht",
+      "center": [
+        52.09,
+        5.12
+      ],
+      "clues": [
+        "Central, cycling city"
+      ]
+    },
+    {
+      "name": "Friesland",
+      "center": [
+        53.1,
+        5.8
+      ],
+      "clues": [
+        "Frisian signs, lakes, cows"
+      ]
+    },
+    {
+      "name": "Groningen",
+      "center": [
+        53.22,
+        6.57
+      ],
+      "clues": [
+        "North-east farmland"
+      ]
+    },
+    {
+      "name": "Zeeland",
+      "center": [
+        51.5,
+        3.85
+      ],
+      "clues": [
+        "Islands, dykes, storm barriers"
+      ]
+    },
+    {
+      "name": "Limburg",
+      "center": [
+        50.85,
+        5.69
+      ],
+      "clues": [
+        "Rare hills, marl houses"
+      ]
+    },
+    {
+      "name": "Flevoland",
+      "center": [
+        52.5,
+        5.5
+      ],
+      "clues": [
+        "Reclaimed land with straight roads and wind turbines"
+      ]
+    }
+  ]
+}

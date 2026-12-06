@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "CW",
+  "name": "Curaçao",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "Dutch colonial colours in Willemstad; Papiamentu",
+    "Dry cactus scrub and windswept divi-divi trees",
+    "Poles with about 2 m of white paint at the base",
+    "Tan-painted guardrails"
+  ],
+  "language": {
+    "summary": "Papiamentu, Dutch and English.",
+    "sample": "Bon bini · Kas · Willemstad"
+  },
+  "people": [
+    "Colourful gabled houses"
+  ],
+  "environment": [
+    "Arid, cacti, coral coast"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "base": "w",
+        "label": "White-painted base"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3"
+  ],
+  "history": [
+    {
+      "year": 1634,
+      "event": "Dutch colony"
+    },
+    {
+      "year": 1954,
+      "event": "Netherlands Antilles autonomy"
+    },
+    {
+      "year": 2010,
+      "event": "Constituent country of the Kingdom"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Willemstad",
+      "center": [
+        12.11,
+        -68.93
+      ],
+      "span": 0.15,
+      "clues": [
+        "Pastel waterfront"
+      ]
+    },
+    {
+      "name": "Westpunt",
+      "center": [
+        12.36,
+        -69.15
+      ],
+      "span": 0.15,
+      "clues": [
+        "Dry west, cacti"
+      ]
+    },
+    {
+      "name": "East",
+      "center": [
+        12.08,
+        -68.88
+      ],
+      "span": 0.15,
+      "clues": [
+        "Resorts"
+      ]
+    }
+  ]
+}

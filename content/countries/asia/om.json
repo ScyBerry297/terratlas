@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "OM",
+  "name": "Oman",
+  "streetView": "official",
+  "tells": [
+    "Arabic with English; white-domed mosques",
+    "Yellow edge lines",
+    "Rugged bare mountains and wadis",
+    "White and beige flat-roofed houses"
+  ],
+  "language": {
+    "summary": "Arabic; English on signs.",
+    "sample": "مسقط · Muscat"
+  },
+  "people": [
+    "Forts, dishdasha robes, frankincense"
+  ],
+  "environment": [
+    "Desert, mountains, and a monsoon-green south (Salalah)"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ]
+  },
+  "confusedWith": [
+    {
+      "code": "AE",
+      "how": "UAE: skyscrapers"
+    },
+    {
+      "code": "QA",
+      "how": "Qatar: flat"
+    }
+  ],
+  "history": [
+    {
+      "year": 1650,
+      "event": "Portuguese driven out of Muscat"
+    },
+    {
+      "year": 1856,
+      "event": "Split from Zanzibar"
+    },
+    {
+      "year": 1970,
+      "event": "Sultan Qaboos takes power"
+    },
+    {
+      "year": 2020,
+      "event": "Sultan Haitham"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Muscat",
+      "center": [
+        23.59,
+        58.41
+      ],
+      "clues": [
+        "Low white city between mountains and sea"
+      ]
+    },
+    {
+      "name": "Nizwa & interior",
+      "center": [
+        22.93,
+        57.53
+      ],
+      "clues": [
+        "Forts and palm oases"
+      ]
+    },
+    {
+      "name": "Salalah",
+      "center": [
+        17.02,
+        54.09
+      ],
+      "clues": [
+        "Green in the monsoon"
+      ]
+    },
+    {
+      "name": "Sur",
+      "center": [
+        22.57,
+        59.53
+      ],
+      "clues": [
+        "Dhow-building coast"
+      ]
+    }
+  ]
+}

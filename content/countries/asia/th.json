@@ -1,0 +1,181 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "TH",
+  "name": "Thailand",
+  "streetView": "official",
+  "tells": [
+    "Thai script with little loops and heads",
+    "Drives on the **left**; **yellow centre lines**, white edges",
+    "Bollards: black-and-white stripes; kerbs painted black-white or red-white",
+    "Concrete poles with holes and huge tangles of wire",
+    "Spirit houses, 7-Elevens and temples with sweeping roofs"
+  ],
+  "language": {
+    "summary": "Thai.",
+    "sample": "กรุงเทพมหานคร · ถนน · หยุด",
+    "letters": [
+      "ก",
+      "ร",
+      "ถ",
+      "น"
+    ],
+    "notes": [
+      "Look for small loops at the start of letters",
+      "Signs often add English"
+    ]
+  },
+  "people": [
+    "Wats with gold roofs, monks, spirit houses",
+    "Tuk-tuks, pickup trucks, songthaews"
+  ],
+  "environment": [
+    "Central rice plains, northern mountains, southern islands",
+    "Hot dry season (March–May); green monsoon"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      },
+      {
+        "centre": "yy",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "stripes",
+        "body": "w",
+        "accent": "k",
+        "reflectorShape": "none",
+        "stripeCount": 10,
+        "label": "Black-and-white stripes"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "shape": "holes",
+        "label": "Concrete with small holes"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "stopSign": "หยุด"
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "LA",
+      "how": "Laos drives on the right; Lao is rounder"
+    },
+    {
+      "code": "KH",
+      "how": "Cambodia drives on the right; Khmer script"
+    },
+    {
+      "code": "MY",
+      "how": "Malaysia: Latin script"
+    }
+  ],
+  "history": [
+    {
+      "year": 1782,
+      "event": "Chakri dynasty; Bangkok becomes capital"
+    },
+    {
+      "year": 1932,
+      "event": "Constitutional monarchy"
+    },
+    {
+      "year": 1939,
+      "event": "Siam renamed Thailand"
+    },
+    {
+      "year": 2004,
+      "event": "Tsunami"
+    },
+    {
+      "year": 2014,
+      "event": "Military coup"
+    },
+    {
+      "year": 2016,
+      "event": "King Bhumibol dies after 70 years"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Bangkok",
+      "center": [
+        13.76,
+        100.5
+      ],
+      "clues": [
+        "Megacity, expressways, temples"
+      ]
+    },
+    {
+      "name": "Chiang Mai & north",
+      "center": [
+        18.79,
+        98.98
+      ],
+      "clues": [
+        "Mountains, Lanna temples"
+      ]
+    },
+    {
+      "name": "Isan (north-east)",
+      "center": [
+        15.25,
+        104
+      ],
+      "clues": [
+        "Flat rice plains, Lao culture"
+      ]
+    },
+    {
+      "name": "Central plains",
+      "center": [
+        15,
+        100.3
+      ],
+      "clues": [
+        "Rice, Ayutthaya"
+      ]
+    },
+    {
+      "name": "Phuket & Krabi",
+      "center": [
+        8,
+        98.4
+      ],
+      "clues": [
+        "Karst islands, beaches"
+      ]
+    },
+    {
+      "name": "East (Pattaya)",
+      "center": [
+        12.9,
+        101.6
+      ],
+      "clues": [
+        "Resorts, fruit farms"
+      ]
+    },
+    {
+      "name": "Deep South",
+      "center": [
+        6.87,
+        101.25
+      ],
+      "clues": [
+        "Mosques, Malay-speaking"
+      ]
+    }
+  ]
+}

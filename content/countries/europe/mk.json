@@ -1,0 +1,159 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "MK",
+  "name": "North Macedonia",
+  "streetView": "official",
+  "tells": [
+    "Macedonian Cyrillic: **ѓ ќ ѕ ј**",
+    "Bollards: black and white with a **red** rectangle front, white back",
+    "Lake Ohrid, dry hills, Orthodox churches and mosques",
+    "Albanian bilingual signs in the west",
+    "Plates: white, blue strip **NMK**"
+  ],
+  "language": {
+    "summary": "Macedonian (Cyrillic); Albanian in the west.",
+    "sample": "Улица Македонија · Скопје · Аптека",
+    "letters": [
+      "ѓ",
+      "ќ",
+      "ѕ",
+      "ј",
+      "љ",
+      "њ"
+    ],
+    "notes": [
+      "ѓ and ќ appear only in Macedonian",
+      "Albanian (ë) beside Macedonian in Tetovo and Gostivar"
+    ]
+  },
+  "people": [
+    "Orthodox churches and minarets",
+    "Ottoman bazaars, Skopje’s many statues"
+  ],
+  "environment": [
+    "Mountains and basins; dry, hot summers",
+    "Lakes Ohrid and Prespa"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "r",
+        "back": {
+          "style": "band",
+          "reflector": "w"
+        },
+        "label": "Red front, white back"
+      }
+    ],
+    "warningSign": "triangle-yellow-red",
+    "plate": {
+      "front": "w",
+      "euStrip": "NMK",
+      "text": "SK 1234 AB"
+    }
+  },
+  "coverageNotes": [
+    "Big refresh together with Albania, Montenegro and Serbia"
+  ],
+  "confusedWith": [
+    {
+      "code": "BG",
+      "how": "Bulgarian has ъ and щ"
+    },
+    {
+      "code": "RS",
+      "how": "Serbian has ђ ћ џ"
+    },
+    {
+      "code": "AL",
+      "how": "Albanian Latin script"
+    }
+  ],
+  "history": [
+    {
+      "year": 1913,
+      "event": "Divided after the Balkan Wars"
+    },
+    {
+      "year": 1945,
+      "event": "Republic within Yugoslavia"
+    },
+    {
+      "year": 1991,
+      "event": "Independence"
+    },
+    {
+      "year": 2001,
+      "event": "Insurgency; Ohrid Agreement"
+    },
+    {
+      "year": 2019,
+      "event": "Renamed North Macedonia"
+    },
+    {
+      "year": 2020,
+      "event": "Joins NATO"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Skopje",
+      "center": [
+        41.99,
+        21.43
+      ],
+      "clues": [
+        "Capital, statues, old bazaar"
+      ]
+    },
+    {
+      "name": "Ohrid",
+      "center": [
+        41.12,
+        20.8
+      ],
+      "clues": [
+        "Lake town with churches"
+      ]
+    },
+    {
+      "name": "Tetovo & west",
+      "center": [
+        42,
+        20.97
+      ],
+      "clues": [
+        "Albanian-majority, mosques"
+      ]
+    },
+    {
+      "name": "Bitola",
+      "center": [
+        41.03,
+        21.33
+      ],
+      "clues": [
+        "Southern city near Greece"
+      ]
+    },
+    {
+      "name": "East (Štip)",
+      "center": [
+        41.74,
+        22.2
+      ],
+      "clues": [
+        "Dry hills and farmland"
+      ]
+    }
+  ]
+}

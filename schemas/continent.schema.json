@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://terratlas.app/schemas/continent.schema.json",
+  "title": "Terratlas continent guide",
+  "description": "One file per continent in content/continents/<id>.json. The id must match a folder in content/countries/.",
+  "type": "object",
+  "required": ["id", "tabs"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "enum": ["europe", "asia", "africa", "namerica", "samerica", "oceania"] },
+    "intro": { "type": "string" },
+    "tabs": {
+      "type": "object",
+      "description": "Each tab is a list of content blocks. Tabs: overview, language, people, climate, roads, history.",
+      "propertyNames": { "enum": ["overview", "language", "people", "climate", "roads", "history"] },
+      "additionalProperties": { "$ref": "country.schema.json#/$defs/blocks" }
+    },
+    "groups": {
+      "type": "array",
+      "description": "Look-alike country groups shown on the Countries tab.",
+      "items": {
+        "type": "object",
+        "required": ["name", "countries"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "countries": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z]{2}$" } }
+        }
+      }
+    }
+  }
+}

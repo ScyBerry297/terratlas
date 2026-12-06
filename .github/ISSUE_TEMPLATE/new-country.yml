@@ -1,0 +1,21 @@
+name: New country or region guide
+description: Suggest a country, territory or region that needs a guide
+labels: [content, new-guide]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Country, territory or region
+    validations:
+      required: true
+  - type: textarea
+    id: clues
+    attributes:
+      label: Best clues you know
+      description: Driving side, script, lines, bollards, poles, plates, vegetation, anything.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I would like to write this guide (see docs/CONTENT_GUIDE.md)

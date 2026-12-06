@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "IR",
+  "name": "Iran",
+  "streetView": "none",
+  "tells": [
+    "No official coverage",
+    "Persian in Arabic script with پ چ ژ گ",
+    "Common in TimeGuessr history photos (1979 revolution)"
+  ],
+  "language": {
+    "summary": "Persian (Farsi).",
+    "sample": "تهران · خیابان",
+    "letters": [
+      "پ",
+      "چ",
+      "ژ",
+      "گ"
+    ]
+  },
+  "environment": [
+    "Mountains, deserts, Caspian forests"
+  ],
+  "history": [
+    {
+      "year": 1935,
+      "event": "Persia renamed Iran"
+    },
+    {
+      "year": 1953,
+      "event": "Coup against Mossadegh"
+    },
+    {
+      "year": 1979,
+      "event": "Islamic Revolution"
+    },
+    {
+      "year": 1980,
+      "event": "Iran–Iraq War (to 1988)",
+      "tag": "War"
+    }
+  ]
+}

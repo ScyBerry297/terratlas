@@ -1,0 +1,13 @@
+{
+  "json.schemas": [
+    { "fileMatch": ["/content/countries/*/*.json"], "url": "./schemas/country.schema.json" },
+    { "fileMatch": ["/content/continents/*.json"], "url": "./schemas/continent.schema.json" },
+    { "fileMatch": ["/content/world.json"], "url": "./schemas/world.schema.json" },
+    { "fileMatch": ["/content/photos.json"], "url": "./schemas/photos.schema.json" }
+  ],
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[json]": { "editor.formatOnSave": false },
+  "[python]": { "editor.defaultFormatter": null },
+  "files.exclude": { "dist": true, "**/node_modules": true }
+}

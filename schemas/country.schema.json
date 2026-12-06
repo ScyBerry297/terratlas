@@ -1,0 +1,256 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://terratlas.app/schemas/country.schema.json",
+  "title": "Terratlas country guide",
+  "description": "One file per country in content/countries/<continent>/<code>.json. Text fields support **bold** and __italic__.",
+  "type": "object",
+  "required": ["code", "name"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "code": { "type": "string", "pattern": "^[A-Z]{2}$", "description": "ISO 3166-1 alpha-2 code in upper case. Must match the file name." },
+    "name": { "type": "string", "minLength": 1 },
+    "streetView": { "enum": ["official", "limited", "none"], "description": "official = Google car coverage; limited = trekker/partial; none = no official coverage." },
+    "center": { "$ref": "#/$defs/latLon", "description": "Where the map dot and quiz pin go when the country is tiny." },
+    "showDot": { "type": "boolean", "description": "Draw a dot on the world map (for territories too small to click)." },
+    "tells": { "$ref": "#/$defs/textList", "description": "The five or so quickest identifying clues, most useful first." },
+    "language": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "summary": { "type": "string" },
+        "sample": { "type": "string", "description": "Typical words seen on signs, shown large." },
+        "sampleCaption": { "type": "string" },
+        "letters": { "type": "array", "items": { "type": "string" }, "description": "Distinctive letters or characters to look for." },
+        "notes": { "$ref": "#/$defs/textList" },
+        "blocks": { "$ref": "#/$defs/blocks" }
+      }
+    },
+    "people": { "$ref": "#/$defs/textList" },
+    "peopleBlocks": { "$ref": "#/$defs/blocks" },
+    "environment": { "$ref": "#/$defs/textList" },
+    "roads": { "$ref": "#/$defs/roads" },
+    "coverageNotes": { "$ref": "#/$defs/textList" },
+    "confusedWith": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "how"],
+        "additionalProperties": false,
+        "properties": {
+          "code": { "type": "string", "pattern": "^[A-Z]{2}$" },
+          "how": { "type": "string", "description": "How to tell the two apart." }
+        }
+      }
+    },
+    "history": { "type": "array", "items": { "$ref": "#/$defs/historyItem" } },
+    "historyBlocks": { "$ref": "#/$defs/blocks" },
+    "regions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "center", "clues"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string" },
+          "center": { "$ref": "#/$defs/latLon" },
+          "span": { "type": "number", "exclusiveMinimum": 0, "maximum": 40, "description": "Half-width, in degrees of longitude, of the map view when the region opens (default 2.2). Smaller zooms closer: 0.1 suits a city, 4 a large state." },
+          "clues": { "$ref": "#/$defs/textList" },
+          "figures": { "type": "array", "items": { "$ref": "#/$defs/figure" } }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "textList": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+    "latLon": {
+      "type": "array",
+      "prefixItems": [
+        { "type": "number", "minimum": -90, "maximum": 90 },
+        { "type": "number", "minimum": -180, "maximum": 180 }
+      ],
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "[latitude, longitude] in degrees."
+    },
+    "colour": {
+      "type": "string",
+      "description": "A colour token (w y r k o b g gr br t) or any CSS colour such as #ff5a1f.",
+      "anyOf": [
+        { "enum": ["w", "y", "r", "k", "o", "b", "g", "gr", "br", "t"] },
+        { "pattern": "^(#[0-9a-fA-F]{3,8}|[a-z]+|rgba?\\(.*\\))$" }
+      ]
+    },
+    "lineToken": {
+      "enum": ["n", "w", "wd", "wsd", "wld", "ww", "wwd", "y", "yd", "yy", "yyd", "r", "b", "wg", "wy", "dm"],
+      "description": "n none · w solid white · wd dashed white · wsd short-dashed · wld long-dashed · ww double white · wwd solid+dashed white · y solid yellow · yd dashed yellow · yy double yellow · yyd yellow solid+dashed · r red · b blue · wg double white with green · wy white dashes inside yellow · dm diamond dots"
+    },
+    "historyItem": {
+      "type": "object",
+      "required": ["year", "event"],
+      "additionalProperties": false,
+      "properties": {
+        "year": { "type": ["integer", "string"], "description": "A year (negative for BCE) or a short label such as \"1990s\"." },
+        "event": { "$ref": "#/$defs/text" },
+        "tag": { "type": "string", "description": "Optional category, e.g. War, Decolonisation, Olympics." }
+      }
+    },
+    "lineSpec": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "centre": { "$ref": "#/$defs/lineToken" },
+        "edge": { "$ref": "#/$defs/lineToken" },
+        "edgeRight": { "$ref": "#/$defs/lineToken" },
+        "verge": { "$ref": "#/$defs/colour" },
+        "surface": { "$ref": "#/$defs/colour" },
+        "label": { "type": "string" }
+      }
+    },
+    "reflectorShape": { "enum": ["rect", "wide", "strip", "sq", "dots", "dot", "circ", "2rect", "side", "none"] },
+    "bollardBack": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "style": { "$ref": "#/$defs/bollardStyle" },
+        "body": { "$ref": "#/$defs/colour" },
+        "accent": { "$ref": "#/$defs/colour" },
+        "reflector": { "$ref": "#/$defs/colour" },
+        "reflectorShape": { "$ref": "#/$defs/reflectorShape" }
+      }
+    },
+    "bollardStyle": { "enum": ["band", "cap", "stripes", "rings", "flat", "disc", "stick", "block", "solid", "top"] },
+    "bollardSpec": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "style": { "$ref": "#/$defs/bollardStyle" },
+        "body": { "$ref": "#/$defs/colour" },
+        "accent": { "$ref": "#/$defs/colour" },
+        "reflector": { "$ref": "#/$defs/colour" },
+        "reflectorShape": { "$ref": "#/$defs/reflectorShape" },
+        "reflectorY": { "type": "number" },
+        "slantedTop": { "type": "boolean" },
+        "diagonalBand": { "type": "boolean" },
+        "rounded": { "type": "boolean" },
+        "bandHeight": { "type": "number" },
+        "ringPositions": { "type": "array", "items": { "type": "number" } },
+        "ringHeight": { "type": "number" },
+        "stripeCount": { "type": "integer", "minimum": 1 },
+        "text": { "type": "string", "description": "Text on a kilometre stone (style block)." },
+        "back": { "$ref": "#/$defs/bollardBack" },
+        "label": { "type": "string" }
+      }
+    },
+    "poleSpec": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "material": { "enum": ["wood", "conc", "metal"] },
+        "shape": { "enum": ["taper", "holes", "ladder", "A", "H", "stobie", "oct", "square", "lattice", "groove"] },
+        "crossarm": { "type": "string" },
+        "insulators": { "type": ["string", "boolean"] },
+        "base": { "type": "string", "description": "Painted base colours, e.g. \"w\" or \"w/r\"." },
+        "band": { "$ref": "#/$defs/colour" },
+        "marker": { "enum": ["bolt", "bsq", "stripe", "tag"] },
+        "color": { "$ref": "#/$defs/colour" },
+        "label": { "type": "string" }
+      }
+    },
+    "plateSpec": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "front": { "$ref": "#/$defs/colour" },
+        "rear": { "$ref": "#/$defs/colour" },
+        "textColor": { "$ref": "#/$defs/colour" },
+        "rearTextColor": { "$ref": "#/$defs/colour" },
+        "euStrip": { "type": ["boolean", "string"], "description": "true draws a blue EU band; a string adds the country letters." },
+        "border": { "$ref": "#/$defs/colour" },
+        "redBars": { "type": "boolean" },
+        "text": { "type": "string" },
+        "shape": { "enum": ["us"] },
+        "topText": { "type": "string" },
+        "label": { "type": "string" }
+      }
+    },
+    "speedSign": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "value": { "type": ["integer", "string"] },
+        "style": { "enum": ["ring", "ring-yellow", "us", "ca"] },
+        "unit": { "enum": ["mph", "km/h"] },
+        "caption": { "type": "string" }
+      }
+    },
+    "directionSign": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "background": { "$ref": "#/$defs/colour" },
+        "foreground": { "$ref": "#/$defs/colour" },
+        "text": { "type": "string", "description": "Up to two lines separated by \"|\"." },
+        "label": { "type": "string" }
+      }
+    },
+    "warningKind": { "enum": ["triangle-white-red", "triangle-yellow-red", "triangle-yellow-black", "triangle-orange-red", "diamond-yellow"] },
+    "roads": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "lines": { "type": "array", "items": { "$ref": "#/$defs/lineSpec" } },
+        "bollards": { "type": "array", "items": { "$ref": "#/$defs/bollardSpec" } },
+        "poles": { "type": "array", "items": { "$ref": "#/$defs/poleSpec" } },
+        "warningSign": { "$ref": "#/$defs/warningKind" },
+        "stopSign": { "type": "string", "description": "Text on the stop sign. \"|\" starts a second line; \"止まれ\" draws Japan's triangle." },
+        "speedSign": { "$ref": "#/$defs/speedSign" },
+        "directionSigns": { "type": "array", "items": { "$ref": "#/$defs/directionSign" } },
+        "plate": { "$ref": "#/$defs/plateSpec" },
+        "notes": { "$ref": "#/$defs/textList" }
+      }
+    },
+    "figure": {
+      "type": "object",
+      "required": ["kind"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "enum": ["bollard", "roadLines", "warningSign", "stopSign", "speedSign", "directionSign", "plate", "pole", "sky", "flag"] },
+        "spec": {},
+        "title": { "type": "string", "description": "A two-letter country code here becomes a link to that country." },
+        "caption": { "type": "string" }
+      },
+      "allOf": [
+        { "if": { "properties": { "kind": { "const": "bollard" } } }, "then": { "properties": { "spec": { "$ref": "#/$defs/bollardSpec" } } } },
+        { "if": { "properties": { "kind": { "const": "roadLines" } } }, "then": { "properties": { "spec": { "$ref": "#/$defs/lineSpec" } } } },
+        { "if": { "properties": { "kind": { "const": "pole" } } }, "then": { "properties": { "spec": { "$ref": "#/$defs/poleSpec" } } } },
+        { "if": { "properties": { "kind": { "const": "plate" } } }, "then": { "properties": { "spec": { "$ref": "#/$defs/plateSpec" } } } },
+        { "if": { "properties": { "kind": { "const": "speedSign" } } }, "then": { "properties": { "spec": { "$ref": "#/$defs/speedSign" } } } },
+        { "if": { "properties": { "kind": { "const": "directionSign" } } }, "then": { "properties": { "spec": { "$ref": "#/$defs/directionSign" } } } },
+        { "if": { "properties": { "kind": { "const": "warningSign" } } }, "then": { "properties": { "spec": { "$ref": "#/$defs/warningKind" } } } },
+        { "if": { "properties": { "kind": { "const": "stopSign" } } }, "then": { "properties": { "spec": { "type": "string" } } } },
+        { "if": { "properties": { "kind": { "const": "sky" } } }, "then": { "properties": { "spec": { "type": "number", "minimum": -90, "maximum": 90 } } } },
+        { "if": { "properties": { "kind": { "const": "flag" } } }, "then": { "properties": { "spec": { "type": "string", "pattern": "^[A-Z]{2}$" } } } }
+      ]
+    },
+    "blocks": { "type": "array", "items": { "$ref": "#/$defs/block" } },
+    "block": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "enum": ["heading", "subheading", "paragraph", "list", "figures", "scriptSample", "countries", "timeline", "callout", "contrast", "note", "table"] }
+      },
+      "allOf": [
+        { "if": { "properties": { "type": { "enum": ["heading", "subheading", "paragraph", "contrast", "note"] } } }, "then": { "required": ["text"], "properties": { "type": true, "text": { "$ref": "#/$defs/text" } }, "additionalProperties": false } },
+        { "if": { "properties": { "type": { "const": "list" } } }, "then": { "required": ["items"], "properties": { "type": true, "items": { "$ref": "#/$defs/textList" } }, "additionalProperties": false } },
+        { "if": { "properties": { "type": { "const": "figures" } } }, "then": { "required": ["items"], "properties": { "type": true, "items": { "type": "array", "items": { "$ref": "#/$defs/figure" } }, "wide": { "type": "boolean" } }, "additionalProperties": false } },
+        { "if": { "properties": { "type": { "const": "scriptSample" } } }, "then": { "required": ["text"], "properties": { "type": true, "text": { "type": "string" }, "caption": { "type": "string" }, "letters": { "type": "array", "items": { "type": "string" } }, "lang": { "type": "string" } }, "additionalProperties": false } },
+        { "if": { "properties": { "type": { "const": "countries" } } }, "then": { "required": ["codes"], "properties": { "type": true, "codes": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z]{2}$" } } }, "additionalProperties": false } },
+        { "if": { "properties": { "type": { "const": "timeline" } } }, "then": { "required": ["items"], "properties": { "type": true, "items": { "type": "array", "items": { "$ref": "#/$defs/historyItem" } } }, "additionalProperties": false } },
+        { "if": { "properties": { "type": { "const": "callout" } } }, "then": { "properties": { "type": true, "title": { "type": "string" }, "text": { "type": "string" }, "items": { "$ref": "#/$defs/textList" } }, "additionalProperties": false } },
+        { "if": { "properties": { "type": { "const": "table" } } }, "then": { "required": ["headers", "rows"], "properties": { "type": true, "headers": { "type": "array", "items": { "type": "string" } }, "rows": { "type": "array", "items": { "type": "array", "items": { "type": "string" } } }, "stacked": { "type": "boolean", "description": "Stack cells on small screens." } }, "additionalProperties": false } }
+      ]
+    }
+  }
+}

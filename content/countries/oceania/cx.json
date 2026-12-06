@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "CX",
+  "name": "Christmas Island",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "Australian territory in the Indian Ocean",
+    "Australian-style bollards; drives on the left",
+    "Rainforest; Chinese and Malay residents",
+    "Faded white lines"
+  ],
+  "language": {
+    "summary": "English; Chinese and Malay."
+  },
+  "environment": [
+    "Rainforest plateau, red crabs"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "n"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "flat",
+        "body": "w",
+        "reflector": "r",
+        "label": "Australian style"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3: car, trekker and boat"
+  ],
+  "history": [
+    {
+      "year": 1888,
+      "event": "British annexation"
+    },
+    {
+      "year": 1958,
+      "event": "Transferred to Australia"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Flying Fish Cove",
+      "center": [
+        -10.42,
+        105.68
+      ],
+      "span": 0.1,
+      "clues": [
+        "Settlement"
+      ]
+    }
+  ]
+}

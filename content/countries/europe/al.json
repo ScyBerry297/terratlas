@@ -1,0 +1,172 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "AL",
+  "name": "Albania",
+  "streetView": "official",
+  "tells": [
+    "Concrete **bunkers** (mushroom-shaped pillboxes) in fields, hills and beaches — unique to Albania",
+    "Albanian text with **ë** and **ç**: “Rruga” (street), “Shitet” (for sale), “Lavazh” (car wash)",
+    "Older **Mercedes-Benz** cars everywhere",
+    "Unfinished concrete houses with rebar sticking out of the roof",
+    "Plates: white with a blue strip and **AL**"
+  ],
+  "language": {
+    "summary": "Albanian (Shqip). Greek in the far south, Macedonian around Lake Prespa.",
+    "sample": "Rruga e Durrësit · Shitet · Farmaci · Lavazh",
+    "letters": [
+      "ë",
+      "ç",
+      "xh",
+      "sh",
+      "gj",
+      "rr"
+    ],
+    "notes": [
+      "**ë** is extremely common, often at the end of words — it points to Albania or Kosovo",
+      "Lots of Italian shop names and loanwords, a legacy of Italian TV and emigration",
+      "Kosovo also writes Albanian but has RKS plates and Serbian Cyrillic in its north"
+    ]
+  },
+  "people": [
+    "Mostly Muslim but very secular: mosques, Orthodox and Catholic churches side by side",
+    "Roadside car washes (“Lavazh”) and coffee bars on every corner",
+    "Houses are built a floor at a time as money arrives, so unfinished upper storeys are normal",
+    "Around 170,000 bunkers were built under the communist leader Enver Hoxha"
+  ],
+  "environment": [
+    "Mediterranean coast with olive groves around Vlorë and Sarandë",
+    "Rugged limestone mountains inland; the Albanian Alps in the north get heavy snow",
+    "Dry, yellow summer grass in the south; greener and wetter in the north"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "label": "Concrete or wooden poles with messy wiring"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "AL",
+      "text": "AA 123 BB",
+      "label": "White, blue strip with AL"
+    },
+    "notes": [
+      "Concrete blocks and painted arches often stand in for bollards",
+      "Lines are white; yellow centre lines are rare (near Lake Ohrid)",
+      "Many roadside memorials and small shrines on bends"
+    ]
+  },
+  "coverageNotes": [
+    "Google refreshed and widened coverage of Albania, Montenegro, North Macedonia and Serbia in one big update",
+    "Older Gen 3 coverage runs mostly along main roads"
+  ],
+  "confusedWith": [
+    {
+      "code": "XK",
+      "how": "Kosovo also writes Albanian; look for RKS plates and Cyrillic in the north"
+    },
+    {
+      "code": "MK",
+      "how": "North Macedonia uses Cyrillic and shares Lake Ohrid"
+    },
+    {
+      "code": "GR",
+      "how": "Greek script starts at the border; Greek plates have GR"
+    }
+  ],
+  "history": [
+    {
+      "year": 1912,
+      "event": "Independence from the Ottoman Empire"
+    },
+    {
+      "year": 1939,
+      "event": "Invaded by Italy",
+      "tag": "War"
+    },
+    {
+      "year": 1944,
+      "event": "Communist rule under Enver Hoxha begins"
+    },
+    {
+      "year": 1967,
+      "event": "Declared the world’s first atheist state"
+    },
+    {
+      "year": 1991,
+      "event": "Communism ends; mass emigration to Italy and Greece"
+    },
+    {
+      "year": 1997,
+      "event": "Collapse of pyramid schemes and unrest"
+    },
+    {
+      "year": 2009,
+      "event": "Joins NATO"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Tirana",
+      "center": [
+        41.33,
+        19.82
+      ],
+      "clues": [
+        "Capital with painted apartment blocks, busy boulevards and Skanderbeg Square",
+        "Heavy traffic, Mercedes taxis, cafés everywhere"
+      ]
+    },
+    {
+      "name": "Albanian Riviera",
+      "center": [
+        40.05,
+        19.85
+      ],
+      "clues": [
+        "Turquoise sea below a steep coastal mountain road (SH8)",
+        "Olive terraces, Himarë and Sarandë beach towns"
+      ]
+    },
+    {
+      "name": "North & Albanian Alps",
+      "center": [
+        42.2,
+        19.7
+      ],
+      "clues": [
+        "Shkodër, Lake Shkodër and Catholic churches",
+        "Steep limestone valleys (Theth, Valbona), stone towers"
+      ]
+    },
+    {
+      "name": "Central lowlands",
+      "center": [
+        41,
+        19.6
+      ],
+      "clues": [
+        "Flat farmland between Durrës and Fier, greenhouses, bunkers in fields",
+        "Busy SH4 highway with roadside stalls"
+      ]
+    },
+    {
+      "name": "South-east (Korçë)",
+      "center": [
+        40.62,
+        20.78
+      ],
+      "clues": [
+        "High plateau, Orthodox churches, apple orchards",
+        "Near Lake Ohrid and Lake Prespa"
+      ]
+    }
+  ]
+}

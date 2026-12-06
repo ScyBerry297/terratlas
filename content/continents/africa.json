@@ -1,0 +1,260 @@
+{
+  "$schema": "../../schemas/continent.schema.json",
+  "id": "africa",
+  "intro": "Africa’s coverage is concentrated in the south and east plus a West African belt. Driving side, soil colour, language and the Google car do most of the work.",
+  "tabs": {
+    "overview": [
+      {
+        "type": "callout",
+        "title": "Africa in five seconds",
+        "items": [
+          "**Left-hand traffic**: South Africa, Botswana, Namibia, Lesotho, Eswatini, Kenya, Uganda, Tanzania, Zambia, Zimbabwe, Malawi, Mozambique, Mauritius.",
+          "**Right-hand traffic**: West and North Africa, Rwanda, Madagascar, Ethiopia, Réunion.",
+          "**Yellow edge lines** = Southern Africa. **Yellow centre lines** = Kenya, Uganda, Rwanda (sometimes).",
+          "Red laterite soil is everywhere in the tropics — combine with driving side."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Africa divides"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Southern Africa**: South Africa, Botswana, Namibia, Lesotho, Eswatini — left driving, yellow edges, Afrikaans/English/Bantu languages, good roads.",
+          "**East Africa**: Kenya, Uganda, Rwanda, Tanzania — Swahili, red dirt, matatus and boda-bodas, tea and banana plants.",
+          "**West Africa**: Ghana, Nigeria, Senegal, Mali — right driving, French or English, Sahel dryness to the north, lush coast to the south.",
+          "**North Africa**: Tunisia, Egypt — Arabic and French, Mediterranean or desert, white and blue houses.",
+          "**Islands**: Madagascar (rice terraces, French/Malagasy), Réunion (French department), São Tomé and Príncipe (Portuguese)."
+        ]
+      }
+    ],
+    "language": [
+      {
+        "type": "list",
+        "items": [
+          "**English**: Ghana, Nigeria, Kenya, Uganda, Rwanda (with French and Kinyarwanda), Botswana, South Africa, Lesotho, Eswatini, Namibia.",
+          "**French**: Senegal, Mali, Madagascar, Réunion, Tunisia (with Arabic), Rwanda (older signs).",
+          "**Portuguese**: São Tomé and Príncipe, Mozambique, Angola.",
+          "**Arabic**: Tunisia, Egypt, Morocco. **Afrikaans**: South Africa and Namibia (“straat”, “weg”, “winkel”).",
+          "**Bantu languages** in Latin letters: Swahili (“wa”, “ya”), Zulu/Xhosa (“hl”, “kw”), Sesotho/Setswana (“tsh”), Kinyarwanda (“rw”, “cy”), Luganda (“nn”, “kk”)."
+        ]
+      },
+      {
+        "type": "scriptSample",
+        "text": "Karibu · Ngiyabonga · Murakoze · Akwaaba · Teranga",
+        "caption": "Welcome/thanks in Swahili, Zulu, Kinyarwanda, Twi (Ghana) and Wolof (Senegal)"
+      }
+    ],
+    "people": [
+      {
+        "type": "list",
+        "items": [
+          "**Transport**: minibus taxis (South Africa), matatus (Kenya), boda-boda motorbikes (Uganda), trotros (Ghana), okadas and yellow danfo buses (Nigeria), car rapides (Senegal).",
+          "**Buildings**: tin roofs everywhere; round thatched huts (Lesotho, Eswatini, rural South Africa); mud-brick (Sahel, Mali); colonial arcades (Madagascar, Senegal); white-and-blue houses (Tunisia).",
+          "**Roadside life**: painted shop walls advertising mobile networks (MTN yellow, Safaricom green, Airtel red, Orange, Vodacom), churches with hand-painted signs, people carrying goods on their heads, open-air markets."
+        ]
+      }
+    ],
+    "climate": [
+      {
+        "type": "list",
+        "items": [
+          "**Sahel** (Senegal north, Mali): dry, sandy, acacia and baobab, dusty sky.",
+          "**Tropical West Africa** (Ghana, southern Nigeria): lush green, palms, red soil, haze in the harmattan season (Dec–Feb).",
+          "**East African highlands** (Kenya, Uganda, Rwanda): green hills, eucalyptus, tea, red soil, cool air.",
+          "**Southern Africa**: grassland (highveld), Karoo semi-desert, Kalahari (Botswana), mountains (Lesotho), Mediterranean Western Cape.",
+          "**Hemisphere**: everything south of Kenya and Uganda is in the southern hemisphere — the sun sits in the north."
+        ]
+      },
+      {
+        "type": "figures",
+        "wide": true,
+        "items": [
+          {
+            "kind": "sky",
+            "spec": -26,
+            "title": "Southern Africa",
+            "caption": "Sun in the north"
+          },
+          {
+            "kind": "sky",
+            "spec": 7,
+            "title": "West Africa",
+            "caption": "Sun high"
+          }
+        ]
+      }
+    ],
+    "roads": [
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "y"
+            },
+            "title": "ZA"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yd",
+              "edge": "w"
+            },
+            "title": "KE"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "w"
+            },
+            "title": "GH"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "wd"
+            },
+            "title": "SN"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "Southern Africa: yellow edge lines and sometimes **triple white** dividing lines.",
+          "Kilometre stones and white-painted kerbs are common across francophone Africa.",
+          "Speed bumps (“sleeping policemen”) and police checkpoints are common in West Africa."
+        ]
+      }
+    ],
+    "history": [
+      {
+        "type": "timeline",
+        "items": [
+          {
+            "year": 1652,
+            "event": "Dutch settle the Cape"
+          },
+          {
+            "year": 1884,
+            "event": "Berlin Conference: the “Scramble for Africa”"
+          },
+          {
+            "year": 1910,
+            "event": "Union of South Africa"
+          },
+          {
+            "year": 1948,
+            "event": "Apartheid begins in South Africa"
+          },
+          {
+            "year": 1956,
+            "event": "Tunisia, Morocco and Sudan independent"
+          },
+          {
+            "year": 1957,
+            "event": "Ghana independent",
+            "tag": "Decolonisation"
+          },
+          {
+            "year": 1960,
+            "event": "Year of Africa: Nigeria, Senegal, Madagascar and many more",
+            "tag": "Decolonisation"
+          },
+          {
+            "year": 1962,
+            "event": "Uganda, Rwanda, Algeria independent"
+          },
+          {
+            "year": 1963,
+            "event": "Kenya independent"
+          },
+          {
+            "year": 1966,
+            "event": "Botswana and Lesotho independent"
+          },
+          {
+            "year": 1968,
+            "event": "Swaziland (Eswatini) independent"
+          },
+          {
+            "year": 1975,
+            "event": "Mozambique, Angola, São Tomé independent"
+          },
+          {
+            "year": 1990,
+            "event": "Namibia independent; Mandela released"
+          },
+          {
+            "year": 1994,
+            "event": "Rwandan genocide; first democratic elections in South Africa"
+          },
+          {
+            "year": 2010,
+            "event": "South Africa hosts the World Cup"
+          },
+          {
+            "year": 2011,
+            "event": "Tunisian revolution starts the Arab Spring"
+          }
+        ]
+      }
+    ]
+  },
+  "groups": [
+    {
+      "name": "Southern Africa",
+      "description": "Left driving, yellow edges, good tarmac.",
+      "countries": [
+        "ZA",
+        "BW",
+        "NA",
+        "LS",
+        "SZ"
+      ]
+    },
+    {
+      "name": "East Africa",
+      "description": "Left driving (Rwanda right), Swahili, red dirt.",
+      "countries": [
+        "KE",
+        "UG",
+        "RW",
+        "TZ"
+      ]
+    },
+    {
+      "name": "West Africa",
+      "description": "Right driving, French or English, Sahel to rainforest.",
+      "countries": [
+        "GH",
+        "NG",
+        "SN",
+        "ML"
+      ]
+    },
+    {
+      "name": "North Africa",
+      "description": "Arabic and French, Mediterranean.",
+      "countries": [
+        "TN",
+        "EG"
+      ]
+    },
+    {
+      "name": "Islands",
+      "description": "French or Portuguese, volcanic or rice terraces.",
+      "countries": [
+        "MG",
+        "RE",
+        "ST"
+      ]
+    }
+  ]
+}

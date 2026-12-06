@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+tools/geo/node_modules/
+tools/geo/.cache/
+
+# Build output (npm run build)
+dist/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated review files
+photo-sheets/
+shots/
+test-results/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Logs
+npm-debug.log*
+*.log

@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "GU",
+  "name": "Guam",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "US territory: US signs and plates",
+    "Chamorro place names (Hagåtña)",
+    "Poles with white-and-blue stripes at the base",
+    "Tropical; car with a long antenna front-right"
+  ],
+  "language": {
+    "summary": "English and Chamorro.",
+    "sample": "Hagåtña · Tumon"
+  },
+  "environment": [
+    "Tropical island, limestone plateau"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yy",
+        "edge": "w"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3"
+  ],
+  "confusedWith": [
+    {
+      "code": "MP",
+      "how": "Northern Marianas: similar, fractional mile markers"
+    }
+  ],
+  "history": [
+    {
+      "year": 1565,
+      "event": "Spanish claim"
+    },
+    {
+      "year": 1898,
+      "event": "Ceded to the US"
+    },
+    {
+      "year": 1941,
+      "event": "Japanese occupation",
+      "tag": "War"
+    },
+    {
+      "year": 1950,
+      "event": "US citizenship"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Hagåtña & Tumon",
+      "center": [
+        13.48,
+        144.75
+      ],
+      "span": 0.15,
+      "clues": [
+        "Hotels, capital"
+      ]
+    },
+    {
+      "name": "South Guam",
+      "center": [
+        13.3,
+        144.7
+      ],
+      "span": 0.15,
+      "clues": [
+        "Villages, hills"
+      ]
+    }
+  ]
+}

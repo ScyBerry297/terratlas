@@ -1,0 +1,125 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "RW",
+  "name": "Rwanda",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **right** (unlike Kenya and Uganda)",
+    "“Land of a thousand hills”: terraced green hills, banana plants",
+    "Kinyarwanda, English and French; very clean streets",
+    "Yellow or white centre lines"
+  ],
+  "language": {
+    "summary": "Kinyarwanda, English, French and Swahili.",
+    "sample": "Murakoze · Umudugudu · Kigali",
+    "notes": [
+      "Kinyarwanda “rw”, “cy”, “nk”"
+    ]
+  },
+  "people": [
+    "Umuganda community clean-up; plastic bags banned",
+    "Moto taxis with helmets"
+  ],
+  "environment": [
+    "Hills, eucalyptus, tea; volcanoes in the north-west"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3"
+  ],
+  "confusedWith": [
+    {
+      "code": "UG",
+      "how": "Uganda drives on the left"
+    },
+    {
+      "code": "KE",
+      "how": "Kenya drives on the left"
+    }
+  ],
+  "history": [
+    {
+      "year": 1899,
+      "event": "German colony"
+    },
+    {
+      "year": 1916,
+      "event": "Belgian rule"
+    },
+    {
+      "year": 1962,
+      "event": "Independence"
+    },
+    {
+      "year": 1994,
+      "event": "Genocide against the Tutsi"
+    },
+    {
+      "year": 2009,
+      "event": "Joins the Commonwealth"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Kigali",
+      "center": [
+        -1.95,
+        30.06
+      ],
+      "clues": [
+        "Hilly, clean capital"
+      ]
+    },
+    {
+      "name": "Musanze & volcanoes",
+      "center": [
+        -1.5,
+        29.63
+      ],
+      "clues": [
+        "Volcanoes, gorillas"
+      ]
+    },
+    {
+      "name": "Lake Kivu",
+      "center": [
+        -1.68,
+        29.26
+      ],
+      "clues": [
+        "Lakeside towns"
+      ]
+    },
+    {
+      "name": "Huye & south",
+      "center": [
+        -2.6,
+        29.74
+      ],
+      "clues": [
+        "University town"
+      ]
+    },
+    {
+      "name": "Eastern plains",
+      "center": [
+        -1.9,
+        30.6
+      ],
+      "clues": [
+        "Flatter, drier, Akagera"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "MP",
+  "name": "Northern Mariana Islands",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "US territory: US-style signs",
+    "Mile markers with fractions",
+    "Yellow centre lines (rare)",
+    "Car antenna front-right"
+  ],
+  "language": {
+    "summary": "English, Chamorro, Carolinian.",
+    "sample": "Saipan · Garapan"
+  },
+  "environment": [
+    "Tropical islands"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "n"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3"
+  ],
+  "history": [
+    {
+      "year": 1944,
+      "event": "Battle of Saipan",
+      "tag": "War"
+    },
+    {
+      "year": 1978,
+      "event": "Commonwealth in union with the US"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Saipan",
+      "center": [
+        15.18,
+        145.75
+      ],
+      "span": 0.15,
+      "clues": [
+        "Main island"
+      ]
+    },
+    {
+      "name": "Tinian",
+      "center": [
+        14.99,
+        145.63
+      ],
+      "span": 0.15,
+      "clues": [
+        "WWII airfields"
+      ]
+    },
+    {
+      "name": "Rota",
+      "center": [
+        14.15,
+        145.2
+      ],
+      "span": 0.15,
+      "clues": [
+        "Quiet island"
+      ]
+    }
+  ]
+}

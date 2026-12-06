@@ -1,0 +1,189 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "RO",
+  "name": "Romania",
+  "streetView": "official",
+  "tells": [
+    "Romanian: **ș ț ă î â**",
+    "Hollow concrete poles with holes, often a yellow marker",
+    "Kilometre stones: **red** top = national road, **blue** = county road",
+    "Dacia cars, horse carts in villages, gas pipes along streets",
+    "Plates: white, EU strip **RO**, county code first (B = Bucharest)"
+  ],
+  "language": {
+    "summary": "Romanian; Hungarian in parts of Transylvania.",
+    "sample": "Strada Unirii · Farmacie · Magazin · Primăria",
+    "letters": [
+      "ș",
+      "ț",
+      "ă",
+      "î",
+      "â"
+    ],
+    "notes": [
+      "Hungarian bilingual signs in Szeklerland (Harghita, Covasna)",
+      "“Strada” before street names"
+    ]
+  },
+  "people": [
+    "Orthodox churches; painted monasteries in Bucovina",
+    "Fortified Saxon churches in Transylvania",
+    "Horse carts, wells and fences in villages"
+  ],
+  "environment": [
+    "Carpathian mountains in an arc; flat Wallachian plain",
+    "Danube Delta",
+    "Hot summers, cold winters"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "wd"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "block",
+        "body": "w",
+        "accent": "r",
+        "text": "DN1",
+        "label": "National road stone"
+      },
+      {
+        "style": "block",
+        "body": "w",
+        "accent": "b",
+        "text": "DJ",
+        "label": "County road stone"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "shape": "holes",
+        "marker": "tag",
+        "label": "Hollow concrete, yellow marker"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "RO",
+      "text": "B 123 ABC"
+    },
+    "notes": [
+      "Yellow lines appear in snowy mountain areas"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "HU",
+      "how": "Hungarian has ő ű"
+    },
+    {
+      "code": "MD",
+      "how": "Moldova (no coverage) also writes Romanian"
+    },
+    {
+      "code": "BG",
+      "how": "Bulgaria: Cyrillic"
+    }
+  ],
+  "history": [
+    {
+      "year": 1859,
+      "event": "Union of Wallachia and Moldavia"
+    },
+    {
+      "year": 1878,
+      "event": "Independence"
+    },
+    {
+      "year": 1918,
+      "event": "Union with Transylvania"
+    },
+    {
+      "year": 1947,
+      "event": "Communist rule"
+    },
+    {
+      "year": 1989,
+      "event": "Revolution; Ceaușescu executed"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Bucharest",
+      "center": [
+        44.43,
+        26.1
+      ],
+      "clues": [
+        "Wide boulevards, communist blocks"
+      ]
+    },
+    {
+      "name": "Transylvania (Cluj)",
+      "center": [
+        46.77,
+        23.6
+      ],
+      "clues": [
+        "Saxon villages, Hungarian names"
+      ]
+    },
+    {
+      "name": "Carpathians (Brașov)",
+      "center": [
+        45.5,
+        25.2
+      ],
+      "clues": [
+        "Mountains, castles, forest"
+      ]
+    },
+    {
+      "name": "Maramureș",
+      "center": [
+        47.7,
+        24
+      ],
+      "clues": [
+        "Wooden churches and gates"
+      ]
+    },
+    {
+      "name": "Moldavia (Iași)",
+      "center": [
+        47.16,
+        27.59
+      ],
+      "clues": [
+        "North-east, painted monasteries"
+      ]
+    },
+    {
+      "name": "Wallachian plain",
+      "center": [
+        44.3,
+        25
+      ],
+      "clues": [
+        "Flat farmland"
+      ]
+    },
+    {
+      "name": "Dobruja & coast",
+      "center": [
+        44.17,
+        28.63
+      ],
+      "clues": [
+        "Constanța, Black Sea, Danube Delta"
+      ]
+    }
+  ]
+}

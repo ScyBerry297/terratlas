@@ -1,0 +1,4 @@
+# Python tools for Terratlas. The website itself needs no Python.
+#   pip install -r requirements.txt
+# Used by tools/photos/process_photos.py (import, resize, rotate and review street photos).
+Pillow>=10.0,<14

@@ -1,0 +1,162 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "CL",
+  "name": "Chile",
+  "streetView": "official",
+  "tells": [
+    "Spanish; **white** centre lines (the exception in South America)",
+    "Long thin country: Atacama desert to Patagonia",
+    "Spanish-style bollards",
+    "Tapering poles, wider at the base",
+    "Southern hemisphere: sun in the north"
+  ],
+  "language": {
+    "summary": "Spanish.",
+    "sample": "Avenida Libertador · Botillería · PARE"
+  },
+  "people": [
+    "Lots of Japanese and Korean cars; seafood markets"
+  ],
+  "environment": [
+    "Atacama desert, Mediterranean centre, rainy lakes and forest in the south"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "yd",
+        "edge": "w",
+        "label": "Far south"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "y",
+        "diagonalBand": true,
+        "label": "Spanish-style"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "stopSign": "PARE"
+  },
+  "coverageNotes": [
+    "Gen 3 (mostly white car) and Gen 4 (bluish-grey car)"
+  ],
+  "confusedWith": [
+    {
+      "code": "AR",
+      "how": "Argentina: yellow no-passing lines, A-frame poles"
+    },
+    {
+      "code": "ES",
+      "how": "Spain: same bollards, northern hemisphere"
+    }
+  ],
+  "history": [
+    {
+      "year": 1818,
+      "event": "Independence"
+    },
+    {
+      "year": 1879,
+      "event": "War of the Pacific",
+      "tag": "War"
+    },
+    {
+      "year": 1960,
+      "event": "Valdivia earthquake (strongest ever recorded)"
+    },
+    {
+      "year": 1973,
+      "event": "Pinochet coup"
+    },
+    {
+      "year": 1990,
+      "event": "Return to democracy"
+    },
+    {
+      "year": 2010,
+      "event": "Maule earthquake"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Santiago",
+      "center": [
+        -33.45,
+        -70.67
+      ],
+      "clues": [
+        "Capital under the Andes"
+      ]
+    },
+    {
+      "name": "Atacama",
+      "center": [
+        -23.6,
+        -70.4
+      ],
+      "span": 4,
+      "clues": [
+        "Driest desert, mining"
+      ]
+    },
+    {
+      "name": "Valparaíso",
+      "center": [
+        -33.05,
+        -71.62
+      ],
+      "clues": [
+        "Colourful hills by the port"
+      ]
+    },
+    {
+      "name": "Central valley",
+      "center": [
+        -35.4,
+        -71.6
+      ],
+      "clues": [
+        "Vineyards, farms"
+      ]
+    },
+    {
+      "name": "Lakes District",
+      "center": [
+        -40.5,
+        -72.9
+      ],
+      "clues": [
+        "Volcanoes, German towns"
+      ]
+    },
+    {
+      "name": "Patagonia",
+      "center": [
+        -46,
+        -72.5
+      ],
+      "span": 4,
+      "clues": [
+        "Fjords, glaciers"
+      ]
+    },
+    {
+      "name": "Magallanes",
+      "center": [
+        -53.16,
+        -70.92
+      ],
+      "clues": [
+        "Punta Arenas, yellow lines"
+      ]
+    }
+  ]
+}

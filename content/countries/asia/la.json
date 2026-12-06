@@ -1,0 +1,155 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "LA",
+  "name": "Laos",
+  "streetView": "official",
+  "tells": [
+    "Lao script: rounder and simpler than Thai",
+    "Drives on the **right** (Thailand next door drives on the left)",
+    "Mountains, karst, rice; wooden stilt houses",
+    "Bollards: black-and-white stripes",
+    "Google car with a roof rack outside Vientiane"
+  ],
+  "language": {
+    "summary": "Lao.",
+    "sample": "ວຽງຈັນ · ຖະໜົນ · ລາວ",
+    "letters": [
+      "ວ",
+      "ຽ",
+      "ງ",
+      "ຈ"
+    ],
+    "notes": [
+      "Lao letters lack the little loops and heads of Thai",
+      "Some old French signs (“Rue”)"
+    ]
+  },
+  "people": [
+    "Buddhist wats and monks",
+    "Beerlao signs",
+    "Tuk-tuks and scooters"
+  ],
+  "environment": [
+    "Mountainous north, Mekong plains in the south"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "stripes",
+        "body": "w",
+        "accent": "k",
+        "reflectorShape": "none",
+        "stripeCount": 8,
+        "label": "Black-and-white stripes"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "label": "Concrete poles"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3"
+  ],
+  "confusedWith": [
+    {
+      "code": "TH",
+      "how": "Thailand drives on the left; Thai has loops"
+    },
+    {
+      "code": "KH",
+      "how": "Khmer is taller and more ornate"
+    },
+    {
+      "code": "VN",
+      "how": "Vietnam: Latin script"
+    }
+  ],
+  "history": [
+    {
+      "year": 1353,
+      "event": "Kingdom of Lan Xang"
+    },
+    {
+      "year": 1893,
+      "event": "French protectorate"
+    },
+    {
+      "year": 1953,
+      "event": "Independence"
+    },
+    {
+      "year": 1964,
+      "event": "US bombing campaign (to 1973)",
+      "tag": "War"
+    },
+    {
+      "year": 1975,
+      "event": "Lao People’s Democratic Republic"
+    },
+    {
+      "year": 2021,
+      "event": "Laos–China railway opens"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Vientiane",
+      "center": [
+        17.97,
+        102.6
+      ],
+      "clues": [
+        "Quiet capital on the Mekong"
+      ]
+    },
+    {
+      "name": "Luang Prabang",
+      "center": [
+        19.89,
+        102.13
+      ],
+      "clues": [
+        "Temples and French houses"
+      ]
+    },
+    {
+      "name": "Vang Vieng",
+      "center": [
+        18.92,
+        102.45
+      ],
+      "clues": [
+        "Karst peaks"
+      ]
+    },
+    {
+      "name": "Pakse & south",
+      "center": [
+        15.12,
+        105.8
+      ],
+      "clues": [
+        "Bolaven plateau, coffee"
+      ]
+    },
+    {
+      "name": "Savannakhet",
+      "center": [
+        16.55,
+        104.75
+      ],
+      "clues": [
+        "Flat central plains"
+      ]
+    }
+  ]
+}

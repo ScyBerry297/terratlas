@@ -1,0 +1,134 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "BT",
+  "name": "Bhutan",
+  "streetView": "official",
+  "tells": [
+    "Dzongkha in **Tibetan script** (dots between syllables) beside English",
+    "Drives on the **left** on winding mountain roads",
+    "Every building in traditional style: painted wooden windows, wide roofs",
+    "Prayer flags and white chortens (stupas)",
+    "People in gho and kira (national dress)"
+  ],
+  "language": {
+    "summary": "Dzongkha (Tibetan script) and English.",
+    "sample": "འབྲུག་ཡུལ · ཐིམ་ཕུ",
+    "letters": [
+      "ཀ",
+      "ག",
+      "་",
+      "ཕ"
+    ],
+    "notes": [
+      "Signs are bilingual Dzongkha/English",
+      "Tibetan script hangs from a line, with a dot (tsheg) between every syllable"
+    ]
+  },
+  "people": [
+    "Dzongs (fortress-monasteries), archery grounds",
+    "Protective phallus paintings on houses",
+    "Very little traffic, no traffic lights in Thimphu"
+  ],
+  "environment": [
+    "Steep Himalayan valleys, pine and rhododendron forests",
+    "Rice terraces in Punakha; subtropical south near India"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "notes": [
+      "Narrow, twisting roads with yellow-black safety barriers"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 along the main east–west and north–south roads"
+  ],
+  "confusedWith": [
+    {
+      "code": "NP",
+      "how": "Nepal uses Devanagari"
+    },
+    {
+      "code": "IN",
+      "how": "Sikkim and Darjeeling look similar but write Devanagari or English"
+    }
+  ],
+  "history": [
+    {
+      "year": 1616,
+      "event": "Zhabdrung unifies Bhutan"
+    },
+    {
+      "year": 1907,
+      "event": "Wangchuck monarchy founded"
+    },
+    {
+      "year": 1974,
+      "event": "Opens to tourists"
+    },
+    {
+      "year": 1999,
+      "event": "Television and the internet arrive"
+    },
+    {
+      "year": 2008,
+      "event": "Constitution and first elections"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Thimphu",
+      "center": [
+        27.47,
+        89.64
+      ],
+      "clues": [
+        "Capital in a valley, traditional-style blocks"
+      ]
+    },
+    {
+      "name": "Paro",
+      "center": [
+        27.43,
+        89.42
+      ],
+      "clues": [
+        "Airport valley, Tiger’s Nest monastery"
+      ]
+    },
+    {
+      "name": "Punakha",
+      "center": [
+        27.59,
+        89.87
+      ],
+      "clues": [
+        "Warm valley, great dzong, rice"
+      ]
+    },
+    {
+      "name": "Bumthang",
+      "center": [
+        27.55,
+        90.75
+      ],
+      "clues": [
+        "Central highlands, buckwheat, temples"
+      ]
+    },
+    {
+      "name": "Phuentsholing",
+      "center": [
+        26.85,
+        89.39
+      ],
+      "clues": [
+        "Border town with India"
+      ]
+    }
+  ]
+}

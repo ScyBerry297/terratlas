@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "KZ",
+  "name": "Kazakhstan",
+  "streetView": "official",
+  "tells": [
+    "Kazakh Cyrillic: **ә ғ қ ң ө ұ ү һ і** beside Russian",
+    "Flat steppe to the horizon",
+    "Soviet blocks, Ladas, modern Toyotas and Hyundais",
+    "Coverage is patchy — mainly around big cities"
+  ],
+  "language": {
+    "summary": "Kazakh and Russian (both Cyrillic); a switch to Latin script is planned.",
+    "sample": "Көшесі · Дүкен · Астана",
+    "letters": [
+      "ә",
+      "ғ",
+      "қ",
+      "ң",
+      "ө",
+      "ұ",
+      "ү",
+      "і"
+    ]
+  },
+  "people": [
+    "Mosques and Orthodox churches",
+    "Yurts in summer pastures"
+  ],
+  "environment": [
+    "Steppe, semi-desert; Tian Shan mountains near Almaty"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Limited coverage"
+  ],
+  "confusedWith": [
+    {
+      "code": "KG",
+      "how": "Kyrgyz has ң ө ү but not ә ғ қ"
+    },
+    {
+      "code": "RU",
+      "how": "Russian lacks the extra letters"
+    },
+    {
+      "code": "MN",
+      "how": "Mongolian has ө ү only"
+    }
+  ],
+  "history": [
+    {
+      "year": 1936,
+      "event": "Kazakh SSR"
+    },
+    {
+      "year": 1949,
+      "event": "Soviet nuclear tests at Semipalatinsk begin"
+    },
+    {
+      "year": 1991,
+      "event": "Independence"
+    },
+    {
+      "year": 1997,
+      "event": "Capital moves to Astana"
+    },
+    {
+      "year": 2022,
+      "event": "January unrest"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Almaty",
+      "center": [
+        43.24,
+        76.95
+      ],
+      "clues": [
+        "Mountains behind the city, Soviet avenues"
+      ]
+    },
+    {
+      "name": "Astana",
+      "center": [
+        51.17,
+        71.45
+      ],
+      "clues": [
+        "Futuristic capital on the steppe"
+      ]
+    }
+  ]
+}

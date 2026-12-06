@@ -1,0 +1,201 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "MX",
+  "name": "Mexico",
+  "streetView": "official",
+  "tells": [
+    "Spanish; **ALTO** stop signs",
+    "Yellow centre lines; **topes** (speed bumps) everywhere",
+    "Octagonal concrete poles; painted kerbs",
+    "Brightly painted houses with hand-painted ads",
+    "OXXO convenience stores (red and yellow)"
+  ],
+  "language": {
+    "summary": "Spanish; Nahuatl, Maya and other Indigenous languages.",
+    "sample": "Calle Hidalgo · Tienda · Abarrotes · ALTO",
+    "notes": [
+      "“Abarrotes” (groceries), “Llantera” (tyre shop), “Vulcanizadora”"
+    ]
+  },
+  "people": [
+    "Churches on plazas, tianguis markets",
+    "VW Beetles (older), Nissan Tsurus"
+  ],
+  "environment": [
+    "Northern deserts; central highlands; tropical south and Yucatán"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yy",
+        "edge": "w"
+      },
+      {
+        "centre": "yd",
+        "edge": "wd"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "shape": "oct",
+        "label": "Octagonal concrete"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "stopSign": "ALTO",
+    "plate": {
+      "front": "w",
+      "text": "ABC-123-D",
+      "label": "Varies by state"
+    }
+  },
+  "coverageNotes": [
+    "Gen 2, 3 and 4; a blue car means Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "GT",
+      "how": "Guatemala: red pole bases, chicken buses"
+    },
+    {
+      "code": "US",
+      "how": "US: English, no topes"
+    }
+  ],
+  "history": [
+    {
+      "year": 1521,
+      "event": "Spanish conquest of the Aztecs"
+    },
+    {
+      "year": 1810,
+      "event": "War of Independence begins"
+    },
+    {
+      "year": 1846,
+      "event": "War with the US; loses half its territory",
+      "tag": "War"
+    },
+    {
+      "year": 1910,
+      "event": "Mexican Revolution"
+    },
+    {
+      "year": 1938,
+      "event": "Oil nationalised"
+    },
+    {
+      "year": 1985,
+      "event": "Mexico City earthquake"
+    },
+    {
+      "year": 1994,
+      "event": "NAFTA; Zapatista uprising"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Mexico City",
+      "center": [
+        19.43,
+        -99.13
+      ],
+      "clues": [
+        "Huge high-altitude capital"
+      ]
+    },
+    {
+      "name": "Baja California",
+      "center": [
+        30,
+        -115
+      ],
+      "span": 3,
+      "clues": [
+        "Desert peninsula"
+      ]
+    },
+    {
+      "name": "Northern Mexico",
+      "center": [
+        28.6,
+        -106.1
+      ],
+      "span": 3,
+      "clues": [
+        "Desert ranches"
+      ]
+    },
+    {
+      "name": "Monterrey",
+      "center": [
+        25.67,
+        -100.31
+      ],
+      "clues": [
+        "Industrial north, mountains"
+      ]
+    },
+    {
+      "name": "Jalisco",
+      "center": [
+        20.66,
+        -103.35
+      ],
+      "clues": [
+        "Guadalajara, agave fields"
+      ]
+    },
+    {
+      "name": "Bajío",
+      "center": [
+        21,
+        -101
+      ],
+      "clues": [
+        "Colonial towns"
+      ]
+    },
+    {
+      "name": "Oaxaca",
+      "center": [
+        17.06,
+        -96.73
+      ],
+      "clues": [
+        "Mountains, Indigenous towns"
+      ]
+    },
+    {
+      "name": "Chiapas",
+      "center": [
+        16.75,
+        -93.12
+      ],
+      "clues": [
+        "Jungle and highlands"
+      ]
+    },
+    {
+      "name": "Yucatán",
+      "center": [
+        20.97,
+        -89.62
+      ],
+      "clues": [
+        "Flat limestone, Maya towns"
+      ]
+    },
+    {
+      "name": "Veracruz",
+      "center": [
+        19.2,
+        -96.13
+      ],
+      "clues": [
+        "Tropical Gulf coast"
+      ]
+    }
+  ]
+}

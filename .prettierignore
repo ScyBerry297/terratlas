@@ -1,0 +1,6 @@
+dist/
+vendor/
+data/
+content/
+node_modules/
+tools/geo/node_modules/

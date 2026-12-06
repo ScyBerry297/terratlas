@@ -1,0 +1,164 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "IS",
+  "name": "Iceland",
+  "streetView": "official",
+  "tells": [
+    "**Yellow bollards** with white reflectors",
+    "Icelandic: **þ ð æ**",
+    "Treeless volcanic land: black lava, moss, glaciers",
+    "Single-lane bridges, gravel roads, sheep",
+    "Yellow-backed warning triangles"
+  ],
+  "language": {
+    "summary": "Icelandic.",
+    "sample": "Þingvellir · Reykjavík · Hringvegur · Vegagerðin",
+    "letters": [
+      "þ",
+      "ð",
+      "æ",
+      "ö",
+      "á"
+    ],
+    "notes": [
+      "þ is unique to Icelandic",
+      "Long place names ending in -fjörður, -vík, -staðir"
+    ]
+  },
+  "people": [
+    "Corrugated-iron houses painted bright colours",
+    "Steep-roofed churches; geothermal greenhouses",
+    "Icelandic horses"
+  ],
+  "environment": [
+    "No trees: moss, lava fields, black sand beaches, waterfalls",
+    "Glaciers and volcanoes",
+    "Cool, with very long summer days"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "solid",
+        "body": "y",
+        "reflector": "w",
+        "label": "Yellow post, white reflector"
+      }
+    ],
+    "warningSign": "triangle-yellow-red",
+    "notes": [
+      "Route 1 (Ring Road) circles the island",
+      "Many roads are gravel"
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4, mostly along the Ring Road"
+  ],
+  "confusedWith": [
+    {
+      "code": "FO",
+      "how": "Faroe Islands: little red/yellow sticks, ð but no þ"
+    },
+    {
+      "code": "NO",
+      "how": "Norway has trees and yellow centre lines"
+    }
+  ],
+  "history": [
+    {
+      "year": 874,
+      "event": "Norse settlement"
+    },
+    {
+      "year": 930,
+      "event": "Althing parliament founded"
+    },
+    {
+      "year": 1918,
+      "event": "Sovereign kingdom in union with Denmark"
+    },
+    {
+      "year": 1944,
+      "event": "Republic"
+    },
+    {
+      "year": 1968,
+      "event": "Switches to right-hand traffic"
+    },
+    {
+      "year": 2008,
+      "event": "Banking collapse"
+    },
+    {
+      "year": 2010,
+      "event": "Eyjafjallajökull eruption"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Reykjavík",
+      "center": [
+        64.14,
+        -21.94
+      ],
+      "clues": [
+        "Colourful houses, Hallgrímskirkja"
+      ]
+    },
+    {
+      "name": "Golden Circle",
+      "center": [
+        64.2,
+        -20.6
+      ],
+      "clues": [
+        "Geysir, Þingvellir, farmland"
+      ]
+    },
+    {
+      "name": "South coast",
+      "center": [
+        63.45,
+        -19
+      ],
+      "clues": [
+        "Black beaches, glaciers, waterfalls"
+      ]
+    },
+    {
+      "name": "Westfjords",
+      "center": [
+        65.7,
+        -23
+      ],
+      "clues": [
+        "Steep fjords, gravel roads"
+      ]
+    },
+    {
+      "name": "North (Akureyri)",
+      "center": [
+        65.68,
+        -18.09
+      ],
+      "clues": [
+        "Fjords and lava around Mývatn"
+      ]
+    },
+    {
+      "name": "East fjords",
+      "center": [
+        65.26,
+        -14.4
+      ],
+      "clues": [
+        "Remote fishing villages"
+      ]
+    }
+  ]
+}

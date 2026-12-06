@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "ML",
+  "name": "Mali",
+  "streetView": "limited",
+  "tells": [
+    "French signs; Sahel landscape",
+    "Mud-brick mosques (Djenné)",
+    "Very limited coverage"
+  ],
+  "language": {
+    "summary": "French (formerly official) and Bambara.",
+    "sample": "Bamako · Boutique"
+  },
+  "environment": [
+    "Sahel and Sahara; the Niger river"
+  ],
+  "history": [
+    {
+      "year": 1960,
+      "event": "Independence"
+    },
+    {
+      "year": 2012,
+      "event": "Tuareg rebellion and coup",
+      "tag": "War"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Bamako",
+      "center": [
+        12.64,
+        -8
+      ],
+      "clues": [
+        "Capital on the Niger"
+      ]
+    }
+  ]
+}

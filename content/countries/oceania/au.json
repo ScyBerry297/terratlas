@@ -1,0 +1,220 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "AU",
+  "name": "Australia",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; white road lines",
+    "Bollards: **flat white posts** with a red reflector",
+    "Yellow diamond warning signs; green guide signs",
+    "Eucalyptus, red soil, wide roads; roadhouses",
+    "Stobie poles (steel + concrete) in South Australia"
+  ],
+  "language": {
+    "summary": "English; many Aboriginal place names.",
+    "sample": "Wagga Wagga · Woolworths · Bottle-O · Servo",
+    "notes": [
+      "Place names like Wagga Wagga, Kalgoorlie, Woolloomooloo",
+      "“-up” endings in Western Australia (Joondalup)"
+    ]
+  },
+  "people": [
+    "Utes, road trains, corrugated-iron verandas",
+    "Woolworths and Coles supermarkets"
+  ],
+  "environment": [
+    "Red outback, tropical north, Mediterranean south-west, temperate south-east, Tasmania"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "w",
+        "edge": "w",
+        "label": "No overtaking"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "flat",
+        "body": "w",
+        "reflector": "r",
+        "label": "Flat white, red reflector"
+      }
+    ],
+    "poles": [
+      {
+        "material": "wood",
+        "label": "Wooden (most states)"
+      },
+      {
+        "material": "metal",
+        "shape": "stobie",
+        "label": "Stobie pole (South Australia)"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "speedSign": {
+      "value": 100,
+      "style": "ring"
+    },
+    "directionSigns": [
+      {
+        "background": "g",
+        "foreground": "w",
+        "text": "Sydney 85",
+        "label": "Green guide sign"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "text": "ABC-123",
+      "label": "Varies by state"
+    }
+  },
+  "coverageNotes": [
+    "Gen 1 to Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "NZ",
+      "how": "New Zealand: yellow centre lines, green hills"
+    },
+    {
+      "code": "ZA",
+      "how": "South Africa: yellow edges, Afrikaans"
+    }
+  ],
+  "history": [
+    {
+      "year": 1788,
+      "event": "First Fleet arrives at Sydney"
+    },
+    {
+      "year": 1851,
+      "event": "Gold rush"
+    },
+    {
+      "year": 1901,
+      "event": "Federation"
+    },
+    {
+      "year": 1915,
+      "event": "Gallipoli",
+      "tag": "War"
+    },
+    {
+      "year": 1967,
+      "event": "Aboriginal referendum"
+    },
+    {
+      "year": 1973,
+      "event": "Sydney Opera House opens"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Sydney & NSW coast",
+      "center": [
+        -33.87,
+        151.21
+      ],
+      "clues": [
+        "Harbour city, sandstone",
+        "Sandstone cliffs, eucalyptus bush, red-tile roofs"
+      ]
+    },
+    {
+      "name": "Melbourne & Victoria",
+      "center": [
+        -37.81,
+        144.96
+      ],
+      "clues": [
+        "Trams, wheat plains",
+        "Green dairy country, wheat plains to the north-west"
+      ]
+    },
+    {
+      "name": "Brisbane & Queensland",
+      "center": [
+        -27.47,
+        153.03
+      ],
+      "clues": [
+        "Subtropical, timber houses on stilts",
+        "“Queenslander” houses on stilts with verandas"
+      ]
+    },
+    {
+      "name": "Tropical north (Cairns)",
+      "center": [
+        -16.92,
+        145.77
+      ],
+      "clues": [
+        "Rainforest, sugar cane",
+        "Sugar-cane trains, rainforest"
+      ]
+    },
+    {
+      "name": "Darwin & Top End",
+      "center": [
+        -12.46,
+        130.84
+      ],
+      "clues": [
+        "Tropical savanna, termite mounds",
+        "Termite mounds and tropical savanna"
+      ]
+    },
+    {
+      "name": "Outback",
+      "center": [
+        -23.7,
+        133.88
+      ],
+      "span": 5,
+      "clues": [
+        "Red desert, Alice Springs",
+        "Red sand, spinifex, road trains, roadhouses"
+      ]
+    },
+    {
+      "name": "Perth & WA",
+      "center": [
+        -31.95,
+        115.86
+      ],
+      "clues": [
+        "Sandy, banksia, -up place names",
+        "Sandy soil, banksia, grass trees"
+      ]
+    },
+    {
+      "name": "Adelaide & SA",
+      "center": [
+        -34.93,
+        138.6
+      ],
+      "clues": [
+        "Stobie poles, wine regions",
+        "Stobie poles on almost every street"
+      ]
+    },
+    {
+      "name": "Tasmania",
+      "center": [
+        -42,
+        146.6
+      ],
+      "clues": [
+        "Cool forests",
+        "Cool rainforest, Georgian sandstone towns"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "BR",
+  "name": "Brazil",
+  "streetView": "official",
+  "tells": [
+    "**Portuguese**: ã õ ç, “Rua”, “Avenida”",
+    "**Yellow centre lines**, white edges",
+    "Slim concrete poles with indentations, sometimes holes",
+    "Red soil; Mercosur plates since 2018",
+    "State highway signs with two-letter codes (SP, MG…)"
+  ],
+  "language": {
+    "summary": "Portuguese (Brazilian).",
+    "sample": "Rua das Flores · Farmácia · Padaria · Borracharia · PARE",
+    "notes": [
+      "“Borracharia” (tyre shop) signs everywhere",
+      "“-ção” endings"
+    ]
+  },
+  "people": [
+    "Favelas, murals, Catholic and evangelical churches",
+    "Football pitches, motorbike taxis"
+  ],
+  "environment": [
+    "Amazon, cerrado, Atlantic forest, dry north-east (sertão), pampas in the south"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yy",
+        "edge": "w"
+      },
+      {
+        "centre": "yd",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "shape": "groove",
+        "label": "Slim concrete with grooves"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "stopSign": "PARE",
+    "plate": {
+      "front": "w",
+      "text": "ABC1D23",
+      "label": "Mercosur"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4; blue car in Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "PT",
+      "how": "Portugal: white lines, ladder poles"
+    },
+    {
+      "code": "AR",
+      "how": "Argentina: Spanish, A-frame poles"
+    }
+  ],
+  "history": [
+    {
+      "year": 1500,
+      "event": "Portuguese arrive"
+    },
+    {
+      "year": 1822,
+      "event": "Independence"
+    },
+    {
+      "year": 1888,
+      "event": "Slavery abolished"
+    },
+    {
+      "year": 1889,
+      "event": "Republic"
+    },
+    {
+      "year": 1960,
+      "event": "Brasília becomes the capital"
+    },
+    {
+      "year": 1964,
+      "event": "Military dictatorship (to 1985)"
+    }
+  ],
+  "regions": [
+    {
+      "name": "São Paulo",
+      "center": [
+        -23.55,
+        -46.63
+      ],
+      "clues": [
+        "Megacity",
+        "Grey concrete sprawl with pichação graffiti",
+        "SP- state highway numbers"
+      ]
+    },
+    {
+      "name": "Rio de Janeiro",
+      "center": [
+        -22.9,
+        -43.2
+      ],
+      "clues": [
+        "Mountains and beaches",
+        "Favelas on steep hills, granite domes"
+      ]
+    },
+    {
+      "name": "Minas Gerais",
+      "center": [
+        -19.9,
+        -43.9
+      ],
+      "clues": [
+        "Hills, colonial towns, red soil",
+        "Rolling hills with bright red soil and eucalyptus",
+        "Baroque churches in colonial towns"
+      ]
+    },
+    {
+      "name": "Bahia",
+      "center": [
+        -12.97,
+        -38.5
+      ],
+      "clues": [
+        "Afro-Brazilian culture, coast",
+        "Coconut palms, colourful colonial Salvador"
+      ]
+    },
+    {
+      "name": "North-east",
+      "center": [
+        -7.5,
+        -38
+      ],
+      "span": 4,
+      "clues": [
+        "Dry sertão, cacti",
+        "Caatinga scrub and cacti, low houses with clay tiles",
+        "Very bright, dry light"
+      ]
+    },
+    {
+      "name": "Amazon",
+      "center": [
+        -3.1,
+        -60
+      ],
+      "span": 5,
+      "clues": [
+        "Rainforest, rivers",
+        "Few roads; river towns; red dirt"
+      ]
+    },
+    {
+      "name": "Paraná & Santa Catarina",
+      "center": [
+        -26,
+        -50.5
+      ],
+      "span": 3,
+      "clues": [
+        "Araucaria pines, German towns",
+        "Araucaria pines, cooler weather",
+        "German-style houses around Blumenau"
+      ]
+    },
+    {
+      "name": "Rio Grande do Sul",
+      "center": [
+        -30,
+        -53
+      ],
+      "span": 3,
+      "clues": [
+        "Pampas, gaúchos",
+        "Pampas grassland and gaúcho culture"
+      ]
+    },
+    {
+      "name": "Mato Grosso",
+      "center": [
+        -13,
+        -56
+      ],
+      "span": 4,
+      "clues": [
+        "Soy fields to the horizon",
+        "Endless flat soy fields, wide red dirt roads"
+      ]
+    },
+    {
+      "name": "Brasília",
+      "center": [
+        -15.79,
+        -47.88
+      ],
+      "clues": [
+        "Modernist capital",
+        "Modernist superblocks and very wide avenues"
+      ]
+    }
+  ]
+}

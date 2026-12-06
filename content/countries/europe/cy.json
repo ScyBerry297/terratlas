@@ -1,0 +1,135 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "CY",
+  "name": "Cyprus",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; plates are white front, **yellow rear** like the UK",
+    "Greek script in the south (Turkish in the north)",
+    "Rooftop solar water heaters on almost every house",
+    "Dry scrub, white villages, pine-covered Troodos mountains",
+    "British leftovers: red post boxes, English signs"
+  ],
+  "language": {
+    "summary": "Greek and Turkish; English is widely used.",
+    "sample": "Λεμεσός · Λευκωσία · Οδός",
+    "letters": [
+      "Λ",
+      "Σ",
+      "Ω",
+      "Δ"
+    ],
+    "notes": [
+      "Greek with Latin transliteration on road signs",
+      "Turkish (ş ğ ı) in the north"
+    ]
+  },
+  "people": [
+    "Orthodox churches and painted Byzantine chapels",
+    "Tavernas, halloumi, British expats",
+    "Nicosia is divided by a UN buffer zone"
+  ],
+  "environment": [
+    "Hot dry summers and brown hills",
+    "Troodos pine forests with winter snow",
+    "Salt lakes at Larnaca and Limassol"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "rear": "y",
+      "euStrip": "CY",
+      "text": "ABC 123"
+    }
+  },
+  "coverageNotes": [
+    "Official coverage began rolling out in late 2025"
+  ],
+  "confusedWith": [
+    {
+      "code": "GR",
+      "how": "Greece drives on the right with white plates"
+    },
+    {
+      "code": "MT",
+      "how": "Malta also drives on the left but writes Maltese and is built of yellow limestone"
+    }
+  ],
+  "history": [
+    {
+      "year": 1878,
+      "event": "British administration"
+    },
+    {
+      "year": 1960,
+      "event": "Independence"
+    },
+    {
+      "year": 1974,
+      "event": "Coup and Turkish invasion; island divided",
+      "tag": "War"
+    },
+    {
+      "year": 1983,
+      "event": "Northern Cyprus declared (recognised only by Turkey)"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Nicosia",
+      "center": [
+        35.17,
+        33.36
+      ],
+      "clues": [
+        "Divided capital with the Green Line"
+      ]
+    },
+    {
+      "name": "Limassol",
+      "center": [
+        34.68,
+        33.04
+      ],
+      "clues": [
+        "Coastal city with high-rises"
+      ]
+    },
+    {
+      "name": "Troodos",
+      "center": [
+        34.93,
+        32.87
+      ],
+      "clues": [
+        "Pine mountains and stone villages"
+      ]
+    },
+    {
+      "name": "Paphos",
+      "center": [
+        34.77,
+        32.42
+      ],
+      "clues": [
+        "West coast, banana plantations, ruins"
+      ]
+    },
+    {
+      "name": "Larnaca & Ayia Napa",
+      "center": [
+        34.95,
+        33.7
+      ],
+      "clues": [
+        "Flat east, beaches, red soil and potato fields"
+      ]
+    }
+  ]
+}

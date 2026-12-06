@@ -1,0 +1,147 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "PE",
+  "name": "Peru",
+  "streetView": "official",
+  "tells": [
+    "Spanish; yellow centre, white edges on two-lane roads",
+    "Coastal desert towns of unfinished brick houses",
+    "Political names painted on walls and hillsides",
+    "Pole bases painted black",
+    "Mototaxis everywhere"
+  ],
+  "language": {
+    "summary": "Spanish; Quechua and Aymara.",
+    "sample": "Jirón · Avenida · Bodega · PARE",
+    "notes": [
+      "“Jirón” (street) is very Peruvian"
+    ]
+  },
+  "people": [
+    "Indigenous dress in the highlands, mototaxis, chifas (Chinese-Peruvian restaurants)"
+  ],
+  "environment": [
+    "Coastal desert, Andes, Amazon"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "yd",
+        "edge": "w"
+      },
+      {
+        "centre": "wd",
+        "edge": "w",
+        "label": "Divided highways"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "base": "k",
+        "label": "Black-painted base"
+      }
+    ],
+    "warningSign": "diamond-yellow",
+    "stopSign": "PARE"
+  },
+  "coverageNotes": [
+    "Gen 3 (white and black cars, no antenna) and Gen 4 (dark grey)"
+  ],
+  "confusedWith": [
+    {
+      "code": "BO",
+      "how": "Bolivia: more altiplano"
+    },
+    {
+      "code": "CL",
+      "how": "Chile: white centre lines"
+    }
+  ],
+  "history": [
+    {
+      "year": 1532,
+      "event": "Spanish conquest of the Inca"
+    },
+    {
+      "year": 1821,
+      "event": "Independence"
+    },
+    {
+      "year": 1879,
+      "event": "War of the Pacific",
+      "tag": "War"
+    },
+    {
+      "year": 1980,
+      "event": "Shining Path insurgency",
+      "tag": "War"
+    },
+    {
+      "year": 2000,
+      "event": "Fujimori falls"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Lima",
+      "center": [
+        -12.05,
+        -77.04
+      ],
+      "clues": [
+        "Grey desert megacity"
+      ]
+    },
+    {
+      "name": "Cusco & Sacred Valley",
+      "center": [
+        -13.53,
+        -71.97
+      ],
+      "clues": [
+        "Inca stone, terraces"
+      ]
+    },
+    {
+      "name": "Arequipa",
+      "center": [
+        -16.4,
+        -71.54
+      ],
+      "clues": [
+        "White volcanic stone"
+      ]
+    },
+    {
+      "name": "North coast",
+      "center": [
+        -8.1,
+        -79.03
+      ],
+      "clues": [
+        "Trujillo, desert"
+      ]
+    },
+    {
+      "name": "Puno & Titicaca",
+      "center": [
+        -15.84,
+        -70.02
+      ],
+      "clues": [
+        "High lake"
+      ]
+    },
+    {
+      "name": "Amazon (Iquitos)",
+      "center": [
+        -3.75,
+        -73.25
+      ],
+      "clues": [
+        "River city, mototaxis"
+      ]
+    }
+  ]
+}

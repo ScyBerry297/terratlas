@@ -1,0 +1,153 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "MT",
+  "name": "Malta",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; honey-coloured limestone everywhere",
+    "Maltese: **ħ ġ ċ ż**, “Triq” (street)",
+    "Plates: white, EU strip **M**",
+    "Domed churches, saint statues on corners, enclosed wooden balconies",
+    "Dry, terraced fields with stone walls"
+  ],
+  "language": {
+    "summary": "Maltese and English.",
+    "sample": "Triq il-Kbira · Ħal Qormi · Żebbuġ",
+    "letters": [
+      "ħ",
+      "ġ",
+      "ċ",
+      "ż",
+      "għ"
+    ]
+  },
+  "people": [
+    "Catholic festas and fireworks",
+    "Colourful buses, old British red phone boxes"
+  ],
+  "environment": [
+    "Treeless limestone, prickly pear, dry summers"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "ww",
+        "edge": "w"
+      }
+    ],
+    "poles": [
+      {
+        "material": "conc",
+        "color": "#cdb68a",
+        "label": "Tan-painted poles"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "M",
+      "text": "ABC 123"
+    },
+    "notes": [
+      "Double white lines between lanes",
+      "Yellow lines only at bus stops and disabled bays",
+      "Bollards are rare"
+    ]
+  },
+  "coverageNotes": [
+    "Fully covered"
+  ],
+  "confusedWith": [
+    {
+      "code": "CY",
+      "how": "Cyprus also drives on the left, with Greek script and yellow rear plates"
+    },
+    {
+      "code": "IT",
+      "how": "Sicily nearby: right-hand traffic"
+    }
+  ],
+  "history": [
+    {
+      "year": 1530,
+      "event": "Knights of St John"
+    },
+    {
+      "year": 1565,
+      "event": "Great Siege by the Ottomans"
+    },
+    {
+      "year": 1800,
+      "event": "British rule"
+    },
+    {
+      "year": 1942,
+      "event": "Awarded the George Cross for its wartime siege",
+      "tag": "War"
+    },
+    {
+      "year": 1964,
+      "event": "Independence"
+    },
+    {
+      "year": 1979,
+      "event": "British forces leave"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Valletta",
+      "center": [
+        35.9,
+        14.51
+      ],
+      "span": 0.1,
+      "clues": [
+        "Fortified capital with balconies"
+      ]
+    },
+    {
+      "name": "Sliema & St Julian’s",
+      "center": [
+        35.92,
+        14.49
+      ],
+      "span": 0.1,
+      "clues": [
+        "Seafront apartments"
+      ]
+    },
+    {
+      "name": "Mdina & centre",
+      "center": [
+        35.89,
+        14.4
+      ],
+      "span": 0.1,
+      "clues": [
+        "Hilltop old capital"
+      ]
+    },
+    {
+      "name": "Gozo",
+      "center": [
+        36.04,
+        14.25
+      ],
+      "span": 0.1,
+      "clues": [
+        "Quieter, greener island"
+      ]
+    },
+    {
+      "name": "Marsaxlokk & south",
+      "center": [
+        35.84,
+        14.54
+      ],
+      "span": 0.1,
+      "clues": [
+        "Fishing boats (luzzu)"
+      ]
+    }
+  ]
+}

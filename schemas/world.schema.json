@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://terratlas.app/schemas/world.schema.json",
+  "title": "Terratlas world guide",
+  "description": "content/world.json: the world-level tabs.",
+  "type": "object",
+  "required": ["title", "tabs"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "$comment": { "type": "string" },
+    "title": { "type": "string" },
+    "intro": { "type": "string" },
+    "tabs": {
+      "type": "object",
+      "propertyNames": { "enum": ["start", "scripts", "roads", "furniture", "signs", "sky", "history"] },
+      "additionalProperties": { "$ref": "country.schema.json#/$defs/blocks" }
+    }
+  }
+}

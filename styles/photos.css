@@ -1,0 +1,116 @@
+/* Photo galleries, the lightbox and photo markers on the map. */
+.phs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin: 10px 0;
+}
+figure.ph {
+  margin: 0;
+}
+.phb {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: #0002;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: zoom-in;
+  aspect-ratio: 16/10;
+}
+.phb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+.phb:hover img {
+  transform: scale(1.04);
+}
+figure.ph figcaption {
+  font-size: 14px;
+  line-height: 1.35;
+  margin-top: 6px;
+}
+.cr {
+  display: block;
+  font-size: 12px;
+  color: var(--mut);
+  margin-top: 2px;
+}
+.lb {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: #0b0d0fe8;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+.lb[hidden] {
+  display: none;
+}
+.lbin {
+  position: relative;
+  max-width: min(1000px, 96vw);
+  width: 100%;
+  max-height: 96vh;
+  overflow: auto;
+  background: #16191c;
+  color: #eceee9;
+  border-radius: 12px;
+}
+.lbin img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  background: #000;
+  display: block;
+}
+.lbcap {
+  padding: 12px 16px 16px;
+}
+.lbcap .cr {
+  color: #a3aab1;
+}
+.lbcap a {
+  color: #ffc414;
+}
+.lbbtns {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.lbbtns .btn.alt {
+  background: #2b3035;
+  color: #fff;
+  border-color: #454b51;
+}
+.lbx {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 0;
+  background: #000b;
+  color: #fff;
+  font-size: 26px;
+  cursor: pointer;
+  z-index: 2;
+}
+#map .phm rect {
+  fill: #fff;
+  stroke: #24282c;
+  stroke-width: 1.5;
+}
+#map .phm circle {
+  fill: #24282c;
+}
+#map .phm {
+  cursor: zoom-in;
+}

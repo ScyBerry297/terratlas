@@ -1,0 +1,238 @@
+{
+  "$schema": "../../schemas/continent.schema.json",
+  "id": "namerica",
+  "intro": "Dominated by the USA, Canada and Mexico, plus Central America and the Caribbean. **Yellow centre lines, diamond warning signs and no bollards** — distinguish countries by language, plates, poles and landscape.",
+  "tabs": {
+    "overview": [
+      {
+        "type": "callout",
+        "title": "North & Central America in five seconds",
+        "items": [
+          "Right-hand traffic everywhere except **US Virgin Islands, Bermuda** and most former British Caribbean islands.",
+          "Yellow centre lines, white edges. Greenland is the white-line exception.",
+          "Spanish → Mexico, Guatemala, Panama, Costa Rica, Dominican Republic, Puerto Rico. French → Quebec, Martinique. Dutch/Papiamentu → Curaçao.",
+          "Stop signs: STOP (US, English Canada), ARRÊT (Quebec), ALTO (Mexico, Central America), PARE (Dominican Republic, Puerto Rico)."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How the region divides"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**USA**: huge — learn states via plates, landscape, road signs (state route shields) and vegetation.",
+          "**Canada**: like the US but km/h, bilingual signs, distinct provincial plates, more spruce and snow.",
+          "**Mexico & Central America**: Spanish, topes (speed bumps), painted kerbs, octagonal poles, colourful walls with painted ads.",
+          "**Caribbean**: islands with US, French, Dutch or British systems; tropical; often left driving (USVI, Bermuda).",
+          "**Greenland**: tiny towns of colourful wooden houses on rock, no roads between towns."
+        ]
+      }
+    ],
+    "language": [
+      {
+        "type": "list",
+        "items": [
+          "**English**: USA, Canada (except Quebec), Bermuda, USVI, Caribbean.",
+          "**Spanish**: Mexico, Guatemala, Panama, Costa Rica, Dominican Republic, Puerto Rico (with English).",
+          "**French**: Quebec, New Brunswick (bilingual), Martinique, Saint Pierre and Miquelon.",
+          "**Dutch & Papiamentu**: Curaçao (“kas”, “bon bini”).",
+          "**Greenlandic & Danish**: Greenland (very long words with q and double letters).",
+          "**Mayan languages**: highland Guatemala and Yucatán."
+        ]
+      },
+      {
+        "type": "scriptSample",
+        "text": "Bon bini · Bienvenue · Bienvenidos · Tikilluarit",
+        "caption": "“Welcome” in Papiamentu, French, Spanish and Greenlandic"
+      }
+    ],
+    "people": [
+      {
+        "type": "list",
+        "items": [
+          "**USA/Canada**: big pickup trucks, wide roads, strip malls, wooden houses, mailboxes on posts, school buses.",
+          "**Mexico/Central America**: concrete houses painted in bright colours with hand-painted ads, tiendas, chicken buses (Guatemala), topes.",
+          "**Caribbean**: colourful wooden or concrete houses, cricket in British islands, French bakeries in Martinique, Dutch colonial colours in Curaçao."
+        ]
+      }
+    ],
+    "climate": [
+      {
+        "type": "list",
+        "items": [
+          "Boreal forest and tundra in Canada and Alaska; prairies in the Great Plains; deserts in the US Southwest and northern Mexico; subtropical south-east US; tropical Central America and Caribbean.",
+          "Guatemala and Costa Rica: volcanoes and highland forest. Mexico: everything from desert cacti to Yucatán jungle."
+        ]
+      },
+      {
+        "type": "figures",
+        "wide": true,
+        "items": [
+          {
+            "kind": "sky",
+            "spec": 45,
+            "title": "Canada / northern US",
+            "caption": "Sun south and fairly low"
+          },
+          {
+            "kind": "sky",
+            "spec": 18,
+            "title": "Caribbean",
+            "caption": "Very high sun"
+          }
+        ]
+      }
+    ],
+    "roads": [
+      {
+        "type": "figures",
+        "items": [
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yy",
+              "edge": "w"
+            },
+            "title": "US"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yd",
+              "edge": "w"
+            },
+            "title": "CA",
+            "caption": "Single yellow dashed is common"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "yy",
+              "edge": "wd"
+            },
+            "title": "MX"
+          },
+          {
+            "kind": "roadLines",
+            "spec": {
+              "centre": "wd",
+              "edge": "w"
+            },
+            "title": "GL"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "Yellow diamond warning signs throughout; Mexico and Central America add Spanish text.",
+          "Mile vs km: USA, Puerto Rico (speed in mph, distances in km) and USVI use mph; Canada and Mexico use km/h.",
+          "Mexico: octagonal concrete poles, painted kerbs, “TOPE” warning signs."
+        ]
+      }
+    ],
+    "history": [
+      {
+        "type": "timeline",
+        "items": [
+          {
+            "year": 1492,
+            "event": "Columbus reaches the Caribbean"
+          },
+          {
+            "year": 1521,
+            "event": "Spanish conquest of the Aztec Empire"
+          },
+          {
+            "year": 1776,
+            "event": "US Declaration of Independence"
+          },
+          {
+            "year": 1821,
+            "event": "Mexico and Central America independent from Spain"
+          },
+          {
+            "year": 1867,
+            "event": "Canadian Confederation; US buys Alaska"
+          },
+          {
+            "year": 1898,
+            "event": "Spanish–American War: US takes Puerto Rico"
+          },
+          {
+            "year": 1917,
+            "event": "US buys the Danish West Indies (US Virgin Islands)"
+          },
+          {
+            "year": 1914,
+            "event": "Panama Canal opens"
+          },
+          {
+            "year": 1959,
+            "event": "Cuban Revolution; Alaska and Hawaii become states"
+          },
+          {
+            "year": 1965,
+            "event": "Canada adopts the maple leaf flag"
+          },
+          {
+            "year": 1994,
+            "event": "NAFTA"
+          },
+          {
+            "year": 1999,
+            "event": "Panama takes full control of the canal"
+          },
+          {
+            "year": 2001,
+            "event": "9/11 attacks"
+          },
+          {
+            "year": 2026,
+            "event": "USA, Canada and Mexico co-host the World Cup"
+          }
+        ]
+      }
+    ]
+  },
+  "groups": [
+    {
+      "name": "USA & Canada",
+      "description": "Yellow lines, diamonds, wooden poles, huge distances.",
+      "countries": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "name": "Mexico & Central America",
+      "description": "Spanish, topes, colourful painted walls.",
+      "countries": [
+        "MX",
+        "GT",
+        "PA",
+        "CR"
+      ]
+    },
+    {
+      "name": "Caribbean",
+      "description": "Islands with US, Dutch or French systems.",
+      "countries": [
+        "PR",
+        "DO",
+        "VI",
+        "CW",
+        "BM",
+        "MQ"
+      ]
+    },
+    {
+      "name": "Arctic",
+      "description": "Colourful houses on bare rock.",
+      "countries": [
+        "GL"
+      ]
+    }
+  ]
+}

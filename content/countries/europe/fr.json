@@ -1,0 +1,268 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "FR",
+  "name": "France",
+  "streetView": "official",
+  "tells": [
+    "Long white **edge dashes**; white centre lines",
+    "Bollards: white with a **black band** and a **red-orange** reflector",
+    "Plates: AB-123-CD with **blue strips on both ends**",
+    "Direction signs: **blue** autoroute, **green** main routes, **white** local",
+    "Kilometre stones with **red** tops (N roads) or **yellow** tops (D roads)"
+  ],
+  "language": {
+    "summary": "French; Breton, Basque, Occitan, Alsatian and Corsican regionally.",
+    "sample": "Rue de l’Église · Boulangerie · Tabac · Pharmacie",
+    "letters": [
+      "é",
+      "è",
+      "ç",
+      "œ",
+      "ê"
+    ],
+    "notes": [
+      "Bilingual signs in Brittany, the Basque Country, Corsica and Occitanie",
+      "Red “Tabac” lozenge signs outside newsagents"
+    ]
+  },
+  "people": [
+    "Boulangeries, café terraces, roundabouts with sculptures",
+    "Stone villages; half-timbered houses in Alsace and Normandy",
+    "Renault, Peugeot and Citroën everywhere"
+  ],
+  "environment": [
+    "Normandy pasture, Beauce wheat plains, Alps and Pyrenees",
+    "Provence: lavender, olives, cypress",
+    "Landes: endless pine forest; plane trees line southern roads"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "wld",
+        "label": "Long edge dashes"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "#ff5a1f",
+        "label": "Black band, red-orange reflector"
+      },
+      {
+        "style": "block",
+        "body": "w",
+        "accent": "r",
+        "text": "N 7",
+        "label": "Kilometre stone, national road"
+      },
+      {
+        "style": "block",
+        "body": "w",
+        "accent": "y",
+        "text": "D 12",
+        "label": "Kilometre stone, departmental road"
+      }
+    ],
+    "poles": [
+      {
+        "material": "wood",
+        "marker": "bsq",
+        "label": "Wooden, often with a small blue tag"
+      }
+    ],
+    "directionSigns": [
+      {
+        "background": "b",
+        "foreground": "w",
+        "text": "Paris 120",
+        "label": "Autoroute: blue"
+      },
+      {
+        "background": "g",
+        "foreground": "w",
+        "text": "Lyon 45",
+        "label": "Main routes: green"
+      },
+      {
+        "background": "w",
+        "foreground": "k",
+        "text": "Village 6",
+        "label": "Local: white"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "F",
+      "text": "AB-123-CD",
+      "label": "Blue strip on both ends"
+    }
+  },
+  "coverageNotes": [
+    "Gen 2, 3 and 4; the overseas regions (Réunion, Martinique) have their own pages"
+  ],
+  "confusedWith": [
+    {
+      "code": "BE",
+      "how": "Belgian plates have red text; Belgian roads are concrete or cobbled"
+    },
+    {
+      "code": "ES",
+      "how": "Spanish bollards have yellow reflectors; plates are 1234 BCD"
+    },
+    {
+      "code": "CH",
+      "how": "French-speaking Switzerland has Swiss plates and green motorway signs"
+    }
+  ],
+  "history": [
+    {
+      "year": 1789,
+      "event": "French Revolution"
+    },
+    {
+      "year": 1830,
+      "event": "Conquest of Algeria begins"
+    },
+    {
+      "year": 1871,
+      "event": "Loses Alsace-Lorraine (regained 1918)"
+    },
+    {
+      "year": 1914,
+      "event": "WWI: the Western Front runs through the north-east",
+      "tag": "War"
+    },
+    {
+      "year": 1940,
+      "event": "German occupation",
+      "tag": "War"
+    },
+    {
+      "year": 1958,
+      "event": "Fifth Republic"
+    },
+    {
+      "year": 1962,
+      "event": "Algeria independent"
+    },
+    {
+      "year": 2019,
+      "event": "Notre-Dame fire"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Paris",
+      "center": [
+        48.86,
+        2.35
+      ],
+      "clues": [
+        "Haussmann apartment blocks, zinc roofs, Métro signs"
+      ]
+    },
+    {
+      "name": "Brittany",
+      "center": [
+        48.1,
+        -3
+      ],
+      "clues": [
+        "Granite houses, slate roofs, Breton bilingual signs"
+      ]
+    },
+    {
+      "name": "Normandy",
+      "center": [
+        49.2,
+        0
+      ],
+      "clues": [
+        "Hedged fields (bocage), half-timbered houses, apple orchards"
+      ]
+    },
+    {
+      "name": "Alsace",
+      "center": [
+        48.3,
+        7.4
+      ],
+      "clues": [
+        "German place names, half-timbered villages, vineyards"
+      ]
+    },
+    {
+      "name": "Provence & Riviera",
+      "center": [
+        43.7,
+        6
+      ],
+      "clues": [
+        "Olives, lavender, cypress, red-tile roofs"
+      ]
+    },
+    {
+      "name": "French Alps",
+      "center": [
+        45.5,
+        6.6
+      ],
+      "clues": [
+        "Ski resorts and chalets"
+      ]
+    },
+    {
+      "name": "Landes & Bordeaux",
+      "center": [
+        44.2,
+        -0.8
+      ],
+      "clues": [
+        "Pine forest, vineyards, Atlantic dunes"
+      ]
+    },
+    {
+      "name": "Occitanie & Pyrenees",
+      "center": [
+        43,
+        1.5
+      ],
+      "clues": [
+        "Pink-brick Toulouse, mountain villages"
+      ]
+    },
+    {
+      "name": "Corsica",
+      "center": [
+        42.1,
+        9.1
+      ],
+      "clues": [
+        "Mountainous island, Corsican names on signs"
+      ]
+    },
+    {
+      "name": "Burgundy & Centre",
+      "center": [
+        47,
+        4
+      ],
+      "clues": [
+        "Wheat plains, vineyards, châteaux"
+      ]
+    },
+    {
+      "name": "Hauts-de-France",
+      "center": [
+        50.3,
+        2.8
+      ],
+      "clues": [
+        "Flat, red brick, WWI cemeteries"
+      ]
+    }
+  ]
+}

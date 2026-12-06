@@ -1,0 +1,170 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "BE",
+  "name": "Belgium",
+  "streetView": "official",
+  "tells": [
+    "Plates: white with **red characters** (1-ABC-123)",
+    "Dutch in Flanders, French in Wallonia, German in the far east",
+    "Concrete slab roads with regular joints, and cobblestones",
+    "Brick houses lining almost every road (ribbon development)",
+    "Road lines are often just a single white line or none at all"
+  ],
+  "language": {
+    "summary": "Dutch (Flemish) in the north, French in the south, German in the east; Brussels is bilingual.",
+    "sample": "Rue de la Station · Stationsstraat · Gemeente · Frituur",
+    "letters": [
+      "ij",
+      "é",
+      "ç"
+    ],
+    "notes": [
+      "Dutch in Flanders (straat, gemeente), French in Wallonia (rue, commune)",
+      "German-speaking municipalities around Eupen and Sankt Vith",
+      "Many places have two names: Liège/Luik, Mons/Bergen"
+    ]
+  },
+  "people": [
+    "Frituur/friterie chip shops and Catholic churches with tall towers",
+    "Red-brown brick houses of every style, side by side",
+    "Comic-strip murals in Brussels"
+  ],
+  "environment": [
+    "Flat Flanders with polders; hilly forests in the Ardennes",
+    "Grey skies, very green fields, intensive farming",
+    "Coal slag heaps around Charleroi and Liège"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "n",
+        "edge": "w",
+        "label": "Minor roads: edge line only"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "textColor": "r",
+      "euStrip": "B",
+      "text": "1-ABC-123",
+      "label": "Red characters on white"
+    },
+    "notes": [
+      "Concrete roads with expansion joints are a Belgian signature",
+      "“Multi-dot” lines help drain rainwater",
+      "Bollards vary a lot: white with yellow, white or red reflectors"
+    ]
+  },
+  "coverageNotes": [
+    "Fully covered with Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "NL",
+      "how": "Dutch plates are yellow; Dutch roads are smoother with red cycle paths"
+    },
+    {
+      "code": "FR",
+      "how": "French plates are AB-123-CD; long edge dashes"
+    },
+    {
+      "code": "LU",
+      "how": "Luxembourg plates are yellow"
+    }
+  ],
+  "history": [
+    {
+      "year": 1830,
+      "event": "Independence from the Netherlands"
+    },
+    {
+      "year": 1885,
+      "event": "King Leopold II’s Congo Free State"
+    },
+    {
+      "year": 1914,
+      "event": "Invaded in WWI",
+      "tag": "War"
+    },
+    {
+      "year": 1940,
+      "event": "Occupied in WWII",
+      "tag": "War"
+    },
+    {
+      "year": 1960,
+      "event": "Congo independent"
+    },
+    {
+      "year": 1993,
+      "event": "Becomes a federal state"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Brussels",
+      "center": [
+        50.85,
+        4.35
+      ],
+      "clues": [
+        "Bilingual French/Dutch street signs",
+        "Art Nouveau houses, trams"
+      ]
+    },
+    {
+      "name": "Flemish coast",
+      "center": [
+        51.2,
+        2.9
+      ],
+      "clues": [
+        "Flat polders, dunes, Dutch text, wind turbines"
+      ]
+    },
+    {
+      "name": "Antwerp & Kempen",
+      "center": [
+        51.2,
+        4.7
+      ],
+      "clues": [
+        "Port city; heathland and pine in the Kempen"
+      ]
+    },
+    {
+      "name": "Ghent & Bruges",
+      "center": [
+        51.1,
+        3.5
+      ],
+      "clues": [
+        "Brick houses, canals, cobbles"
+      ]
+    },
+    {
+      "name": "Liège & Ardennes",
+      "center": [
+        50.3,
+        5.6
+      ],
+      "clues": [
+        "Wooded hills, stone houses, French text"
+      ]
+    },
+    {
+      "name": "Hainaut",
+      "center": [
+        50.45,
+        4
+      ],
+      "clues": [
+        "Old mining towns, slag heaps, red brick"
+      ]
+    }
+  ]
+}

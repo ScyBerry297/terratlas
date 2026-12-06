@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "AM",
+  "name": "Armenia",
+  "streetView": "none",
+  "tells": [
+    "Armenian script: hooks and loops on a baseline",
+    "Volcanic stone churches, Mount Ararat views"
+  ],
+  "language": {
+    "summary": "Armenian.",
+    "sample": "Երևան · փողոց",
+    "letters": [
+      "Ե",
+      "ր",
+      "և",
+      "ա",
+      "ն"
+    ]
+  },
+  "environment": [
+    "Mountainous highland, dry summers"
+  ],
+  "history": [
+    {
+      "year": 301,
+      "event": "First state to adopt Christianity"
+    },
+    {
+      "year": 1915,
+      "event": "Armenian genocide"
+    },
+    {
+      "year": 1991,
+      "event": "Independence"
+    },
+    {
+      "year": 2020,
+      "event": "Nagorno-Karabakh war",
+      "tag": "War"
+    }
+  ]
+}

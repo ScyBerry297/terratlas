@@ -1,0 +1,29 @@
+name: Clue correction
+description: Something in a guide is wrong or out of date (a bollard, line colour, plate, fact…)
+labels: [content, correction]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Country or region
+      placeholder: e.g. Kenya, or Kenya › Coast
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      placeholder: Quote the text or describe the drawing.
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Evidence
+      description: A Street View link, photo or source that shows it.

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "CU",
+  "name": "Cuba",
+  "streetView": "none",
+  "tells": [
+    "No official coverage, but a TimeGuessr favourite",
+    "1950s American cars and Soviet Ladas",
+    "Spanish; revolutionary slogans on walls"
+  ],
+  "language": {
+    "summary": "Spanish.",
+    "sample": "La Habana · Patria o Muerte"
+  },
+  "environment": [
+    "Tropical, flat sugar-cane plains, tobacco valleys"
+  ],
+  "history": [
+    {
+      "year": 1898,
+      "event": "Independence from Spain"
+    },
+    {
+      "year": 1959,
+      "event": "Revolution: Castro takes power"
+    },
+    {
+      "year": 1962,
+      "event": "Cuban Missile Crisis"
+    },
+    {
+      "year": 1991,
+      "event": "“Special Period” after the USSR collapses"
+    },
+    {
+      "year": 2015,
+      "event": "US relations restored"
+    }
+  ]
+}

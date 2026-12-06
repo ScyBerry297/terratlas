@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "MQ",
+  "name": "Martinique",
+  "streetView": "limited",
+  "center": [
+    14.64,
+    -61.02
+  ],
+  "tells": [
+    "French Caribbean island; trekker coverage",
+    "French signs and plates"
+  ],
+  "language": {
+    "summary": "French and Antillean Creole."
+  },
+  "environment": [
+    "Volcanic, tropical"
+  ],
+  "coverageNotes": [
+    "Gen 3 trekker"
+  ],
+  "history": [
+    {
+      "year": 1635,
+      "event": "French colony"
+    },
+    {
+      "year": 1902,
+      "event": "Mount Pelée eruption"
+    },
+    {
+      "year": 1946,
+      "event": "Overseas department"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Fort-de-France",
+      "center": [
+        14.6,
+        -61.07
+      ],
+      "span": 0.2,
+      "clues": [
+        "Capital"
+      ]
+    }
+  ]
+}

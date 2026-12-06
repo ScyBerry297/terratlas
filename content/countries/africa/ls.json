@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "LS",
+  "name": "Lesotho",
+  "streetView": "official",
+  "tells": [
+    "Drives on the **left**; treeless mountain kingdom",
+    "Sesotho village names starting with **Ha**",
+    "Round stone huts with thatch; people wrapped in Basotho blankets and conical hats",
+    "Yellow edge lines, white centre"
+  ],
+  "language": {
+    "summary": "Sesotho and English.",
+    "sample": "Maseru · Ha Makhalanyane · Motse"
+  },
+  "people": [
+    "Basotho blankets and mokorotlo hats",
+    "Horses and donkeys"
+  ],
+  "environment": [
+    "High mountains, grassland, erosion gullies; snow in winter"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ]
+  },
+  "coverageNotes": [
+    "Gen 3; white car like the rest of Southern Africa"
+  ],
+  "confusedWith": [
+    {
+      "code": "ZA",
+      "how": "South Africa surrounds it: more trees and towns"
+    },
+    {
+      "code": "SZ",
+      "how": "Eswatini: green and forested"
+    }
+  ],
+  "history": [
+    {
+      "year": 1868,
+      "event": "British protectorate (Basutoland)"
+    },
+    {
+      "year": 1966,
+      "event": "Independence"
+    },
+    {
+      "year": 1998,
+      "event": "SADC intervention"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Maseru",
+      "center": [
+        -29.31,
+        27.48
+      ],
+      "clues": [
+        "Capital on the border"
+      ]
+    },
+    {
+      "name": "Highlands",
+      "center": [
+        -29.52,
+        28.6
+      ],
+      "clues": [
+        "Thaba-Tseka, mountain passes"
+      ]
+    },
+    {
+      "name": "South (Mafeteng)",
+      "center": [
+        -29.82,
+        27.24
+      ],
+      "clues": [
+        "Lowland farms"
+      ]
+    },
+    {
+      "name": "North (Butha-Buthe)",
+      "center": [
+        -28.77,
+        28.27
+      ],
+      "clues": [
+        "Near the Maloti peaks"
+      ]
+    }
+  ]
+}

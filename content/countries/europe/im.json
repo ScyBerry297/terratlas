@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "IM",
+  "name": "Isle of Man",
+  "streetView": "official",
+  "showDot": true,
+  "tells": [
+    "Drives on the left with UK-style signs",
+    "Manx plates (often with “MN” or “MAN”)",
+    "Manx Gaelic names beside English",
+    "Black-and-white kerbs from the TT motorcycle course"
+  ],
+  "language": {
+    "summary": "English; Manx Gaelic on signs.",
+    "sample": "Douglas · Doolish · Balley Chashtal"
+  },
+  "people": [
+    "Motorcycle TT races; stone farmhouses"
+  ],
+  "environment": [
+    "Hilly green island with moorland"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "rear": "y",
+      "text": "MAN 123"
+    }
+  },
+  "coverageNotes": [
+    "Fully covered"
+  ],
+  "confusedWith": [
+    {
+      "code": "GB",
+      "how": "Great Britain: UK plates without Manx codes"
+    },
+    {
+      "code": "IE",
+      "how": "Ireland: yellow diamonds and km"
+    }
+  ],
+  "history": [
+    {
+      "year": 979,
+      "event": "Tynwald parliament (traditional founding)"
+    },
+    {
+      "year": 1765,
+      "event": "British Crown buys the lordship"
+    },
+    {
+      "year": 1907,
+      "event": "First TT race"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Douglas",
+      "center": [
+        54.15,
+        -4.48
+      ],
+      "span": 0.12,
+      "clues": [
+        "Seafront promenade and horse trams"
+      ]
+    },
+    {
+      "name": "Ramsey",
+      "center": [
+        54.32,
+        -4.38
+      ],
+      "span": 0.12,
+      "clues": [
+        "Northern town"
+      ]
+    },
+    {
+      "name": "Peel",
+      "center": [
+        54.22,
+        -4.69
+      ],
+      "span": 0.12,
+      "clues": [
+        "West coast castle town"
+      ]
+    }
+  ]
+}

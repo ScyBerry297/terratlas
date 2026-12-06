@@ -1,0 +1,170 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "LV",
+  "name": "Latvia",
+  "streetView": "official",
+  "tells": [
+    "Latvian: **ā ē ī ū ķ ļ ņ ģ**; “iela” (street)",
+    "Bollards: black and white with a **white or yellow** rectangle front, two dots back",
+    "Flat forest and farmland, wooden houses",
+    "Wooden poles with insulators on hooks",
+    "Plates: white, EU strip **LV**"
+  ],
+  "language": {
+    "summary": "Latvian; Russian is widely spoken (Riga, Latgale).",
+    "sample": "Brīvības iela · Veikals · Aptieka",
+    "letters": [
+      "ā",
+      "ē",
+      "ī",
+      "ū",
+      "ķ",
+      "ļ",
+      "ņ",
+      "ģ"
+    ],
+    "notes": [
+      "Macrons (ā ē ī ū) everywhere",
+      "Lithuanian has ė į ų instead"
+    ]
+  },
+  "people": [
+    "Art Nouveau Riga, Soviet blocks, wooden villages",
+    "Lutheran west, Catholic Latgale"
+  ],
+  "environment": [
+    "Flat, forests and bogs, long sandy coast",
+    "Cold winters"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      }
+    ],
+    "bollards": [
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "w",
+        "back": {
+          "style": "band",
+          "reflectorShape": "dots"
+        },
+        "label": "White rectangle front, two dots back"
+      },
+      {
+        "style": "band",
+        "body": "w",
+        "accent": "k",
+        "reflector": "y",
+        "label": "Yellow at junctions and crossings"
+      }
+    ],
+    "poles": [
+      {
+        "material": "wood",
+        "label": "Insulators on hooks, alternating sides"
+      }
+    ],
+    "plate": {
+      "front": "w",
+      "euStrip": "LV",
+      "text": "AB-1234"
+    }
+  },
+  "coverageNotes": [
+    "Gen 3 and Gen 4"
+  ],
+  "confusedWith": [
+    {
+      "code": "LT",
+      "how": "Lithuanian uses ė į ų; orange bollard reflectors"
+    },
+    {
+      "code": "EE",
+      "how": "Estonian has õ"
+    }
+  ],
+  "history": [
+    {
+      "year": 1918,
+      "event": "Independence"
+    },
+    {
+      "year": 1940,
+      "event": "Soviet occupation"
+    },
+    {
+      "year": 1941,
+      "event": "Nazi occupation",
+      "tag": "War"
+    },
+    {
+      "year": 1944,
+      "event": "Soviet rule returns"
+    },
+    {
+      "year": 1989,
+      "event": "Baltic Way human chain"
+    },
+    {
+      "year": 1991,
+      "event": "Independence restored"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Riga",
+      "center": [
+        56.95,
+        24.11
+      ],
+      "clues": [
+        "Art Nouveau, trams, wooden suburbs"
+      ]
+    },
+    {
+      "name": "Kurzeme",
+      "center": [
+        56.9,
+        21.7
+      ],
+      "clues": [
+        "Western coast, Liepāja"
+      ]
+    },
+    {
+      "name": "Vidzeme",
+      "center": [
+        57.3,
+        25.3
+      ],
+      "clues": [
+        "Hills, Gauja valley"
+      ]
+    },
+    {
+      "name": "Latgale",
+      "center": [
+        56.4,
+        27
+      ],
+      "clues": [
+        "Lakes, Catholic churches, Russian-speaking Daugavpils"
+      ]
+    },
+    {
+      "name": "Zemgale",
+      "center": [
+        56.5,
+        23.7
+      ],
+      "clues": [
+        "Flat farmland in the south"
+      ]
+    }
+  ]
+}

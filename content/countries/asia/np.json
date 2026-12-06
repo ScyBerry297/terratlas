@@ -1,0 +1,140 @@
+{
+  "$schema": "../../../schemas/country.schema.json",
+  "code": "NP",
+  "name": "Nepal",
+  "streetView": "official",
+  "tells": [
+    "Nepali in **Devanagari**",
+    "Drives on the **left**",
+    "Himalaya, terraced hills, flat Terai lowlands in the south",
+    "Private plates are **red** with white Devanagari",
+    "Prayer flags, Hindu temples and Buddhist stupas"
+  ],
+  "language": {
+    "summary": "Nepali; Maithili, Bhojpuri and others in the Terai.",
+    "sample": "काठमाडौं · नेपाल · मार्ग",
+    "letters": [
+      "क",
+      "ठ",
+      "ड",
+      "ौ"
+    ]
+  },
+  "people": [
+    "Pagoda-style temples; stupas with painted eyes",
+    "Buses decorated with tassels"
+  ],
+  "environment": [
+    "Mountains, terraced rice fields; subtropical jungle in Chitwan"
+  ],
+  "roads": {
+    "lines": [
+      {
+        "centre": "wd",
+        "edge": "w"
+      },
+      {
+        "centre": "wd",
+        "edge": "y"
+      }
+    ],
+    "plate": {
+      "front": "r",
+      "textColor": "w",
+      "text": "बा १ च १२३४",
+      "label": "Red private plates"
+    }
+  },
+  "coverageNotes": [
+    "Launched on Street View in 2025 (before that, trekker only)"
+  ],
+  "confusedWith": [
+    {
+      "code": "IN",
+      "how": "India: Latin plates, many scripts"
+    },
+    {
+      "code": "BT",
+      "how": "Bhutan: Tibetan script, traditional buildings"
+    }
+  ],
+  "history": [
+    {
+      "year": 1768,
+      "event": "Unification under Prithvi Narayan Shah"
+    },
+    {
+      "year": 1923,
+      "event": "Treaty recognises independence"
+    },
+    {
+      "year": 1953,
+      "event": "First ascent of Everest"
+    },
+    {
+      "year": 1996,
+      "event": "Maoist insurgency (to 2006)",
+      "tag": "War"
+    },
+    {
+      "year": 2008,
+      "event": "Monarchy abolished"
+    },
+    {
+      "year": 2015,
+      "event": "Gorkha earthquake"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Kathmandu",
+      "center": [
+        27.72,
+        85.32
+      ],
+      "clues": [
+        "Dense valley city, temples"
+      ]
+    },
+    {
+      "name": "Pokhara",
+      "center": [
+        28.21,
+        83.99
+      ],
+      "clues": [
+        "Lake and Annapurna views"
+      ]
+    },
+    {
+      "name": "Terai (Chitwan)",
+      "center": [
+        27.6,
+        84.4
+      ],
+      "clues": [
+        "Flat farms and jungle"
+      ]
+    },
+    {
+      "name": "Lumbini",
+      "center": [
+        27.48,
+        83.28
+      ],
+      "clues": [
+        "Buddha’s birthplace"
+      ]
+    },
+    {
+      "name": "Everest region",
+      "center": [
+        27.8,
+        86.7
+      ],
+      "clues": [
+        "High mountains, trekker imagery"
+      ]
+    }
+  ]
+}
